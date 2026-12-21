@@ -1,0 +1,24 @@
+VeloRush – World Tour
+Proprietary software licence • Web and Android
+
+Copyright (c) 2026 Patrick Paulmichl. All rights reserved.
+
+You may access and play the official browser edition and download, install,
+update and use the official Android app on your own compatible devices for
+personal, non-commercial use. You may share the official game and download
+links. Playing does not require a contribution.
+
+The original VeloRush code, artwork, music and other original content remain
+the property of their respective rights holders. Public access to the game
+or to the release files grants no open-source licence. Except as permitted
+by applicable law or expressly authorised in writing by the rights holder,
+you may not copy, modify, redistribute, republish, resell or commercially
+exploit the protected material beyond the uses granted above.
+
+Third-party material remains subject to its own terms. See NOTICES.txt for
+credits, changes and licence information. Nothing in this licence limits
+rights granted under those licences or mandatory law.
+
+VeloRush is provided as is, without warranties to the extent permitted by
+law. It is an indoor cycling game, not a medical device. Use equipment in
+accordance with its manufacturer's instructions and stop if you feel unwell.
