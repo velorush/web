@@ -1851,3 +1851,63 @@ box-shadow:inset 0 2px #ff82a330,0 3px #100a22,0 0 16px #fc489944
 .hillControl .sub{margin:0;line-height:1.35}
 .hillControl output{display:block;margin-top:5px;color:#ffca66;font-size:14px}
 @media(max-width:420px){.hillControl{padding:6px}.hillControl .steps{gap:2px}.hillControl button span{font-size:clamp(10px,3.3vw,13px)}}
+#title #deck>button,#title #deck #menuBLE{justify-content:center;text-align:center;align-items:center;line-height:1;white-space:nowrap;letter-spacing:0}
+#title #quickRide button{justify-items:center;align-content:center;text-align:center}
+#title #quickRide button>*{margin:0}
+#title #titleActions{align-items:center;padding-bottom:5px}
+#title #titleActions button,#title #riderGrid button,#title #ftpDoor{align-items:center;justify-content:center;text-align:center;line-height:1}
+#title #titleActions #enter{margin-bottom:0}
+#title .vrAccess span,#title .credit{text-align:center}
+@media(min-height:521px) and (orientation:landscape),(min-width:851px) and (orientation:portrait){
+#title #deck>button{display:grid;grid-template-columns:clamp(26px,3vw,40px) minmax(0,1fr);padding-inline:clamp(8px,1vw,14px);gap:5px;font-size:clamp(17px,2vw,27px);justify-items:center}
+#title #deck>button>.symbol,#title #deck>button>.btRune{grid-column:1;grid-row:1}
+#title #quickRide button{grid-template-columns:26px minmax(0,1fr);padding-inline:10px;gap:2px}
+#title #quickRide .symbol{grid-area:1/1/3/2}
+#title #quickRide small,#title #quickRide span{grid-column:2}
+#title #deck #soundtrack{height:44px}
+}
+#title #deck #soundtrack,header #rideMusic,#options #trackPick{
+font:400 22px/1 Jersey,monospace;text-align:center;text-align-last:center;letter-spacing:.025em;
+text-transform:uppercase;cursor:pointer;appearance:none;padding:0 20px;
+background:linear-gradient(45deg,transparent 50%,#62ffe9 50%) right 13px center/5px 5px no-repeat,
+linear-gradient(135deg,#62ffe9 50%,transparent 50%) right 8px center/5px 5px no-repeat,
+linear-gradient(#241939,#15112a);border:1px solid #735995;border-radius:6px;color:#ff91bd;
+box-shadow:inset 0 2px #44335a,0 3px #100924
+}
+#title #deck #soundtrack:hover,#options #trackPick:hover,header #rideMusic:hover{border-color:#6bfce3}
+header #rideMusic,#options #trackPick{font-size:clamp(16px,1.55vw,21px);padding-inline:14px}
+:is(#soundtrack,#rideMusic,#trackPick) option{font:400 21px/1.1 Jersey,monospace;letter-spacing:.02em;background:#15122c;color:#fff4fb;text-transform:uppercase}
+:is(#soundtrack,#rideMusic,#trackPick) optgroup{font:400 20px/1 Jersey,monospace;letter-spacing:.05em;color:#66efea;background:#211b41}
+@supports (appearance:base-select){
+#title #deck #soundtrack,header #rideMusic,#options #trackPick{appearance:base-select;justify-content:center;align-items:center}
+:is(#soundtrack,#rideMusic,#trackPick)::picker-icon{display:none}
+:is(#soundtrack,#rideMusic,#trackPick)::picker(select){appearance:base-select;max-height:min(480px,76dvh);min-width:min(220px,88vw);padding:4px;
+background:#100e26;color:#fff;border:2px solid #75649c;border-radius:8px;box-shadow:0 5px 14px #050417ac;scrollbar-color:#74618e #120e27}
+:is(#soundtrack,#rideMusic,#trackPick) optgroup{padding:7px 0 0;text-align:center;text-transform:uppercase}
+:is(#soundtrack,#rideMusic,#trackPick) option{position:relative;display:flex;justify-content:center;align-items:center;min-height:39px;padding:4px 14px}
+:is(#soundtrack,#rideMusic,#trackPick) option::checkmark{position:absolute;left:9px;color:#68ffe5}
+:is(#soundtrack,#rideMusic,#trackPick) option:checked{background:#3a1c41;color:#ff96c1}
+:is(#soundtrack,#rideMusic,#trackPick) option:is(:hover,:focus-visible){background:#233e51;color:#8effea}
+}
+@media(max-width:1110px){
+#title #deck #soundtrack{font-size:clamp(15px,1.95vw,21px);padding-inline:15px;letter-spacing:0}
+}
+@media(orientation:portrait) and (max-width:850px){
+#title #deck #soundtrack{width:53vw;max-width:53vw;font-size:clamp(17px,5.25vw,23px)}
+#title #deck>button{padding-inline:1px;gap:2px;font-size:clamp(15px,4.4vw,20px)}
+}
+@media(orientation:landscape) and (max-height:520px){
+#title #deck>button{padding-inline:1px;font-size:clamp(16px,2.1vw,20px)}
+#title #deck #soundtrack{font-size:clamp(14px,1.94vw,19px);height:44px;min-height:40px}
+}
+@media(orientation:landscape) and (max-width:740px){
+#title #deck #soundtrack{background:#17122d;padding-inline:1px}
+}
+@media(orientation:landscape) and (min-width:900px) and (min-height:531px),(orientation:portrait) and (min-width:851px){
+#title #deck #soundtrack,#title #ftpDoor{bottom:max(4%,23px)}
+#title .credit{bottom:5px}
+}
+@media(min-width:851px) and (max-width:1340px){
+#title #deck #soundtrack{width:16%;max-width:16%;left:2%}
+#title #ftpDoor{right:2%}
+}
