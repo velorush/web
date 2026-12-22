@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="https://velorush.cc/"><img src="play.png" width="48%" alt="Play in your browser"></a>
-  <a href="https://github.com/velorush/web/releases/download/v0.108.0-beta/VeloRush-0.108.0-beta.apk"><img src="android.png" width="48%" alt="Download the Android APK"></a>
+  <a href="https://github.com/velorush/web/releases/download/v1.0.4-rc.1/VeloRush-1.0.4-rc.1.apk"><img src="android.png" width="48%" alt="Download the Android APK"></a>
 </p>
 
 <p align="center">
   <strong>Indoor cycling meets the pixel arcade.</strong><br>
   12 courses · 2–8 riders online · FIT export<br>
-  <a href="https://github.com/velorush/web/releases/tag/v0.108.0-beta">v0.108.0-beta · Release notes and checksum</a>
+  <a href="https://github.com/velorush/web/releases/tag/v1.0.4-rc.1">v1.0.4-rc.1 · Release notes and checksum</a>
 </p>
 
 ![Gameplay with the Sony PVM CRT filter — Heart of Tyrol, Land of Smiles and Death Valley](worlds.webp)
@@ -39,7 +39,9 @@ Use **Training** for structured sessions, **FTP Test** for the ramp assessment a
 
 ## Ride together
 
-Use the same version on every device. In **Ride Online**, one rider chooses **Create Room** and privately shares all four digits. Friends enter the code and choose **Join Room**. The host approves each rider. Guests choose **Ready**, then the host selects **Start Together**. Keep the host device awake and the game in the foreground.
+**Multiplayer Demo** lets you practise offline against up to three AI rivals. Choose Easy, Normal or Hard to set their cruising power to 75%, 95% or 110% of your FTP. Practice leaves XP and personal records unchanged.
+
+Use the same version on every device. In **Multiplayer**, one rider chooses **Create Room** and privately shares all four digits. Friends enter the code and choose **Join Room**. The host approves each rider. Guests choose **Ready**, then the host selects **Start Together**. Keep the host device awake and the game in the foreground.
 
 Room setup uses an internet signaling service. The host coordinates the ride over WebRTC. Peers may see network addresses, your chosen name, power, heart rate when available, and ride progress. Only join people you trust. If room setup fails, check access to the signaling service. A two-rider manual invite is also available. Restrictive networks may require a TURN relay.
 
