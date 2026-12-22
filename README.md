@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="https://velorush.cc/"><img src="play.png" width="48%" alt="Play in your browser"></a>
-  <a href="https://github.com/velorush/web/releases/download/v0.107.0-beta/VeloRush-0.107.0-beta.apk"><img src="android.png" width="48%" alt="Download the Android APK"></a>
+  <a href="https://github.com/velorush/web/releases/download/v0.108.0-beta/VeloRush-0.108.0-beta.apk"><img src="android.png" width="48%" alt="Download the Android APK"></a>
 </p>
 
 <p align="center">
   <strong>Indoor cycling meets the pixel arcade.</strong><br>
   12 courses · 2–8 riders online · FIT export<br>
-  <a href="https://github.com/velorush/web/releases/tag/v0.107.0-beta">v0.107.0-beta · Release notes and checksum</a>
+  <a href="https://github.com/velorush/web/releases/tag/v0.108.0-beta">v0.108.0-beta · Release notes and checksum</a>
 </p>
 
 ![Gameplay with the Sony PVM CRT filter — Heart of Tyrol, Land of Smiles and Death Valley](worlds.webp)
