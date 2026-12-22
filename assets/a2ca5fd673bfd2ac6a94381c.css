@@ -422,7 +422,7 @@ filter:var(--tube,url(#pvm)) brightness(calc(1 + .095 * var(--crt))) saturate(ca
 }
 #titleSky{z-index:-3;image-rendering:auto}
 #titleBike{inset:auto auto 25% 50%;width:min(28vh,44vw);height:auto;transform:translateX(-50%);filter:drop-shadow(0 4px 0 #070519) drop-shadow(0 0 13px #fa58cc88)}
-#title h1{position:absolute;top:14%;left:50%;margin:0;white-space:nowrap;transform:translateX(-50%) skewX(-12deg) rotate(-4deg);font:400 min(23vw,25vh)/.74 var(--pixel);letter-spacing:-.03em;animation:sweep .85s cubic-bezier(.15,.83,.25,1.15)}
+#title h1{position:absolute;top:14%;left:50%;margin:0;white-space:nowrap;transform:translateX(-50%) skewX(-12deg) rotate(-4deg);font:400 min(23vw,25vh)/.74 var(--pixel);letter-spacing:-.03em}
 #title h1 span{display:inline-block;background:linear-gradient(170deg,#fff 9%,#b4ffff 25%,#38fff2 47%,#1687cb 48%,#63fff9 78%,#fff);color:transparent;background-clip:text;filter:drop-shadow(0 .038em #136eb0) drop-shadow(0 .06em #0d102e) drop-shadow(0 0 20px #10f6ef69)}
 #title h1 span+span{background-image:linear-gradient(170deg,#fff,#fface2 25%,#ff4bb9 47%,#c2197a 48%,#ff5db9 73%,#ffe8ff);filter:drop-shadow(0 .038em #9c226e) drop-shadow(0 .06em #0d102e) drop-shadow(0 0 20px #ff30a666)}
 #title h1:after{display:block;content:"WORLD TOUR";font:400 .19em/.94 var(--pixel);letter-spacing:.42em;color:#fff;text-shadow:0 3px 0 #5f1c74,0 0 10px #ff53ba;margin-top:.62em;padding-left:.5em}
@@ -440,7 +440,21 @@ filter:var(--tube,url(#pvm)) brightness(calc(1 + .095 * var(--crt))) saturate(ca
 #savePath{overflow-wrap:anywhere;user-select:text}
 #options,#devices{scrollbar-gutter:stable}
 @keyframes shine{50%{box-shadow:0 5px #a42068,0 0 26px #ff329bb0}}
-@keyframes sweep{from{opacity:0;transform:translateX(-90%) skewX(-32deg) scale(.6)}}
+@media(prefers-reduced-motion:no-preference){
+#title.arrive h1{pointer-events:none;z-index:7;animation:logoRide .68s both}
+#title.arrive h1:after{animation:tourZoom .5s .55s both}
+}
+@keyframes logoRide{
+0%{opacity:0;transform:translate(-110vw,12%) skewX(-24deg) rotate(-4deg) scale(.55);animation-timing-function:cubic-bezier(.26,.65,.22,1)}
+18%{opacity:1}
+74%{transform:translate(-47%,0) skewX(-13deg) rotate(-4deg) scale(1.025);animation-timing-function:ease-out}
+100%{transform:translateX(-50%) skewX(-12deg) rotate(-4deg)}
+}
+@keyframes tourZoom{
+0%{opacity:0;transform:scale(.18);animation-timing-function:cubic-bezier(.18,.68,.26,1)}
+68%{opacity:1;transform:scale(1.09)}
+100%{opacity:1;transform:scale(1)}
+}
 @media(max-height:680px){#titleHint{display:none}.credit{font-size:10px;bottom:1px}footer{padding-bottom:18px}#titleActions{top:74%}#enter,#titleOptions{min-height:36px;height:40px}}
 @media(max-width:550px){#title h1{top:24%}#titleBike{bottom:26%;width:min(60vw,29vh)}#titleHint{letter-spacing:.5px;font-size:12px}.credit{font-size:10px}}
 @media(prefers-reduced-motion:reduce){#title h1,#enter{animation:none}}
@@ -556,7 +570,7 @@ footer:has(#ergGroup){gap:clamp(6px,1.3vw,20px)}
 #uploadInfo p{margin:10px 0 14px}
 #ftpAlert{background:#ffcb54;color:#181327;min-height:44px;width:100%}#ergRead{font-variant-numeric:tabular-nums}#map[data-workout]{min-height:36px}
 #tubeLayer::after,#title:not(.softSky)::before{content:none}#scene,#titleSky{filter:none}#gradeFX[hidden]{display:none}
-#fxPick{display:grid;position:relative;place-items:center;width:40px;height:44px;background:#13132c;border:1px solid #585582;border-radius:6px;color:#67fff2;font:20px var(--pixel);cursor:pointer}#liveFX{display:none}#fxPick:focus-within{outline:2px solid cyan}@media(max-width:470px){#rideMusic{width:75px}header .row{gap:3px}}
+#fxPick{display:grid;position:relative;place-items:center;width:40px;height:44px;font:20px var(--pixel);cursor:pointer}#liveFX{display:none}#fxPick:focus-within{outline:2px solid cyan}@media(max-width:470px){#rideMusic{width:75px}header .row{gap:3px}}
 #title.softSky::before{z-index:-1;inset:auto auto 37% 50%;opacity:1;background:repeating-linear-gradient(#0000 0 8px,#340c3e 9px 10px),linear-gradient(#70efff,#487dff 55%,#723bf8);box-shadow:0 0 42px #5762dd99}#title.softSky::after{background:radial-gradient(1px 1px at 17px 26px,#fff 60%,transparent) 0 0/113px 81px,radial-gradient(1px 1px at 38px 7px,#7eefff 60%,transparent) 0 0/71px 117px,linear-gradient(#18083c,#5c26bf)}
 #title.softSky{background:repeating-linear-gradient(0deg,#23e7ed61 0 1px,transparent 1px 24px) 0 0/100% 24px,linear-gradient(#301345,#100c24)!important;animation:softRoll 1.6s linear infinite}
 #titleWeather,#fallbackLane{pointer-events:none;z-index:-1}
@@ -694,13 +708,13 @@ header #rideMenu{font:18px Jersey;letter-spacing:0}
 #lightKeys #nightKey[aria-pressed=true]{color:#acffff;border-color:#52f2ea;background:#203567}
 #lightKeys button[aria-pressed=true]{box-shadow:inset 0 -3px currentColor}
 @media(min-width:1200px){
-header .tunePick,header #rideMusicFace{width:196px}
+header .tunePick,header #rideMusicFace{width:134px}
 header .mark{font-size:38px}
 }
 @media(max-width:1199px){
 header .mark{display:none}
 header #rideMusicFace{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}
-header .tunePick{background:#231631;border:1px solid #67416a;border-radius:6px;color:#ff8fbe}
+header .tunePick{color:#78fff8}
 .tunePick svg{display:block;width:24px;fill:currentColor;stroke:none}
 .tunePick:focus-within{outline:2px solid cyan}
 }
@@ -856,9 +870,19 @@ display:flex;align-items:center;justify-content:center;gap:7px;padding:0 var(--k
 font:400 var(--keyF)/1 var(--pixel);letter-spacing:.25px;border-radius:6px;white-space:nowrap;transform:none
 }
 footer #ergGroup #ergBtn,footer #action{min-width:var(--keyW)}
-footer #ergGroup #ergBtn{background:linear-gradient(#7afff4,#29dcc8);color:#071e35;border-color:#acfff2;box-shadow:0 3px #117780}
-footer #action{margin:0;box-shadow:0 3px #a62b68}
-footer #ergGroup #ergOff{background:#562442;border-color:#fa7b97;box-shadow:0 3px #862444;font-size:calc(var(--keyF) - 3px)}
+footer #ergGroup #ergBtn{--top:#236185;--bottom:#0b2949;--rim:#52f6ee;--lip:#116485;color:#8efff6}
+footer #action{margin:0;--top:#ff91c9;--bottom:#ff49a3;--rim:#ffd2eb;--lip:#ac2469;color:#270e30}
+footer #stop,footer #ergGroup #ergOff{--top:#742748;--bottom:#3d122c;--rim:#ff678c;--lip:#922444;color:#fff4f8}
+footer #stop:before{background:#ff799a;box-shadow:inset 0 2px #ffc5d4,0 2px #310e26}
+footer #ergGroup #ergOff{font-size:calc(var(--keyF) - 3px)}
+footer #ergGroup button,footer #action,footer #stop{
+border-color:var(--rim);border-radius:7px;background:linear-gradient(var(--top),var(--bottom));
+box-shadow:inset 0 2px #ffffff32,inset 0 -2px #11092a26,0 3px var(--lip),0 5px #080922;
+text-shadow:0 1px #02061c88
+}
+footer #action{text-shadow:0 1px #ffffff40}
+footer .row button:hover:enabled{filter:brightness(1.11)}
+footer .row button:active:enabled{transform:translateY(2px);box-shadow:inset 0 2px #0003,0 1px var(--lip)}
 footer #ergBtn svg{display:block;stroke:none;width:24px;height:22px}
 footer #action svg{display:block;width:16px;height:18px}
 footer>.row:has(#ergOff:not([hidden])){padding-bottom:22px}
@@ -962,6 +986,17 @@ footer #courseButton #stageIcon{display:none}
 #title #titleHint,#title .credit{z-index:2;pointer-events:none}
 #title #deck #trackDock,header #rideMusicFace{font-family:var(--pixel);font-weight:400;text-transform:uppercase;letter-spacing:.02em;line-height:1.05;font-size:clamp(16px,2.1vw,22px);padding:2px 4px;cursor:pointer}
 #trackDock{display:flex}
+#title #deck #trackDock{width:min(144px,44vw);padding:0}
+#title #deck #soundtrackFace{width:100%;min-width:0;height:44px}
+header .row :is(#rideMenu,#fxPick,#connect,#settings,#sound,#rideMusicFace),header .row .tunePick{
+background:linear-gradient(#102e50,#091a37);color:#78fff8;border:1px solid #49dce8;border-radius:6px;
+box-shadow:inset 0 1px #ffffff18,inset 0 -2px #081229;letter-spacing:0
+}
+header .row #rideMusicFace{border:0;min-height:0;width:100%;height:100%;background:transparent;box-shadow:none;padding-inline:4px}
+header .row #fxPick{font:18px/1 var(--pixel)}
+header .row :is(button,.tunePick):hover{border-color:#baffff;color:white}
+header .row :is(button,.tunePick):active{box-shadow:inset 0 2px 3px #040b24}
+header .row #connect[data-linked]{border-color:#57e7ae;color:#96ffd2}
 #title #trackDock .trackFace,header #rideMusicFace,#options #trackPickFace,#testSetup #testTrackFace,#options #presetFXFace,#testSetup #testFXFace{
 font:400 17px/1 var(--pixel);background:linear-gradient(#102e50,#091a37);border:1px solid #49dce8;color:#78fff8;min-width:0;gap:5px;justify-content:center;text-align:center;letter-spacing:0;padding:5px 8px
 }
@@ -1108,22 +1143,52 @@ flex:none;white-space:nowrap;font-variant-numeric:tabular-nums
 #party #demoRace:hover{background:#1b4755}
 #party #battleChoice{display:flex;align-items:center;gap:6px;font-size:16px;margin-block:8px}
 #party #battleOn{width:20px;height:20px;accent-color:#6bf8db}
-#party.aiSetup :is(.onlineOnly,#netSetup>.sub,#netSetup>details,#ridePrivacy,#roomServer>strong,#hostChoices,#roomServer>.netPair,#quickGuide){display:none}
-#party.aiSetup #roomServer{padding:0;border:0;margin:6px 0}
-#party.aiSetup #netSetup{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px}
-#party.aiSetup #netSetup[hidden]{display:none}
-#party.aiSetup #netSetup>*{grid-column:span 2;margin-block:0}
-#party.aiSetup #netSetup>:is(label:has(#callSign),.netPair:has(#netDay)){grid-column:span 1;grid-row:3}
-#party.aiSetup #netSetup>.netPair:has(#netDay){display:block}
-#party.aiSetup #netSetup>label:has(#callSign){margin-block:6px}
-#party.aiSetup #netSetup>.netPair{margin:0}
-#party.aiSetup #raceOptions .netPair label{margin:0}
-#party.aiSetup #battleChoice{margin-top:5px}
+#party.aiSetup :is(.onlineOnly,#netSetup>details,#hostChoices,#shareLine){display:none}
+#party.aiSetup #roomServer{padding:0;border:0;background:none;margin:0}
+#party.aiSetup #riderIdentity{display:block}
+#party.aiSetup #courseSettings .netPair:has(#netDay){grid-template-columns:1fr}
+#party.aiSetup #courseSettings .netPair label,#party.aiSetup #raceOptions .netPair label{margin:0}
 #aiLevel{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin:5px 0}
 #party #aiLevel button[aria-pressed=true]{background:#5ef0df;color:#11152d;border-color:#95fbe7;box-shadow:inset 0 -3px #30bdae}
 #aiPace{display:block;color:#ffdf80;font:16px/1.1 var(--pixel);text-align:center;padding:3px 0}
 #party.aiSetup #raceGuide{font-size:16px;line-height:1.13}
 @media(max-width:390px){#party #demoRace{font-size:17px;padding:4px 6px;gap:4px}#demoRace small{font-size:13px}}
+#party #riderIdentity{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:end}
+#party #riderIdentity label{margin:0}
+#party #shareLine{display:flex;align-items:center;gap:8px;cursor:pointer;color:#ffbdd5;min-height:44px}
+#party #shareHR{flex:none;width:20px;height:20px;padding:0;margin:0;accent-color:#5bf4df}
+#party #sharedInfo,#party #netSetup p{margin:5px 0;color:#c0d3eb;font:500 14px/1.3 Barlow,sans-serif}
+#party .roomBlock{padding:12px;margin:12px 0;background:#0e1930;border:1px solid #335170;border-radius:8px}
+#party .roomBlock>strong{color:#7affef;font:21px/1 Jersey;letter-spacing:.04em}
+#party #joinRoom{color:#071628;background:#65f5e7;border-color:#adfff7}
+#party #roomCode{font-size:20px;text-align:center;padding:2px;letter-spacing:1px}
+#party #hostRoom{background:#18385b;color:#81fff1;border:1px solid #57e9e9}
+#party #hostCourse{color:#ffdc76}
+#party #netSetup>details,#party #rivalSettings{margin:0;border-top:1px solid #283955}
+#party details>summary{min-height:44px;font:19px/24px var(--pixel);padding:10px 0}
+#party #courseSettings{margin:0}
+#party #courseSettings summary{color:#d0eeff}
+#party #hostChoices{margin-top:0}
+#party #hostChoices.raceOpen{grid-template-columns:1fr}
+#party #hostChoices.raceOpen button{background:#192941;color:#8effef;border-color:#487693;box-shadow:none;min-height:42px}
+#party #joinTitle,#party #roomServer>strong{display:block}
+#party #roomCode{height:48px}
+#party .roomBlock+.roomBlock{margin-top:0}
+#party #raceOptions input[type=datetime-local]{max-width:100%}
+#party #netSetup #sharedInfo{font-size:15px}
+#party #rivalSettings summary{color:#a7e6ff}
+#party #partyNote:empty{display:none}
+#party #demoRace{margin:0 0 10px}
+#party.aiSetup #roomServer{margin-top:6px}
+#party #hostChoices,#party .roomBlock p{margin-bottom:0}
+#party #netWhen{min-width:0}
+#party #shareHR,#party #battleOn{padding:0}
+@media(max-width:400px){
+#party #riderIdentity{grid-template-columns:1fr;gap:2px}
+#party .roomBlock{padding:8px}
+#party #shareLine{min-height:42px}
+#party #joinRoom,#party #roomCode{font-size:16px}
+}
 #party input{background:#090c23;border:1px solid #596289;border-radius:4px;color:#fff}
 #party select{max-width:100%;font-size:clamp(15px,4vw,18px);padding-inline:6px}
 #party label{min-width:0}
@@ -1138,7 +1203,7 @@ flex:none;white-space:nowrap;font-variant-numeric:tabular-nums
 #party #outToken{font:14px monospace}
 #party #roomCode{text-transform:uppercase;letter-spacing:1px}
 #party #inviteCode{font-size:30px;letter-spacing:2px}
-#party #admit,#party #hostRoom,#party #groupStart{background:#66f3eb;color:#171535}
+#party #admit,#party #groupStart{background:#66f3eb;color:#171535}
 #inviteCode,#partyNote{display:block;color:#ffdc8d;padding:8px 0;overflow-wrap:anywhere}
 #peloton{line-height:1.55;white-space:pre-line;font-variant-numeric:tabular-nums;margin:10px 0}
 #netButton{color:#82ffff;white-space:nowrap;min-width:44px;padding:0 13px;font-size:21px;border-color:#45dfec;background:#13243d}
@@ -1170,6 +1235,13 @@ flex:none;white-space:nowrap;font-variant-numeric:tabular-nums
 #rideChoice>button{width:100%;min-height:50px}
 #rideResume{flex-direction:column;gap:4px;padding-block:10px;margin-bottom:10px}
 #rideResume:disabled{opacity:.73}
+#rideChoice{max-height:94dvh;overflow:auto}
+#rideChoice #rideNew{font:23px/1 var(--pixel)}
+#inputPrompt{font:500 16px/1.3 Barlow,sans-serif;color:#dcecff;text-align:center}
+#inputPrompt p{margin:10px 0}
+#inputPrompt #pairAtStart{width:100%;min-height:48px;color:#75fff3;border:2px solid #53dcdf;background:linear-gradient(#143a5e,#0b203f);font:22px/1 var(--pixel);box-shadow:0 3px #10506a}
+#stageStart #inputPrompt p{font:inherit;color:inherit;margin:9px 0}
+#stageStart #stageGo{white-space:normal}
 #rideResume small,#worldLaunch{font-size:16px;line-height:1.12;letter-spacing:.4px;color:#91e7eb}
 #worldLaunch{margin:2px 0 12px}
 #stages>button.hillTile{grid-column:-2;grid-row:2}
@@ -1680,10 +1752,11 @@ body.groupRide main{grid-template-rows:auto minmax(0,1fr) auto auto}
 #roomHUD:has(.slip){border-color:#5ce9b4;box-shadow:inset 0 -3px #58daae}
 }
 @media(prefers-reduced-motion:no-preference){
-#quickWave.sent svg{transform-origin:50% 85%;animation:waveTap .58s ease-in-out}
+#quickWave.sent canvas{animation:thumbTap .38s ease-out}
 #quickCheer.sent svg{animation:cheerTap .56s ease-out}
 }
-@keyframes waveTap{20%,65%{transform:rotate(-17deg)}44%,85%{transform:rotate(15deg)}}
+@keyframes thumbTap{40%{transform:translateY(-3px)}}
+#quickWave canvas{position:static;width:32px;height:32px;image-rendering:pixelated;flex:none}
 @keyframes cheerTap{15%,53%{transform:translateX(-2px) rotate(-8deg)}34%,72%{transform:translateX(2px)}}
 #quickSigns{flex:none;gap:6px}
 #quickSigns button{position:relative;display:flex;align-items:center;gap:6px;padding:0 10px;font:18px/1 Jersey;background:linear-gradient(#36355e,#232446);color:#ffdc76;border-color:#846648;box-shadow:inset 0 -3px #15142a}
@@ -1848,18 +1921,13 @@ box-shadow:inset 0 2px #ff82a330,0 3px #100a22,0 0 16px #fc489944
 #title #deck{top:66px}
 #title #quickRide{top:9px}
 }
-#party #ridePrivacy{margin:8px 0;padding:8px 11px;background:#141e38;border:1px solid #375777;border-left:3px solid #50efdc;border-radius:5px;color:#e0e6ff;font:500 15px/1.26 Barlow,sans-serif}
-#party #ridePrivacy strong{color:#65fbea;font:19px/1 Jersey}
-#party #shareLine{display:flex;align-items:center;gap:8px;color:#ffbdd5;font:19px/1 Jersey;margin:5px 0 0;cursor:pointer}
-#party #shareHR{width:20px;height:20px;accent-color:#5bf4df;padding:0;margin:0}
 #bunch .gapCard{display:grid;grid-template-columns:auto minmax(0,1fr) auto auto;gap:0 10px;align-items:center;padding:0 9px;min-width:184px}
 #bunch .gapCard b{grid-column:2;grid-row:1}
 #bunch .gapCard strong{grid-column:3;grid-row:1}
 .riderBadge{position:relative;display:grid;place-items:center;grid-column:1;grid-row:1}
 .riderBadge canvas{position:static;width:30px;height:24px;image-rendering:pixelated;filter:drop-shadow(0 2px #070d20)}
 .riderBadge.powered canvas{animation:iconCharge .8s ease-in-out infinite alternate}
-.riderBadge[data-react="wave"]:after,.riderBadge[data-react="cheer"]:after{position:absolute;content:'HI!';top:-6px;background:#11335b;color:#80fff6;border-radius:3px;padding:0 2px;font:14px/1 Jersey}
-.riderBadge[data-react="cheer"]:after{content:'GO!';color:#ffdc5a;background:#421943}
+.riderBadge[data-react]:not([data-react=""])>canvas:first-child{visibility:hidden}
 @keyframes iconCharge{to{transform:translateY(-2px);filter:drop-shadow(0 0 3px #ffd880)}}
 @media(prefers-reduced-motion:reduce){.riderBadge.powered canvas{animation:none}}
 .vitals{display:grid;line-height:1;font:18px/1 Jersey;justify-items:end;white-space:nowrap;gap:1px;min-width:51px}
@@ -1885,7 +1953,6 @@ box-shadow:inset 0 2px #ff82a330,0 3px #100a22,0 0 16px #fc489944
 #bunch .gapCard .riderBadge{grid-row:1}
 #bunch .gapCard strong{grid-column:3;grid-row:1}
 #bunch .vitals{grid-column:4;grid-row:1;font-size:15px;display:flex;gap:6px;min-width:0}
-#bunch .riderBadge[data-react]:after{top:0}
 }
 @media(max-width:520px),(max-height:500px) and (max-width:860px){
 #gridRace .gridCell b,#gridRace .gridCell .riderBadge{grid-row:1}
@@ -2038,8 +2105,12 @@ box-shadow:inset 0 2px #683351,inset 0 -3px #160f26;text-shadow:0 2px #250e2c
 :is(.competitive,.groupRide) #terrainPlot :is(ellipse:not(#paceDot),g){opacity:0}
 #raceCue{position:absolute;z-index:2;top:24%;left:50%;transform:translateX(-50%);background:#100d29ee;border:1px solid #655984;padding:3px 9px;border-radius:4px;font:clamp(14px,1.7vw,22px) Jersey;color:#ffe579;max-width:76%;text-align:center;pointer-events:none}
 #peerPrefs,#signList{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:8px 0}
-#peerPrefs label{display:flex;align-items:center;gap:6px}
-#peerPrefs select{max-width:70%}
+#party #peerPrefs label{display:flex;align-items:center;gap:8px;margin:0;min-height:44px;cursor:pointer;line-height:1.15}
+#party #peerPrefs .peerSelect{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding-bottom:4px;color:#7fe6ff}
+#party #peerPrefs select{width:100%;max-width:100%}
+#party #peerPrefs input{flex:0 0 20px;width:20px;height:20px;min-height:0;margin:0;padding:0;accent-color:#5bf4df}
+@media(max-width:450px){#peerPrefs label:not(.peerSelect){grid-column:1/-1}#party #peerPrefs{row-gap:0}}
+@media(max-width:350px){#party #peerPrefs{grid-template-columns:minmax(0,1fr)}}
 #signList button{display:flex;align-items:center;gap:6px;min-height:44px}
 #signList canvas,.signal{width:26px;height:26px;image-rendering:pixelated}
 #sendSigns{width:min(420px,95vw);max-height:90dvh;overflow:auto}
@@ -2056,7 +2127,8 @@ body[data-board=Expanded] .peerW::after,body[data-board=Compact] .peerW::after{c
 #bunch .gapCard .vitals{grid-column:3;font-size:16px}
 #bunch .gapCard b,#bunch .gapCard strong{grid-column:2;grid-row:1;font-size:18px}
 #bunch .gapCard strong{grid-row:2;font-size:17px}
-.riderBadge .signal{position:absolute}
+#gridRace .riderBadge .signal,#bunch .riderBadge .signal{position:absolute;inset:0;margin:auto;width:24px;height:24px;background:transparent}
+@media(max-width:850px){#gridRace .riderBadge .signal,#bunch .riderBadge .signal{width:18px;height:18px}}
 #bunchGaps{overflow-x:auto}
 #bunch #quickSigns span{display:none}
 #bunch #quickSigns button{padding:0;width:44px}
@@ -2094,7 +2166,7 @@ transition:transform .1s,filter .1s;animation:none
 #title #titleActions>button:active{transform:translateY(3px);filter:brightness(.95)}
 #title #titleActions svg{height:20px;width:20px;fill:currentColor;stroke:none;shape-rendering:crispEdges;flex:none}
 #title #titleActions #enterText{font-size:1.17em}
-#title #titleActions #titleOptions svg{width:32px;height:32px;filter:drop-shadow(0 2px #101932)}
+#title #titleActions #titleOptions svg{width:26px;height:26px;fill:none;stroke:currentColor;color:#e3eaff;shape-rendering:auto}
 @media(max-width:850px),(max-height:530px){
 #title #titleActions #titleOptions svg{width:26px;height:26px}
 #title #titleActions #enterText{font-size:1.09em}
@@ -2206,7 +2278,7 @@ transition:transform .1s,filter .1s;animation:none
 }
 @media(min-width:851px) and (min-height:521px){
 #title #deck #trackDock,#title #ftpDoor{bottom:max(4%,38px)}
-#title #deck #trackDock{width:min(16vw,236px);max-width:16vw;left:2%;transform:none;padding:0}
+#title #deck #trackDock{width:min(16vw,144px);max-width:16vw;left:2%;transform:none;padding:0}
 #title #ftpDoor{right:2%}
 #title .credit{bottom:5px}
 }
