@@ -4,16 +4,20 @@
 
 <p align="center">
   <a href="https://velorush.cc/"><img src="play.png" width="48%" alt="Play in your browser"></a>
-  <a href="https://github.com/velorush/web/releases/download/v1.0.4-rc.1/VeloRush-1.0.4-rc.1.apk"><img src="android.png" width="48%" alt="Download the Android APK"></a>
+  <a href="https://github.com/velorush/web/releases/download/v1.0.4-rc.2/VeloRush-1.0.4-rc.2.apk"><img src="android.png" width="48%" alt="Download the Android APK"></a>
 </p>
 
 <p align="center">
   <strong>Indoor cycling meets the pixel arcade.</strong><br>
   12 courses · 2–8 riders online · FIT export<br>
-  <a href="https://github.com/velorush/web/releases/tag/v1.0.4-rc.1">v1.0.4-rc.1 · Release notes and checksum</a>
+  <a href="https://github.com/velorush/web/releases/tag/v1.0.4-rc.2">v1.0.4-rc.2 · Release notes and checksum</a>
 </p>
 
 ![Gameplay with the Sony PVM CRT filter — Heart of Tyrol, Land of Smiles and Death Valley](worlds.webp)
+
+## Performance update · RC2
+
+The renderer now remembers shader settings between frames. In a six-scene Chromium test it sent 6 parameter updates over 18 frames after setup, down from 258 in RC1. In a separate check, 72 gameplay frames matched RC1 across all 12 courses. [Open Discover VeloRush](https://velorush.cc/) in the main menu for the illustrated changelog.
 
 ## Your first ride
 

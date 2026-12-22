@@ -1098,8 +1098,6 @@ flex:none;white-space:nowrap;font-variant-numeric:tabular-nums
 #world .hud #zonePanel{width:128px}
 #world .hud #zoneName,#world .hud #zoneSub{left:34px}
 }
-#velocityTune{position:absolute;z-index:11;right:8px;bottom:6px;max-width:95%;display:flex;align-items:center;gap:8px;font:18px Jersey;padding:0 12px;color:#90faff;border:1px solid #67648a;border-radius:4px;background:#10102b}
-#velocityLive{height:42px;width:clamp(100px,20vw,220px);accent-color:#42f6f7;touch-action:none}#velocityValue{min-width:40px;color:#fff}
 #party{width:min(450px,96vw);padding:16px;max-height:92dvh;font-size:16px;overflow:auto}
 #party h2,#inviteCode,#netButton,#roomHUD{font:24px/1 Jersey;text-transform:uppercase}
 #party .spread{position:sticky;top:-16px;z-index:2;background:var(--dialog-top);padding:5px 0}
@@ -1296,7 +1294,7 @@ dialog#testSetup{width:min(94vw,650px);max-width:94vw;padding:0 20px 15px}
 #beginTest,#acceptFTP{width:100%;min-height:46px;font:24px Jersey}
 #testHead,#testFoot{display:none}
 body.assess main{min-height:0;grid-template-rows:auto minmax(0,1fr) auto}
-body.assess :is(header,footer,.hud,#sim,#roomHUD,#velocityTune,#points,#objective,#windHUD,#boost,#rpm,#notice,#pigTrack){display:none!important}
+body.assess :is(header,footer,.hud,#sim,#roomHUD,#points,#objective,#windHUD,#boost,#rpm,#notice,#pigTrack){display:none!important}
 .assess #testHead,.assess #testFoot{display:block;background:#10102b;color:#f5fbff;font:clamp(18px,1.9vw,28px)/1 Jersey;padding:8px var(--pad)}
 .assess #testHead{border-bottom:2px solid #68eade}
 .testLine,#testMeters{display:flex;gap:10px;align-items:center}
