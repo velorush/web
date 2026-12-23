@@ -1260,7 +1260,7 @@ flex:none;white-space:nowrap;font-variant-numeric:tabular-nums
 @media(max-width:700px),(max-height:510px){#title #titleActions{gap:5px}#title #netButton{font-size:15px;padding-inline:5px}}
 #title .credit{line-height:1.2;text-shadow:0 1px 2px #06041c}
 #title .madeWith{display:block;color:#b9c9e6;white-space:nowrap;font-size:.94em;margin-top:2px}
-#playGate,#rideChoice,#stageStart{width:min(390px,94vw)}
+#rideChoice,#stageStart{width:min(390px,94vw)}
 #stageStart{padding:16px;max-height:96dvh}
 #stageStart h2{margin:0;color:#7affef;font:28px/1 Jersey}
 #stageStart .startRoute{display:flex;align-items:center;gap:12px;margin:12px 0 16px}
@@ -1798,13 +1798,6 @@ max-width:min(100%,520px);box-sizing:border-box;padding:5px 5px 5px 12px;color:#
 #options .settingPairs:has(#mass)>:last-child{grid-column:span 2}
 #options #roster{grid-template-columns:repeat(4,minmax(0,1fr))}
 #options #roster button{min-width:0}
-#playGate{border:2px solid #7465ae;border-top:3px solid #6feeff;padding:20px;text-align:center;background:linear-gradient(160deg,#23204a,#100e29 76%)}
-#playGate svg{width:48px;display:block;margin:0 auto 14px;filter:drop-shadow(0 3px #100d25)}
-#playGate h2{margin:0 auto 13px;font:normal clamp(23px,6.6vw,28px)/1.07 var(--pixel);text-wrap:balance}
-#playGate p{font:normal clamp(18px,5.6vw,22px)/1.2 var(--pixel);color:#cabee9;user-select:text;margin:0 0 18px}
-#playGate span{color:#71faff;user-select:all;white-space:nowrap}
-#playGate .spread{justify-content:center;gap:10px}
-#playGate button{flex:1;min-width:0;padding:8px 4px;min-height:44px;font:normal 20px/1 var(--pixel)}
 #options #audioLegal{grid-column:1/-1;min-width:0;margin:6px 0 2px;border-top:1px solid #39415c;color:#bccbe1;font:600 13px/1.35 Barlow,system-ui,sans-serif;overflow-wrap:anywhere}
 #options #audioLegal summary{display:list-item;padding:12px 0;min-height:38px;color:#f1f5ff;font-size:15px;line-height:1.15}
 #options #audioLegal summary::marker{color:#61eee0}

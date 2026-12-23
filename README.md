@@ -53,7 +53,7 @@ Room setup uses an internet signaling service. The host coordinates the ride ove
 
 Use the Android link above on a device running Android 8 or later with an up-to-date Android System WebView. Allow installation from your browser if prompted. You can turn that permission off after installation. Keep your existing installation and install the update over it to retain local progress. Do not uninstall or clear app data to resolve an update problem.
 
-The web game and Android app check free play with VeloRush.cc before new rides. The check sends no rider or workout data. When offline, Android uses the last available setting and defaults to free on first use. You can finish and export an existing ride. The browser and app keep separate local saves. Browser progress belongs to the browser profile and site where you rode. Keep using the [official web address](https://velorush.cc/) and the same browser profile. Clearing site data removes local progress.
+The browser and app keep separate local saves. Browser progress belongs to the browser profile and site where you rode. Keep using the [official web address](https://velorush.cc/) and the same browser profile. Clearing site data removes local progress.
 
 ## Support and feedback
 
