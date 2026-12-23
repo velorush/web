@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="https://velorush.cc/"><img src="play.png" width="48%" alt="Play in your browser"></a>
-  <a href="https://github.com/velorush/web/releases/download/v1.0.4-rc.7/VeloRush-1.0.4-rc.7.apk"><img src="android.png" width="48%" alt="Download the Android APK"></a>
+  <a href="https://github.com/velorush/web/releases/download/v1.0.4-rc.9/VeloRush-1.0.4-rc.9.apk"><img src="android.png" width="48%" alt="Download the Android APK"></a>
 </p>
 
 <p align="center">
   <strong>Indoor cycling meets the pixel arcade.</strong><br>
   12 courses · 2–8 riders online · FIT export<br>
-  <a href="https://github.com/velorush/web/releases/tag/v1.0.4-rc.7">v1.0.4-rc.7 · Release notes and checksum</a>
+  <a href="https://github.com/velorush/web/releases/tag/v1.0.4-rc.9">v1.0.4-rc.9 · Release notes and checksum</a>
 </p>
 
 ![Gameplay with the Sony PVM CRT filter — Heart of Tyrol, Land of Smiles and Death Valley](worlds.webp)
@@ -53,7 +53,7 @@ Room setup uses an internet signaling service. The host coordinates the ride ove
 
 Use the Android link above on a device running Android 8 or later with an up-to-date Android System WebView. Allow installation from your browser if prompted. You can turn that permission off after installation. Keep your existing installation and install the update over it to retain local progress. Do not uninstall or clear app data to resolve an update problem.
 
-Solo rides work offline in the Android app. The browser and app keep separate local saves. Browser progress belongs to the browser profile and site where you rode. Keep using the [official web address](https://velorush.cc/) and the same browser profile. Clearing site data removes local progress.
+The web game and Android app check free play with VeloRush.cc before new rides. The check sends no rider or workout data. When offline, Android uses the last available setting and defaults to free on first use. You can finish and export an existing ride. The browser and app keep separate local saves. Browser progress belongs to the browser profile and site where you rode. Keep using the [official web address](https://velorush.cc/) and the same browser profile. Clearing site data removes local progress.
 
 ## Support and feedback
 
