@@ -78,7 +78,7 @@ h1{font:36px/.95 var(--pixel)}
 #giving footer small{display:block;color:#b9b6d7;margin-top:17px;font-size:14px}
 body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;padding:11px}
 
-.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.shots{container-type:inline-size;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
 .shots a{overflow:hidden;text-decoration:none;background:#0d0c23;border:2px solid #554f83;border-radius:7px;box-shadow:0 3px #09071f;cursor:zoom-in}
 .shots a:hover,.shots a:focus-visible{border-color:var(--mint)}
 .frame{overflow:hidden;aspect-ratio:1440/1167;background:#08091d}
@@ -87,7 +87,11 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 .frame.wide img{width:100%}
 .frame.bottom img{margin-top:-81.04167%}
 .frame.right img{margin-left:-100%}
-.shots span{display:flex;align-items:center;justify-content:space-between;padding:5px 8px;font:clamp(16px,2.4vw,20px)/1 var(--pixel);color:#e6e2fc}
+.thumb{background:#08091d}
+.thumb .frame{min-width:0;width:100%}
+.shots a:nth-child(2) .frame{width:100%;aspect-ratio:16/9}
+.shots a:nth-child(2) .frame img{margin-top:-10%}
+.shots span{display:flex;align-items:center;justify-content:space-between;gap:3px;padding:6px 7px;font:clamp(16px,1.55vw,19px)/1 var(--pixel);color:#e6e2fc}
 .shots span:after{content:'';flex:none;width:12px;height:12px;background:var(--mint);clip-path:polygon(0 0,40% 0,40% 17%,17% 17%,17% 40%,0 40%,0 0,60% 0,100% 0,100% 40%,83% 40%,83% 17%,60% 17%,60% 0,0 0,0 60%,17% 60%,17% 83%,40% 83%,40% 100%,0 100%,0 60%,0 100%,60% 100%,60% 83%,83% 83%,83% 60%,100% 60%,100% 100%,0 100%)}
 #viewer{padding:0;width:fit-content;max-width:96vw;max-height:96dvh;color:white;border:2px solid #8077b9;background:#10102b;border-radius:9px}
 #viewer::backdrop{background:#060618e6}
@@ -99,6 +103,10 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 #viewer button:hover,#viewer button:focus-visible{color:var(--mint)}
 #shotTitle{padding-left:4px}
 #shotCount{color:var(--mint);white-space:nowrap}
+.shots b,.shots em{font:inherit}
+.shots em{color:var(--gold)}
+.shots em:before{content:"· "}
+@container(max-width:426px){.shots em{display:block;margin-top:3px}.shots em:before{content:none}}
 @media(max-width:580px){#viewer form{flex-wrap:wrap}#shotTitle{width:100%}#viewer nav{width:100%}}
 @media(max-width:1020px){
  main{gap:28px;grid-template-columns:1fr 1.2fr}
@@ -178,17 +186,17 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 </ul>
 <section class="shots" aria-label="Game screenshots">
 <a href="media/c2e2bc3aeaab5e5a0a69e262.webp" data-shot="0" target="_blank" rel="noopener" aria-haspopup="dialog">
-  <div class="frame wide"><img src="media/c2e2bc3aeaab5e5a0a69e262.webp" alt="A cyclist passes a pickup truck on the neon-lit streets of Tokyo." loading="lazy" decoding="async"></div>
+  <div class="thumb"><div class="frame wide"><img src="media/c2e2bc3aeaab5e5a0a69e262.webp" alt="A cyclist passes a pickup truck on the neon-lit streets of Tokyo." loading="lazy" decoding="async"></div></div>
   <span>VeloRush · Tokyo</span></a>
-<a href="media/70c2f798c1e36dc00986f150.webp" data-shot="1" target="_blank" rel="noopener" aria-haspopup="dialog">
-  <div class="frame wide"><img src="media/70c2f798c1e36dc00986f150.webp" alt="A cyclist races a small dog in Miami Beach." loading="lazy" decoding="async"></div>
-  <span>VeloRush · Miami</span></a>
-<a href="media/ryux-games.png" data-shot="2" target="_blank" rel="noopener" aria-haspopup="dialog">
-  <div class="frame bottom"><img src="media/ryux-games.png" alt="Brann faces a red-clad fighter outside the forge." loading="lazy" decoding="async"></div>
-  <span>Forged Hammer</span></a>
 <a href="media/ryux-games.png" data-shot="4" target="_blank" rel="noopener" aria-haspopup="dialog">
-  <div class="frame top"><img src="media/ryux-games.png" alt="A blue ship fires into a swarm above giant twisting roots." loading="lazy" decoding="async"></div>
+  <div class="thumb"><div class="frame top"><img src="media/ryux-games.png" alt="A blue ship fires into a swarm above giant twisting roots." loading="lazy" decoding="async"></div></div>
   <span>MANTIDAE</span></a>
+<a href="media/ryux-games.png" data-shot="2" target="_blank" rel="noopener" aria-haspopup="dialog">
+  <div class="thumb"><div class="frame bottom"><img src="media/ryux-games.png" alt="Brann faces a red-clad fighter outside the forge." loading="lazy" decoding="async"></div></div>
+  <span><b>Forged Hammer <em>Genesis</em></b></span></a>
+<a href="media/ryux-games.png" data-shot="3" target="_blank" rel="noopener" aria-haspopup="dialog">
+  <div class="thumb"><div class="frame bottom right"><img src="media/ryux-games.png" alt="Brann stands between columns of fire in Cinder Row." loading="lazy" decoding="async"></div></div>
+  <span><b>Forged Hammer <em>Saturn</em></b></span></a>
 </section>
 </section>
 <section id="giving" aria-labelledby="givingHead">
