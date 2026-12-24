@@ -1007,11 +1007,9 @@ header #connect,#devices h2,#title #deck #menuBLE{font-family:var(--pixel);font-
 :is(#devices h2,#menuBLE,#connect) .btRune{position:static;display:inline-block;width:.7em;height:1em;flex:none;color:#61efff;stroke:none;fill:none;overflow:visible}
 #title #deck>button,#title #deck #menuBLE{justify-content:center;text-align:center;line-height:1;letter-spacing:0;white-space:nowrap}
 #title #deck>button>:is(.symbol,.btRune){position:absolute;inset:50% auto auto 12%;transform:translate(-50%,-50%);width:min(16%,36px);height:auto}
-#title #deck #menuBLE>.btRune{width:min(11%,.76em)}
 @media(max-width:430px),(orientation:landscape) and (max-width:660px){
 #title #deck>button>:is(.symbol,.btRune){left:10%;max-width:14%}
 }
-@media(max-width:370px){#title #deck #menuBLE>.btRune{display:none}}
 @media(min-width:1100px){header #connect:not([data-linked]) span:before{content:'CONNECT '}}
 @media(max-width:700px){header #connect{font-size:15px;gap:3px;padding-inline:2px}#title #deck #menuBLE{gap:4px;justify-content:center}}
 footer #courseButton{border:1px solid #34728c;background:#142442;border-radius:6px;min-height:44px;padding:4px 10px;gap:6px;text-align:left;justify-content:center}
@@ -2703,6 +2701,15 @@ display:flex;align-items:center;justify-content:center;text-align:center;padding
 .hillControl .sub{margin:0;line-height:1.35}
 .hillControl output{display:block;margin-top:5px;color:#ffca66;font-size:14px}
 @media(max-width:420px){.hillControl{padding:6px}.hillControl .steps{gap:2px}.hillControl button span{font-size:clamp(10px,3.3vw,13px)}}
+#devices h2 .btRune,main header #connect .btRune{width:1.28em;height:auto}
+#title #deck #menuBLE>.btRune{width:min(16%,36px);height:auto}
+#pairVia{display:flex;gap:6px;margin-top:8px}
+#pairVia button,#antChoices button{font:19px/1 var(--pixel);padding:6px 12px;min-height:40px}
+#pairVia button{flex:1;background:#151932;color:#c3caeb;border:2px solid #424e73;border-radius:6px}
+#pairVia button[aria-pressed=true]{color:#87fff3;background:#133044;border-color:#44dccc;box-shadow:inset 0 -3px #10525c}
+#antPicker{width:min(390px,94vw)}
+#antPicker h2{color:#71fff0}
+#antChoices{display:grid;gap:6px;margin:12px 0;max-height:42dvh;overflow:auto}
 #devices{width:min(560px,96vw);max-height:94dvh;padding:0 14px 12px}
 #devices[open]{display:flex;flex-direction:column;gap:8px}
 #devices>.spread:first-child{padding:10px 0 5px}
