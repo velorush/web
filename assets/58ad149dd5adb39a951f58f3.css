@@ -2544,6 +2544,14 @@ main header #connect{width:44px;min-width:44px}
 main header #connect span{display:none}
 main header #connect .btRune{display:block;width:17px;height:20px}
 }
+#world .hud .rideTotals{contain:size;min-height:0;align-self:stretch;grid-template-rows:repeat(2,minmax(0,1fr))}
+#world .hud .rideDial{align-self:stretch;min-height:0}
+#world .hud .rideDial svg{height:100%}
+@media(max-width:700px) and (min-height:450px),(max-width:519px){
+#world .hud{display:grid;grid-template-columns:1fr var(--totals);grid-template-rows:repeat(2,1fr)}
+#world .hud .stats{grid-column:1/-1;grid-row:1}
+#world .hud .rideTotals{grid-column:2;grid-row:2}
+}
 .track{position:relative}
 #rivalMap{display:none;position:absolute;inset:auto auto -5px -5px;width:calc(100% + 10px);height:auto;pointer-events:none;image-rendering:pixelated}
 :is(.competitive,.groupRide) #map{margin-top:24px}
