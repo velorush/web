@@ -45,6 +45,9 @@ h1{font:36px/.95 var(--pixel)}
 #giftBody{padding:24px 24px 22px;color:var(--soft)}
 #giftBody strong{font:28px/1.1 var(--pixel);color:var(--mint)}
 #giftBody p{margin-top:5px}
+#earlyAccess{margin-top:18px;padding:13px 15px;border:1px solid #494875;border-radius:8px;background:#10112b;font-size:16px;line-height:1.35}
+#earlyAccess h2{display:flex;gap:9px;align-items:center;color:var(--gold);font:24px/1 var(--pixel)}
+#earlyAccess a{color:var(--mint)}
 #giveCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
 #giveCards label{position:relative;display:grid;grid-template-rows:74px auto 1fr;justify-items:center;align-items:center;cursor:pointer;text-align:center;padding:11px 3px 16px;border:2px solid #494875;border-radius:10px;background:linear-gradient(#2c2850,#1d1b3a);color:white}
 #giveCards input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0}
@@ -155,7 +158,12 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 <header><svg viewBox="0 0 30 24" aria-hidden="true"><use href="#supportPixels"/></svg><h1 id="givingHead">SUPPORT RYUX GAMES</h1></header>
 <div id="giftBody">
 <strong>Buy me a coffee or a pizza</strong>
-<p>If you enjoy my games, you can help me keep making them. Thanks for playing!</p>
+<p>Thanks for helping me keep these projects going!</p>
+<section id="earlyAccess" aria-labelledby="accessTitle">
+<h2 id="accessTitle"><svg width="24" height="16" viewBox="0 0 12 8" aria-hidden="true"><path fill="#cb761c" d="M1 2h5v2h6v4h-1V6h-1v1H9V6H6v1H5v1H1V7H0V3h1z"/><path fill="currentColor" fill-rule="evenodd" d="M1 1h1V0h3v1h1v2h6v4h-1V5h-1v1H9V5H6v1H5v1H2V6H1V5H0V2h1zM2 2v3h2V2z"/></svg>GET EARLY ACCESS</h2>
+<p>Donate any amount and include the game title and your email address in your PayPal note. I’ll send you the download link.</p>
+<p>Can’t add a note? <a href="mailto:contact@VeloRush.cc?subject=RyuX%20Games%20early%20access">Email me after donating</a>.</p>
+</section>
 <noscript><p><a href="https://paypal.me/ryuxsound/">Support me on PayPal</a></p><style>#giveCards,#giving footer{display:none}</style></noscript>
 <div id="giveCards" role="group" aria-label="Choose a contribution">
 <label><input name="vrGift" type="radio" value="5" checked><svg class="cupVR" viewBox="0 0 24 30" aria-hidden="true"><use href="#mug" y="9"/><g fill="#ffeece"><path d="M7 8v-2h1V4H7V2h2v2h1v3H9v1z"/><path d="M12 7V5h1V3h-1V1h2v2h1v3h-1v1z"/><path d="M17 8V6h-1V4h1V3h1v2h-1v1h2v2z"/></g></svg><b>COFFEE <em>€5</em></b><small>Buy me a coffee</small></label>
@@ -167,7 +175,7 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 </div>
 <footer>
 <a id="payVR" target="_blank" rel="noopener noreferrer" href="https://paypal.me/ryuxsound/5EUR">SUPPORT VIA PAYPAL <span id="payValue">· €5</span></a>
-<small>One-time gift in EUR. PayPal opens in a new tab.</small>
+<small>One-time payment in EUR. PayPal opens in a new tab.</small>
 </footer>
 </section>
 </main>
