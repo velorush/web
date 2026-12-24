@@ -4,13 +4,13 @@
 
 <p align="center">
   <a href="https://velorush.cc/"><img src="play.png" width="48%" alt="Play in your browser"></a>
-  <a href="https://github.com/velorush/web/releases/download/v1.0.4-rc.13/VeloRush-1.0.4-rc.13.apk"><img src="android.png" width="48%" alt="Download the Android APK"></a>
+  <a href="https://github.com/velorush/web/releases/download/v1.0.4-rc.14/VeloRush-1.0.4-rc.14.apk"><img src="android.png" width="48%" alt="Download the Android APK"></a>
 </p>
 
 <p align="center">
   <strong>Indoor cycling meets the pixel arcade.</strong><br>
   12 courses · 2–8 riders online · FIT export<br>
-  <a href="https://github.com/velorush/web/releases/tag/v1.0.4-rc.13">v1.0.4-rc.13 · Release notes and checksum</a>
+  <a href="https://github.com/velorush/web/releases/tag/v1.0.4-rc.14">v1.0.4-rc.14 · Release notes and checksum</a>
 </p>
 
 ![Gameplay with the Sony PVM CRT filter — Heart of Tyrol, Land of Smiles and Death Valley](worlds.webp)
@@ -57,7 +57,9 @@ The browser and app keep separate local saves. Browser progress belongs to the b
 
 ## Support and feedback
 
-VeloRush is an independent passion project by Patrick Paulmichl. **Support VeloRush** in the game opens voluntary contribution options. You can include a suggestion in your PayPal message. Contributions do not unlock features, give priority or guarantee a change.
+Patrick Paulmichl develops VeloRush under **RyuX Games**, his solo game development label.
+
+**Support VeloRush** in the game opens voluntary contribution options. You can include a suggestion in your PayPal message. Contributions do not unlock features, give priority or guarantee a change.
 
 [Report a problem or suggest a feature for free](https://github.com/velorush/web/issues). Avoid posting health data, private room codes or activity files in public issues.
 
