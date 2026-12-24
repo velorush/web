@@ -81,15 +81,25 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 .shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
 .shots a{overflow:hidden;text-decoration:none;background:#0d0c23;border:2px solid #554f83;border-radius:7px;box-shadow:0 3px #09071f;cursor:zoom-in}
 .shots a:hover,.shots a:focus-visible{border-color:var(--mint)}
-.shots img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;image-rendering:pixelated;background:#08091d}
+.frame{overflow:hidden;aspect-ratio:1440/1167;background:#08091d}
+.frame img{width:200%;display:block}
+.frame.wide{aspect-ratio:16/9}
+.frame.wide img{width:100%}
+.frame.bottom img{margin-top:-81.04167%}
+.frame.right img{margin-left:-100%}
 .shots span{display:flex;align-items:center;justify-content:space-between;padding:5px 8px;font:clamp(16px,2.4vw,20px)/1 var(--pixel);color:#e6e2fc}
 .shots span:after{content:'';flex:none;width:12px;height:12px;background:var(--mint);clip-path:polygon(0 0,40% 0,40% 17%,17% 17%,17% 40%,0 40%,0 0,60% 0,100% 0,100% 40%,83% 40%,83% 17%,60% 17%,60% 0,0 0,0 60%,17% 60%,17% 83%,40% 83%,40% 100%,0 100%,0 60%,0 100%,60% 100%,60% 83%,83% 83%,83% 60%,100% 60%,100% 100%,0 100%)}
-#viewer{padding:0;width:fit-content;max-width:95vw;max-height:94dvh;color:white;border:2px solid #8077b9;background:#10102b;border-radius:9px}
+#viewer{padding:0;width:fit-content;max-width:96vw;max-height:96dvh;color:white;border:2px solid #8077b9;background:#10102b;border-radius:9px}
 #viewer::backdrop{background:#060618e6}
-#viewer img{display:block;max-width:94vw;max-height:calc(94dvh - 60px);width:auto;height:auto}
-#viewer form{display:flex;align-items:center;justify-content:space-between;padding:5px 7px 5px 14px;font:24px/1 var(--pixel)}
-#viewer button{background:#242044;color:white;border:1px solid #635e91;cursor:pointer;padding:7px 15px;border-radius:5px;font:21px/1 var(--pixel)}
-#viewer button:hover{color:var(--mint)}
+#viewer .frame{width:min(92vw,960px,calc((94dvh - 106px)*1.23393))}
+#viewer .wide{width:min(92vw,960px,calc((94dvh - 106px)*1.7777))}
+#viewer form,#viewer nav{display:flex;align-items:center;gap:6px;justify-content:space-between}
+#viewer form{padding:8px;font:clamp(18px,2.3vw,23px)/1.1 var(--pixel)}
+#viewer button{background:#242044;color:white;border:1px solid #635e91;cursor:pointer;padding:7px;border-radius:5px;min-width:42px;min-height:42px;font:21px/1 var(--pixel)}
+#viewer button:hover,#viewer button:focus-visible{color:var(--mint)}
+#shotTitle{padding-left:4px}
+#shotCount{color:var(--mint);white-space:nowrap}
+@media(max-width:580px){#viewer form{flex-wrap:wrap}#shotTitle{width:100%}#viewer nav{width:100%}}
 @media(max-width:1020px){
  main{gap:28px;grid-template-columns:1fr 1.2fr}
  .bio{font-size:16px}.portrait{width:92px}
@@ -140,7 +150,7 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 </svg><span>GAMES</span>
 </div>
 <div class="bio">
-
+<img class="portrait" src="media/ryux-osaka.png" width="260" height="260" alt="Patrick Paulmichl in Osaka">
 <p><strong>Hi, I’m Patrick!</strong>I’ve been part of the retro gaming scene since the ’90s, back when we’d hang out in IRC channels on mIRC. I’m the solo developer behind RyuX Games, and every one of these games is a passion project.</p>
 </div>
 <ul class="projects">
@@ -156,19 +166,29 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 <path fill="#9d5137" d="M2 19L14 7l4 4L6 23H2z"/><path fill="#ffb356" d="M2 19L14 7l2 2L4 21H2z"/>
 <path fill="#9c83a5" d="M9 5l5-5h2l9 9v3l-5 5h-3L9 9z"/><path fill="#ffdb6b" d="M9 5l5-5h2l9 9-6 6z"/><path fill="#fff5c3" d="M9 5l5-5h2l-5 6z"/><path stroke="#b86036" stroke-width="2" d="M13 9l6-6m-2 10l6-6"/>
 </svg>
-<div><h2>Forged Hammer</h2><p>A game for Sega Saturn and Genesis.</p></div>
+<div><h2>Forged Hammer</h2><p>Fight through Cinder Row as Brann on Sega Genesis and Saturn.</p></div>
 </li>
 <li>
 <svg viewBox="0 0 26 24" aria-hidden="true">
 <path fill="#ed588a" d="M3 9h2v4h3v-3h2V5h2V1h2v4h2v5h2v3h3V9h2v7h2v5h-5v-2h-4v2h-6v-2H6v2H1v-5h2z"/>
 <path fill="#ffe3ec" d="M5 15h4v-3h2V7h4v5h2v3h4v3h-6v-2h-4v2H5z"/><path fill="#59f7ef" d="M12 9h2v5h-2zM2 4h2v3H2zM22 4h2v3h-2z"/><path fill="#ffc144" d="M11 20h4v2h-1v2h-2v-2h-1z"/>
 </svg>
-<div><h2>MANTIDAE</h2><p>My take on classic arcade shoot ’em ups.</p></div>
+<div><h2>MANTIDAE</h2><p>Dodge enemy swarms in Tidal Roots and Ember Vents, two stages in my Sega Saturn shoot ’em up.</p></div>
 </li>
 </ul>
 <section class="shots" aria-label="Game screenshots">
-<a href="media/c2e2bc3aeaab5e5a0a69e262.webp" target="_blank" rel="noopener"><img src="media/c2e2bc3aeaab5e5a0a69e262.webp" alt="A cyclist passes a pickup truck on the neon-lit streets of Tokyo." loading="lazy" decoding="async"><span>VeloRush · Tokyo</span></a>
-<a href="media/70c2f798c1e36dc00986f150.webp" target="_blank" rel="noopener"><img src="media/70c2f798c1e36dc00986f150.webp" alt="A cyclist races a small dog in Miami Beach." loading="lazy" decoding="async"><span>VeloRush · Miami</span></a>
+<a href="media/c2e2bc3aeaab5e5a0a69e262.webp" data-shot="0" target="_blank" rel="noopener" aria-haspopup="dialog">
+  <div class="frame wide"><img src="media/c2e2bc3aeaab5e5a0a69e262.webp" alt="A cyclist passes a pickup truck on the neon-lit streets of Tokyo." loading="lazy" decoding="async"></div>
+  <span>VeloRush · Tokyo</span></a>
+<a href="media/70c2f798c1e36dc00986f150.webp" data-shot="1" target="_blank" rel="noopener" aria-haspopup="dialog">
+  <div class="frame wide"><img src="media/70c2f798c1e36dc00986f150.webp" alt="A cyclist races a small dog in Miami Beach." loading="lazy" decoding="async"></div>
+  <span>VeloRush · Miami</span></a>
+<a href="media/ryux-games.png" data-shot="2" target="_blank" rel="noopener" aria-haspopup="dialog">
+  <div class="frame bottom"><img src="media/ryux-games.png" alt="Brann faces a red-clad fighter outside the forge." loading="lazy" decoding="async"></div>
+  <span>Forged Hammer</span></a>
+<a href="media/ryux-games.png" data-shot="4" target="_blank" rel="noopener" aria-haspopup="dialog">
+  <div class="frame top"><img src="media/ryux-games.png" alt="A blue ship fires into a swarm above giant twisting roots." loading="lazy" decoding="async"></div>
+  <span>MANTIDAE</span></a>
 </section>
 </section>
 <section id="giving" aria-labelledby="givingHead">
@@ -197,23 +217,84 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 </section>
 </main>
 <dialog id="viewer" aria-labelledby="shotTitle">
-<img alt="">
-<form method="dialog"><span id="shotTitle"></span><button autofocus>Close</button></form>
+<div class="frame"><img alt=""></div>
+<form method="dialog"><span id="shotTitle" aria-live="polite"></span>
+<nav aria-label="Screenshots">
+<button type="button" data-step="-1" aria-label="Previous screenshot">←</button>
+<span id="shotCount"></span>
+<button type="button" data-step="1" aria-label="Next screenshot">→</button>
+<button autofocus>Close</button>
+</nav></form>
 </dialog>
 <footer>© 2026 Patrick Paulmichl · RyuX Games</footer>
 <script>
 const viewer = document.getElementById('viewer');
 if (viewer && viewer.showModal) {
+  const shots = [
+  [
+    "c2e2bc3aeaab5e5a0a69e262.webp",
+    "VeloRush · Tokyo",
+    "A cyclist passes a pickup truck on the neon-lit streets of Tokyo.",
+    "wide"
+  ],
+  [
+    "70c2f798c1e36dc00986f150.webp",
+    "VeloRush · Miami",
+    "A cyclist races a small dog in Miami Beach.",
+    "wide"
+  ],
+  [
+    "ryux-games.png",
+    "Forged Hammer · Cinder Row · Genesis",
+    "Brann faces a red-clad fighter outside the forge.",
+    "bottom"
+  ],
+  [
+    "ryux-games.png",
+    "Forged Hammer · Cinder Row · Saturn",
+    "Brann stands between columns of fire in Cinder Row.",
+    "bottom right"
+  ],
+  [
+    "ryux-games.png",
+    "MANTIDAE · Tidal Roots · Saturn",
+    "A blue ship fires into a swarm above giant twisting roots.",
+    "top"
+  ],
+  [
+    "ryux-games.png",
+    "MANTIDAE · Ember Vents · Saturn",
+    "A blue ship dodges waves of orange fire over lava.",
+    "top right"
+  ]
+];
+  const frame = viewer.querySelector('.frame');
+  const picture = frame.querySelector('img');
+  let current = 0;
+  function showShot(index) {
+    current = (index + shots.length) % shots.length;
+    const [file, title, alt, position] = shots[current];
+    frame.className = 'frame ' + position;
+    picture.src = 'media/' + file;
+    picture.alt = alt;
+    document.getElementById('shotTitle').textContent = title;
+    document.getElementById('shotCount').textContent = (current + 1) + ' / ' + shots.length;
+  }
   for (const tile of document.querySelectorAll('.shots a')) {
     tile.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
       event.preventDefault();
-      viewer.querySelector('img').src = tile.href;
-      viewer.querySelector('img').alt = tile.querySelector('img').alt;
-      viewer.querySelector('span').textContent = tile.textContent;
+      showShot(Number(tile.dataset.shot));
       viewer.showModal();
     });
   }
+  for (const button of viewer.querySelectorAll('[data-step]')) {
+    button.addEventListener('click', () => showShot(current + Number(button.dataset.step)));
+  }
+  viewer.addEventListener('keydown', event => {
+    if (event.key === 'ArrowLeft') showShot(current - 1);
+    if (event.key === 'ArrowRight') showShot(current + 1);
+  });
   viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
 }
 
