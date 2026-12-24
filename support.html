@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support RyuX Games · Patrick Paulmichl</title>
 <meta name="theme-color" content="#0c0b22">
-<meta name="description" content="Explore RyuX Games’ FORGED HAMMER beat ’em up, VeloRush cycling game, MANTIDAE arcade shooter, eX-dR1VE Sega emulator and ENKI SENTINEL space shooter.">
+<meta name="description" content="Explore RyuX Games’ FORGED HAMMER beat ’em up, VeloRush cycling game, MANTIDAE arcade shooter, eX-dR1VE Sega emulator and ENKI SENTINEL Sega Saturn space shooter.">
 <link rel="canonical" href="https://velorush.cc/support.html">
 <script type="application/ld+json">
 {
@@ -32,7 +32,7 @@
         "item": {
           "@type": "VideoGame",
           "name": "VeloRush – World Tour",
-          "description": "An indoor cycling game with pixel art routes through mountains, cities and deserts.",
+          "description": "A multiplayer indoor cycling game with pixel art routes through mountains, cities and deserts.",
           "url": "https://velorush.cc/support.html#ride"
         }
       },
@@ -62,7 +62,8 @@
         "item": {
           "@type": "VideoGame",
           "name": "ENKI SENTINEL",
-          "description": "A cockpit space shooter with radar tracking, laser battles and warp gates.",
+          "gamePlatform": "Sega Saturn",
+          "description": "A Sega Saturn cockpit space shooter with radar tracking, laser battles and warp gates.",
           "url": "https://velorush.cc/support.html#enki"
         }
       }
@@ -160,18 +161,17 @@ h1{font:36px/.95 var(--pixel)}
 #giving footer small{display:block;color:#b9b6d7;margin-top:17px;font-size:14px}
 body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;padding:11px}
 
-.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.shots{display:grid;min-width:0}
 .shots button{padding:0;color:white;overflow:hidden;text-decoration:none;background:#0d0c23;border:2px solid #554f83;border-radius:7px;box-shadow:0 3px #09071f;cursor:zoom-in}
 .shots button:hover,.shots button:focus-visible{border-color:var(--accent)}
 
-.frame{display:block;position:relative;overflow:hidden;background:#08091d;aspect-ratio:var(--ratio)}
+.frame{display:block;width:100%;position:relative;overflow:hidden;background:#08091d;aspect-ratio:var(--ratio)}
 .frame img{width:100%;height:100%;display:block}
 .frame.ride{--ratio:1.777778}.frame.emu{--ratio:1.333333}
 .frame.hammer{--ratio:1.42454}.frame.mantidae{--ratio:1.46265}
 .frame.enki{--ratio:1.5}
-.frame:is(.hammer,.mantidae,.enki) img{position:absolute;width:200%;height:200%;left:0;top:0}
-.frame:is(.hammer,.mantidae,.enki):is(.q1,.q3) img{left:-100%}
-.frame:is(.hammer,.mantidae,.enki):is(.q2,.q3) img{top:-100%}
+.frame.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}
+.frame.grid img{object-fit:contain;min-width:0;min-height:0}
 .frame.hammer:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(transparent 0 2px,#03001c26 2px 3px),repeating-linear-gradient(90deg,#f0000009 0 1px,#00ff0009 1px 2px,#0000ff09 2px 3px);pointer-events:none}
 .shots .caption{display:flex;align-items:center;justify-content:space-between;gap:3px;padding:6px 7px;font:clamp(16px,1.55vw,19px)/1 var(--pixel);color:#e6e2fc}
 .shots .caption:after{content:'';flex:none;width:12px;height:12px;background:var(--mint);clip-path:polygon(0 0,40% 0,40% 17%,17% 17%,17% 40%,0 40%,0 0,60% 0,100% 0,100% 40%,83% 40%,83% 17%,60% 17%,60% 0,0 0,0 60%,17% 60%,17% 83%,40% 83%,40% 100%,0 100%,0 60%,0 100%,60% 100%,60% 83%,83% 83%,83% 60%,100% 60%,100% 100%,0 100%)}
@@ -264,7 +264,7 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 <path fill="#ffe3ec" d="M5 15h4v-3h2V7h4v5h2v3h4v3h-6v-2h-4v2H5z"/><path fill="#59f7ef" d="M12 9h2v5h-2zM2 4h2v3H2zM22 4h2v3h-2z"/><path fill="#ffc144" d="M11 20h4v2h-1v2h-2v-2h-1z"/>
 </svg><div>MANTIDAE<p>Sega Saturn</p></div></a></li>
 <li class="emu"><a href="#emu"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 3h22v15H1zM3 5v11h18V5zM6 20h12v2H6zM6 7h12v2H6zM6 11h12v2H6z"/></svg><div>eX-dR1VE<p>Windows x64</p></div></a></li>
-<li class="enki"><a href="#enki"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M11 1h2v4h3v3h4v3h3v2h-3v3h-4v3h-3v4h-2v-4H8v-3H4v-3H1v-2h3V8h4V5h3zM8 9v6h8V9z"/></svg><div>ENKI SENTINEL<p>New game</p></div></a></li></ul></section>
+<li class="enki"><a href="#enki"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M11 1h2v4h3v3h4v3h3v2h-3v3h-4v3h-3v4h-2v-4H8v-3H4v-3H1v-2h3V8h4V5h3zM8 9v6h8V9z"/></svg><div>ENKI SENTINEL<p>Sega Saturn · New game</p></div></a></li></ul></section>
 <section id="giving" aria-labelledby="givingHead">
 <header><svg viewBox="0 0 30 24" aria-hidden="true"><use href="#supportPixels"/></svg><h1 id="givingHead">SUPPORT RYUX GAMES</h1></header>
 <div id="giftBody">
@@ -290,35 +290,34 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 </footer>
 </section>
 <section id="work" aria-label="Project galleries">
-<article id="hammer" class="hammer"><header><small>01 &nbsp; / &nbsp; Sega Saturn &amp; Genesis</small><h2>FORGED HAMMER</h2><p>Fight through the forge as Brann, face the Bell Keeper as Orin or take Lyra into the jungle.</p>Saturn · CRT</header><div class="shots" aria-label="FORGED HAMMER screenshots">
-<button type="button" data-shot="0" aria-haspopup="dialog"><span class="frame hammer q0"><img src="media/hammer.png" alt="FORGED HAMMER · Brann at the forge" loading="lazy" decoding="async"></span><span class="caption">Brann at the forge</span></button>
-<button type="button" data-shot="1" aria-haspopup="dialog"><span class="frame hammer q1"><img src="media/hammer.png" alt="FORGED HAMMER · The Bell Keeper" loading="lazy" decoding="async"></span><span class="caption">The Bell Keeper</span></button>
-<button type="button" data-shot="2" aria-haspopup="dialog"><span class="frame hammer q2"><img src="media/hammer.png" alt="FORGED HAMMER · Lyra in the ruins" loading="lazy" decoding="async"></span><span class="caption">Lyra in the ruins</span></button>
-<button type="button" data-shot="3" aria-haspopup="dialog"><span class="frame hammer q3"><img src="media/hammer.png" alt="FORGED HAMMER · Jungle ambush" loading="lazy" decoding="async"></span><span class="caption">Jungle ambush</span></button></div></article>
-<article id="ride" class="ride"><header><small>02 &nbsp; / &nbsp; Indoor cycling</small><h2>VeloRush – World Tour</h2><p>Pedal through neon streets and mountain passes on your indoor bike.</p><a href="/">Play VeloRush ↗</a></header><div class="shots" aria-label="VeloRush – World Tour screenshots">
-<button type="button" data-shot="4" aria-haspopup="dialog"><span class="frame ride q0"><img src="media/fa5d0a1af9f1f30e7b732400.webp" alt="VeloRush – World Tour · Temple ride" loading="lazy" decoding="async"></span><span class="caption">Temple ride</span></button>
-<button type="button" data-shot="5" aria-haspopup="dialog"><span class="frame ride q1"><img src="media/1eec66a74bf4bddccfa8377c.webp" alt="VeloRush – World Tour · Nordic night" loading="lazy" decoding="async"></span><span class="caption">Nordic night</span></button>
-<button type="button" data-shot="6" aria-haspopup="dialog"><span class="frame ride q2"><img src="media/ec19e104349db832d67b8956.webp" alt="VeloRush – World Tour · Desert sunset" loading="lazy" decoding="async"></span><span class="caption">Desert sunset</span></button>
-<button type="button" data-shot="7" aria-haspopup="dialog"><span class="frame ride q3"><img src="media/20728f0e6c44dad8e179606b.webp" alt="VeloRush – World Tour · Alpine villages" loading="lazy" decoding="async"></span><span class="caption">Alpine villages</span></button></div></article>
-<article id="mantidae" class="mantidae"><header><small>03 &nbsp; / &nbsp; Sega Saturn</small><h2>MANTIDAE</h2><p>Choose your shot and risk level, then weave through the Chitin Swarm in this vertical shoot ’em up.</p>The Chitin Swarm</header><div class="shots" aria-label="MANTIDAE screenshots">
-<button type="button" data-shot="8" aria-haspopup="dialog"><span class="frame mantidae q0"><img src="media/mantidae.png" alt="MANTIDAE · Start Hunt menu" loading="lazy" decoding="async"></span><span class="caption">Start Hunt menu</span></button>
-<button type="button" data-shot="9" aria-haspopup="dialog"><span class="frame mantidae q1"><img src="media/mantidae.png" alt="MANTIDAE · Tidal Roots" loading="lazy" decoding="async"></span><span class="caption">Tidal Roots</span></button>
-<button type="button" data-shot="10" aria-haspopup="dialog"><span class="frame mantidae q2"><img src="media/mantidae.png" alt="MANTIDAE · Sac Cascade" loading="lazy" decoding="async"></span><span class="caption">Sac Cascade</span></button>
-<button type="button" data-shot="11" aria-haspopup="dialog"><span class="frame mantidae q3"><img src="media/mantidae.png" alt="MANTIDAE · Burst attack" loading="lazy" decoding="async"></span><span class="caption">Burst attack</span></button></div></article>
-<article id="emu" class="emu"><header><small>04 &nbsp; / &nbsp; Windows x64</small><h2>eX-dR1VE</h2><p>My portable Genesis, Mega Drive and Saturn emulator with Sony PVM display controls and gameplay recording.</p><a href="https://github.com/velorush/eX-dR1VE">View on GitHub ↗</a></header><div class="shots" aria-label="eX-dR1VE screenshots">
-<button type="button" data-shot="12" aria-haspopup="dialog"><span class="frame emu q0"><img src="media/ex-1.webp" alt="eX-dR1VE · Console menu" loading="lazy" decoding="async"></span><span class="caption">Console menu</span></button>
-<button type="button" data-shot="13" aria-haspopup="dialog"><span class="frame emu q1"><img src="media/ex-2.webp" alt="eX-dR1VE · PVM display" loading="lazy" decoding="async"></span><span class="caption">PVM display</span></button>
-<button type="button" data-shot="14" aria-haspopup="dialog"><span class="frame emu q2"><img src="media/ex-3.webp" alt="eX-dR1VE · Controls" loading="lazy" decoding="async"></span><span class="caption">Controls</span></button>
-<button type="button" data-shot="15" aria-haspopup="dialog"><span class="frame emu q3"><img src="media/ex-6.webp" alt="eX-dR1VE · Diagnostics" loading="lazy" decoding="async"></span><span class="caption">Diagnostics</span></button></div></article>
-<article id="enki" class="enki"><header><small>05 &nbsp; / &nbsp; New game</small><h2>ENKI SENTINEL</h2><p>Pilot a starfighter from the cockpit, track enemies on radar and blast your way through the fleet.</p></header><div class="shots" aria-label="ENKI SENTINEL screenshots">
-<button type="button" data-shot="16" aria-haspopup="dialog"><span class="frame enki q0"><img src="media/enki.png" alt="ENKI SENTINEL · Main menu" loading="lazy" decoding="async"></span><span class="caption">Main menu</span></button>
-<button type="button" data-shot="17" aria-haspopup="dialog"><span class="frame enki q1"><img src="media/enki.png" alt="ENKI SENTINEL · Enemy formation" loading="lazy" decoding="async"></span><span class="caption">Enemy formation</span></button>
-<button type="button" data-shot="18" aria-haspopup="dialog"><span class="frame enki q2"><img src="media/enki.png" alt="ENKI SENTINEL · Laser strike" loading="lazy" decoding="async"></span><span class="caption">Laser strike</span></button>
-<button type="button" data-shot="19" aria-haspopup="dialog"><span class="frame enki q3"><img src="media/enki.png" alt="ENKI SENTINEL · Warp gate" loading="lazy" decoding="async"></span><span class="caption">Warp gate</span></button>
+<article id="hammer" class="hammer"><header><small>01 &nbsp; / &nbsp; Sega Saturn &amp; Genesis</small><h2>FORGED HAMMER</h2><p>Fight through the forge as Brann, face the Bell Keeper as Orin or take Lyra into the jungle.</p>Saturn · CRT</header><div class="shots">
+<button type="button" data-shot="0" aria-haspopup="dialog" aria-label="Enlarge FORGED HAMMER · Sega Saturn gallery">
+<span class="frame hammer"><img src="media/hammer.png" alt="Brann at the forge, Orin facing the Bell Keeper and Lyra fighting in the ruins and jungle." loading="lazy" decoding="async"></span>
+<span class="caption">FORGED HAMMER · Sega Saturn</span></button>
+</div></article>
+<article id="ride" class="ride"><header><small>02 &nbsp; / &nbsp; Indoor cycling</small><h2>VeloRush – World Tour</h2><p>Ride solo or race friends online through neon streets, desert valleys and Alpine villages.</p><a href="/">Play VeloRush ↗</a></header><div class="shots">
+<button type="button" data-shot="1" aria-haspopup="dialog" aria-label="Enlarge VeloRush · World Tour gallery">
+<span class="frame ride grid"><img src="media/abfa3238498563942e7ca55b.webp" alt="Multiplayer group ride" loading="lazy" decoding="async"><img src="media/1d231d85302af2a7d13955b1.webp" alt="Tokyo at night" loading="lazy" decoding="async"><img src="media/ec19e104349db832d67b8956.webp" alt="Death Valley with the Banana wheelie power-up message" loading="lazy" decoding="async"><img src="media/tyrol-hay.png" alt="Tyrol tractor towing a trailer of hay bales" loading="lazy" decoding="async"></span>
+<span class="caption">VeloRush · World Tour</span></button>
+</div></article>
+<article id="mantidae" class="mantidae"><header><small>03 &nbsp; / &nbsp; Sega Saturn</small><h2>MANTIDAE</h2><p>Choose your shot and risk level, then weave through the Chitin Swarm in this vertical shoot ’em up.</p>The Chitin Swarm</header><div class="shots">
+<button type="button" data-shot="2" aria-haspopup="dialog" aria-label="Enlarge MANTIDAE · The Chitin Swarm gallery">
+<span class="frame mantidae"><img src="media/mantidae.png" alt="Start Hunt menu and battles in Tidal Roots, a pink hive and a green cavern." loading="lazy" decoding="async"></span>
+<span class="caption">MANTIDAE · The Chitin Swarm</span></button>
+</div></article>
+<article id="emu" class="emu"><header><small>04 &nbsp; / &nbsp; Windows x64</small><h2>eX-dR1VE</h2><p>My portable Genesis, Mega Drive and Saturn emulator with Sony PVM display controls and gameplay recording.</p><a href="https://github.com/velorush/eX-dR1VE">View on GitHub ↗</a></header><div class="shots">
+<button type="button" data-shot="3" aria-haspopup="dialog" aria-label="Enlarge eX-dR1VE · Windows gallery">
+<span class="frame emu grid"><img src="media/ex-1.webp" alt="Console menu" loading="lazy" decoding="async"><img src="media/ex-2.webp" alt="PVM display settings" loading="lazy" decoding="async"><img src="media/ex-3.webp" alt="Controller mapping" loading="lazy" decoding="async"><img src="media/ex-6.webp" alt="Hardware diagnostics" loading="lazy" decoding="async"></span>
+<span class="caption">eX-dR1VE · Windows</span></button>
+</div></article>
+<article id="enki" class="enki"><header><small>05 &nbsp; / &nbsp; Sega Saturn · New game</small><h2>ENKI SENTINEL</h2><p>Pilot a starfighter from the cockpit, track enemies on radar and blast your way through the fleet.</p></header><div class="shots">
+<button type="button" data-shot="4" aria-haspopup="dialog" aria-label="Enlarge ENKI SENTINEL · Sega Saturn gallery">
+<span class="frame enki"><img src="media/enki.png" alt="Title menu, enemy formation, laser battle and warp gate." loading="lazy" decoding="async"></span>
+<span class="caption">ENKI SENTINEL · Sega Saturn</span></button>
 </div></article></section>
 </main>
 <dialog id="viewer" aria-labelledby="shotTitle">
-<div class="frame"><img alt=""></div>
+<div class="frame"></div>
 <form method="dialog"><span id="shotTitle" aria-live="polite"></span>
 <nav aria-label="Screenshots">
 <button type="button" data-step="-1" aria-label="Previous screenshot">←</button>
@@ -333,7 +332,6 @@ const viewer = document.getElementById('viewer');
 if (viewer && viewer.showModal) {
   const shots = [...document.querySelectorAll('[data-shot]')];
   const frame = viewer.querySelector('.frame');
-  const picture = frame.querySelector('img');
   let current = 0;
   function sizeViewer() {
     const width = shots[current].querySelector('.frame').getBoundingClientRect().width;
@@ -342,12 +340,16 @@ if (viewer && viewer.showModal) {
   window.addEventListener('resize', () => { if (viewer.open) sizeViewer(); });
   function showShot(index) {
     current = (index + shots.length) % shots.length;
-    const img = shots[current].querySelector('img');
-    frame.className = img.parentElement.className;
+    const tile = shots[current];
+    const group = tile.querySelector('.frame');
+    frame.className = group.className;
     sizeViewer();
-    picture.src = img.src;
-    picture.alt = img.alt;
-    document.getElementById('shotTitle').textContent = img.alt;
+    frame.replaceChildren(...Array.from(group.children, image => {
+      const copy = image.cloneNode();
+      copy.loading = 'eager';
+      return copy;
+    }));
+    document.getElementById('shotTitle').textContent = tile.querySelector('.caption').textContent;
     document.getElementById('shotCount').textContent = (current + 1) + ' / ' + shots.length;
   }
   for (const tile of shots) {
