@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support RyuX Games · Patrick Paulmichl</title>
+<meta name="theme-color" content="#0c0b22">
+<meta name="description" content="Meet Patrick, the solo developer behind RyuX Games. Explore VeloRush, Forged Hammer and my shooter, or support my passion projects with a coffee or pizza.">
+<link rel="icon" href="assets/7ee13243f9cc9ae6503eeff6.png">
+<style>
+@font-face{font-family:Jersey;src:url(assets/47405193f6ef4e993e60078d.ttf);font-display:swap}
+@font-face{font-family:Barlow;font-weight:600;src:url(assets/c15439e7a03af5714282ec17.ttf);font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#63f8de;--gold:#ffda65;--ink:#12112c;--soft:#d1cee8;--edge:#4d4977;--pixel:Jersey,monospace}
+body{margin:0;min-height:100vh;min-height:100svh;display:grid;grid-template-rows:1fr auto;position:relative;isolation:isolate;color:#fff;font:600 17px/1.45 Barlow,system-ui,sans-serif;background:radial-gradient(ellipse 75% 39% at 25% 109%,#ed758f 0%,#853e88 44%,transparent 100%),linear-gradient(#08091e,#171336 62%,#443074)}
+body:before,body:after{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1}
+body:before{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='389' height='217'%3E%3Cpath fill='%23776da7' d='M19 54h2v2h-2zM129 124h2v2h-2zM57 172h2v2h-2zM318 48h2v2h-2zM246 197h2v2h-2zM370 165h2v2h-2zM191 31h2v2h-2z'/%3E%3Cpath fill='%23c2b6f7' d='M44 107h2v2h-2zM176 190h2v2h-2zM267 91h2v2h-2zM81 22h2v2h-2zM214 111h2v2h-2zM339 137h2v2h-2zM105 64h2v2h-2z'/%3E%3C/svg%3E");opacity:.6}
+body:after{top:auto;height:clamp(156px,22vh,288px);background:url(assets/df597a7244fa2edae88c0183.webp) repeat-x center bottom / auto 100%;image-rendering:pixelated}
+main{width:min(1110px,93%);margin:auto;display:grid;align-items:center;grid-template-columns:1fr 1.16fr;gap:clamp(36px,6vw,92px);padding:56px 0 clamp(114px,16vh,220px)}
+p,h1,h2,ul{margin:0}
+svg{display:block}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,input:focus-visible,#giveCards label:has(:focus-visible){outline:3px solid var(--gold);outline-offset:4px}
+.brand{width:205px;text-align:center;filter:drop-shadow(0 4px #070621);margin-bottom:20px}
+.brand span{display:flex;align-items:center;gap:8px;font:26px/.9 var(--pixel);letter-spacing:7px;margin:4px 0 0 6px}
+.brand span:before,.brand span:after{content:"";height:4px;box-shadow:0 2px #8e3f81;background:#fa81b8;flex:1}
+.brand span:before{margin-left:-5px}.brand span:after{margin-left:-6px}
+.bio{display:flex;align-items:center;gap:19px;color:#e3def5;text-wrap:pretty}
+.portrait{width:112px;height:auto;flex:none;border:3px solid #8781c1;border-radius:8px;box-shadow:0 4px #09071e}
+.bio strong{display:block;font:32px/1 var(--pixel);color:white;margin-bottom:7px}
+.projects{list-style:none;padding:0;margin:25px 0 0;display:grid;gap:16px}
+.projects li{display:flex;align-items:center;gap:17px}
+.projects svg{width:49px;flex:none;filter:drop-shadow(0 3px #07071a);shape-rendering:crispEdges}
+.projects h2{font:29px/1.04 var(--pixel);color:var(--mint)}
+.projects li:nth-child(2) h2{color:var(--gold)}
+.projects li:nth-child(3) h2{color:#ff97c3}
+.projects a{text-decoration:none}.projects a:hover{text-decoration:underline}
+.projects a span{display:inline-block;width:12px;height:12px;background:currentColor;clip-path:polygon(25% 0,100% 0,100% 75%,80% 75%,80% 35%,15% 100%,0 85%,65% 20%,25% 20%);vertical-align:3px}
+.projects p{color:var(--soft);font-size:16px}
+#giving{background:linear-gradient(125deg,#201e40,#151432 55%);border:2px solid #635e91;box-shadow:inset 0 0 0 3px #0f0d26,0 6px #0a0821,0 18px 56px #05031c70;border-radius:14px;overflow:hidden}
+#giving svg{shape-rendering:crispEdges}
+#giving header{display:flex;align-items:center;gap:13px;border-bottom:1px solid var(--edge);background:#100f29;padding:21px 26px}
+#giving header svg{width:40px}
+h1{font:36px/.95 var(--pixel)}
+#giftBody{padding:24px 24px 22px;color:var(--soft)}
+#giftBody strong{font:28px/1.1 var(--pixel);color:var(--mint)}
+#giftBody p{margin-top:5px}
+#giveCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}
+#giveCards label{position:relative;display:grid;grid-template-rows:74px auto 1fr;justify-items:center;align-items:center;cursor:pointer;text-align:center;padding:11px 3px 16px;border:2px solid #494875;border-radius:10px;background:linear-gradient(#2c2850,#1d1b3a);color:white}
+#giveCards input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;margin:0}
+#giveCards svg{width:48px;pointer-events:none}
+#giveCards .loveVR{width:60px}
+#giveCards b{font:25px/1.2 var(--pixel)}
+#giveCards em{font-style:normal;color:#ffcf70}
+#giveCards small{color:#d6d3ee;font-size:15px}
+@keyframes coffeeSteam{0%,100%{opacity:0;transform:translateY(1px)}30%{opacity:.9}88%{opacity:0;transform:translate(1px,-2px)}}
+@keyframes littleBeat{0%,6%,13%,100%{scale:1}3%,10%{scale:1.07}}
+#giveCards label:has(:checked){background:linear-gradient(#1b4754,#142e40);border-color:#58f8db;box-shadow:inset 0 -3px #247578}
+#giveCards :has(:checked):after{content:'';position:absolute;right:7px;top:7px;width:13px;height:12px;background:#67ffe0;clip-path:polygon(0 42%,23% 42%,23% 61%,40% 61%,40% 42%,60% 42%,60% 22%,80% 22%,80% 0,100% 0,100% 45%,80% 45%,80% 65%,60% 65%,60% 85%,40% 85%,40% 100%,23% 100%,23% 81%,0 81%);pointer-events:none}
+@media(hover:hover){#giveCards label:not(:has(:checked)):hover{border-color:#ff97bc}}
+@media(prefers-reduced-motion:no-preference){
+ .cupVR g path{animation:coffeeSteam 3.2s steps(4) infinite}
+ .cupVR g path:nth-child(2){animation-delay:-.8s}
+ .cupVR g path:nth-child(3){animation-delay:-1.6s}
+ #giveCards .loveVR{animation:littleBeat 4.2s steps(2) infinite}
+}
+#customVR:not([hidden]){display:flex;align-items:center;justify-content:space-between;margin-top:16px}
+#giftAmount{width:42%;padding:8px;font:inherit;border:1px solid #7770a7;background:#11102a;border-radius:6px}
+#giftStatus{font-size:15px;color:#ffb6c4}
+#giving footer{background:#12122b;border-top:1px solid var(--edge);padding:21px 24px 17px;text-align:center}
+#payVR{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:54px;border:2px solid #ffe27b;border-radius:7px;background:linear-gradient(#ffdb54,#ffbc28);box-shadow:0 5px #c96919,0 7px 0 2px #060e20;color:#121932;font:28px/.95 var(--pixel);text-decoration:none}
+#payVR:hover{filter:brightness(1.08)}
+#payVR:active{transform:translateY(2px)}
+#payVR[aria-disabled=true]{background:#2c2d51;border-color:#494971;color:#cecee8;box-shadow:0 3px #101124;cursor:default}
+#giving footer small{display:block;color:#b9b6d7;margin-top:17px;font-size:14px}
+body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;padding:11px}
+@media(max-width:1020px){
+ main{gap:28px;grid-template-columns:1fr 1.2fr}
+ .bio{font-size:16px}.portrait{width:92px}
+ #giftBody,#giving header,#giving footer{padding:18px}
+ #giveCards b{font-size:22px}
+}
+@media(max-width:855px){
+ main{max-width:540px;grid-template-columns:1fr;gap:26px;padding:26px 0 132px}
+ .brand{width:150px;margin:0 auto 16px}.brand span{font-size:21px}
+ .bio{gap:14px}.bio strong{font-size:28px}
+ .projects{margin-top:18px;gap:12px}.projects h2{font-size:26px}.projects li{gap:12px}.projects svg{width:40px}
+ body:after{height:143px}
+}
+@media(max-width:485px){
+ .portrait{width:24%}.bio{line-height:1.35}.projects p{font-size:15px}
+ #giftBody,#giving header,#giving footer{padding:15px 12px}
+ #giving header{gap:9px}#giving header svg{width:30px}
+ h1{font-size:clamp(23px,7vw,32px)}#giftBody{font-size:16px}#giftBody strong{font-size:24px}
+ #giveCards{gap:6px;margin-top:15px}#giveCards label{grid-template-rows:56px auto 1fr;padding:7px 1px 10px}
+ #giveCards b{font-size:clamp(17px,5.1vw,22px)}#giveCards small{font-size:clamp(12px,3.3vw,15px)}
+ #giveCards svg{width:36px}#giveCards .loveVR{width:45px}
+ #payVR{font-size:clamp(20px,6vw,26px);min-height:48px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs><g id="mug"><path fill="#140f30" d="M6 0h13v1h-13zM4 1h2v1h-2zM19 1h2v1h-2zM3 2h1v1h-1zM21 2h1v1h-1zM3 3h1v1h-1zM21 3h2v1h-2zM3 4h1v1h-1zM21 4h1v1h-1zM23 4h1v1h-1zM3 5h1v1h-1zM21 5h1v1h-1zM23 5h1v1h-1zM3 6h1v1h-1zM21 6h1v1h-1zM23 6h1v1h-1zM3 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM3 8h1v1h-1zM21 8h1v1h-1zM23 8h1v1h-1zM3 9h1v1h-1zM20 9h2v1h-2zM23 9h1v1h-1zM3 10h1v1h-1zM20 10h1v1h-1zM23 10h1v1h-1zM4 11h1v1h-1zM20 11h1v1h-1zM22 11h1v1h-1zM4 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM4 13h1v1h-1zM19 13h2v1h-2zM2 14h3v1h-3zM18 14h3v1h-3zM1 15h1v1h-1zM4 15h2v1h-2zM17 15h2v1h-2zM21 15h1v1h-1zM0 16h1v1h-1zM5 16h2v1h-2zM16 16h2v1h-2zM22 16h1v1h-1zM0 17h1v1h-1zM7 17h9v1h-9zM22 17h1v1h-1zM1 18h2v1h-2zM20 18h2v1h-2zM3 19h2v1h-2zM18 19h2v1h-2zM5 20h13v1h-13z"/><path fill="#fff9df" d="M6 1h13v1h-13zM4 2h2v1h-2zM19 2h2v1h-2zM4 3h1v1h-1zM20 3h1v1h-1zM4 5h1v1h-1zM20 5h1v1h-1zM22 5h1v1h-1zM4 6h2v1h-2zM19 6h2v1h-2zM4 7h4v1h-4zM17 7h3v1h-3zM22 7h1v1h-1zM4 8h2v1h-2zM8 8h9v1h-9zM22 8h1v1h-1zM4 9h1v1h-1zM22 9h1v1h-1zM4 10h2v1h-2zM21 10h1v1h-1zM5 11h1v1h-1zM5 12h1v1h-1zM5 13h1v1h-1zM5 14h2v1h-2zM6 15h2v1h-2zM2 16h2v1h-2zM7 16h2v1h-2zM19 16h2v1h-2zM9 18h6v1h-6z"/><path fill="#d5ddf3" d="M6 2h13v1h-13zM5 3h1v1h-1zM19 3h1v1h-1zM4 4h1v1h-1zM20 4h1v1h-1zM5 5h1v1h-1zM19 5h1v1h-1zM6 6h2v1h-2zM17 6h2v1h-2zM8 7h9v1h-9zM17 8h3v1h-3zM17 9h1v1h-1zM17 10h1v1h-1zM17 11h1v1h-1zM17 12h1v1h-1zM6 13h1v1h-1zM7 14h1v1h-1zM2 15h2v1h-2zM8 15h1v1h-1zM15 15h1v1h-1zM19 15h2v1h-2zM1 16h1v1h-1zM4 16h1v1h-1zM9 16h6v1h-6zM18 16h1v1h-1zM21 16h1v1h-1zM3 17h4v1h-4zM16 17h4v1h-4zM5 18h4v1h-4zM15 18h3v1h-3z"/><path fill="#512434" d="M6 3h13v1h-13zM5 4h2v1h-2zM12 4h4v1h-4zM17 4h3v1h-3zM6 5h2v1h-2zM16 5h3v1h-3zM8 6h9v1h-9z"/><path fill="#b35b38" d="M7 4h2v1h-2zM16 4h1v1h-1zM8 5h8v1h-8z"/><path fill="#ffb85b" d="M9 4h3v1h-3z"/><path fill="#54558c" d="M22 4h1v1h-1zM18 9h1v1h-1zM18 10h1v1h-1zM18 11h1v1h-1zM18 12h1v1h-1zM18 13h1v1h-1zM17 14h1v1h-1zM3 18h1v1h-1zM19 18h1v1h-1zM5 19h1v1h-1z"/><path fill="#8895cd" d="M22 6h1v1h-1zM20 7h1v1h-1zM20 8h1v1h-1zM19 9h1v1h-1zM19 10h1v1h-1zM22 10h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM20 12h1v1h-1zM17 13h1v1h-1zM16 14h1v1h-1zM16 15h1v1h-1zM15 16h1v1h-1zM1 17h2v1h-2zM20 17h2v1h-2zM4 18h1v1h-1zM18 18h1v1h-1zM6 19h12v1h-12z"/><path fill="#bcfff2" d="M6 8h2v1h-2zM6 9h2v1h-2zM6 10h1v1h-1zM6 11h1v1h-1zM6 12h1v1h-1z"/><path fill="#67e6dd" d="M5 9h1v1h-1zM8 9h9v1h-9zM7 10h3v1h-3zM12 10h2v1h-2zM16 10h1v1h-1zM7 11h2v1h-2zM16 11h1v1h-1zM7 12h2v1h-2zM16 12h1v1h-1zM7 13h3v1h-3zM15 13h2v1h-2zM8 14h3v1h-3zM14 14h2v1h-2zM9 15h3v1h-3zM13 15h2v1h-2z"/><path fill="#e54160" d="M10 10h2v1h-2zM14 10h2v1h-2zM9 11h7v1h-7zM9 12h2v1h-2zM12 12h2v1h-2zM15 12h1v1h-1zM10 13h1v1h-1zM12 13h1v1h-1zM14 13h1v1h-1zM11 14h3v1h-3zM12 15h1v1h-1z"/><path fill="#ffad89" d="M11 12h1v1h-1zM14 12h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1z"/></g><g id="slice"><path fill="#190f31" d="M17 0h4v1h-4zM13 1h4v1h-4zM21 1h1v1h-1zM9 2h4v1h-4zM21 2h1v1h-1zM6 3h3v1h-3zM22 3h1v1h-1zM3 4h3v1h-3zM22 4h1v1h-1zM2 5h1v1h-1zM22 5h1v1h-1zM1 6h1v1h-1zM22 6h1v1h-1zM1 7h1v1h-1zM20 7h1v1h-1zM22 7h1v1h-1zM1 8h1v1h-1zM5 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM2 9h3v1h-3zM20 9h1v1h-1zM22 9h1v1h-1zM4 10h1v1h-1zM20 10h1v1h-1zM5 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM6 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM7 13h1v1h-1zM19 13h2v1h-2zM8 14h1v1h-1zM18 14h1v1h-1zM20 14h1v1h-1zM9 15h1v1h-1zM18 15h1v1h-1zM20 15h1v1h-1zM9 16h1v1h-1zM18 16h1v1h-1zM20 16h1v1h-1zM10 17h1v1h-1zM18 17h1v1h-1zM20 17h1v1h-1zM10 18h1v1h-1zM17 18h1v1h-1zM19 18h1v1h-1zM10 19h1v1h-1zM12 19h1v1h-1zM17 19h1v1h-1zM19 19h1v1h-1zM11 20h2v1h-2zM17 20h1v1h-1zM12 21h1v1h-1zM17 21h1v1h-1zM13 22h1v1h-1zM17 22h1v1h-1zM13 23h1v1h-1zM15 23h1v1h-1zM17 23h1v1h-1zM13 24h1v1h-1zM15 24h2v1h-2zM14 25h2v1h-2z"/><path fill="#fff7bd" d="M17 1h1v1h-1zM13 2h2v1h-2zM9 3h2v1h-2zM6 4h1v1h-1zM3 5h1v1h-1zM2 6h1v1h-1zM10 7h1v1h-1zM7 8h1v1h-1zM12 8h1v1h-1zM11 9h2v1h-2zM16 9h1v1h-1zM10 13h1v1h-1zM16 15h1v1h-1zM15 18h1v1h-1z"/><path fill="#ffd150" d="M18 1h2v1h-2zM15 2h3v1h-3zM11 3h3v1h-3zM7 4h3v1h-3zM18 4h2v1h-2zM4 5h2v1h-2zM14 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM3 6h1v1h-1zM11 6h2v1h-2zM18 6h2v1h-2zM2 7h1v1h-1zM7 7h2v1h-2zM11 7h2v1h-2zM18 7h2v1h-2zM8 8h2v1h-2zM13 8h1v1h-1zM17 8h2v1h-2zM6 9h2v1h-2zM13 9h1v1h-1zM17 9h2v1h-2zM6 10h1v1h-1zM12 10h1v1h-1zM15 10h3v1h-3zM6 11h1v1h-1zM12 11h2v1h-2zM17 11h2v1h-2zM7 12h1v1h-1zM10 12h3v1h-3zM18 12h1v1h-1zM8 13h1v1h-1zM11 13h2v1h-2zM18 13h1v1h-1zM9 14h2v1h-2zM12 14h3v1h-3zM10 15h2v1h-2zM14 15h2v1h-2zM16 16h2v1h-2zM15 17h2v1h-2zM12 18h1v1h-1zM16 18h1v1h-1zM14 19h2v1h-2zM14 20h2v1h-2zM14 21h1v1h-1zM14 22h3v1h-3zM14 23h1v1h-1z"/><path fill="#86333b" d="M20 1h1v1h-1zM19 3h1v1h-1zM21 3h1v1h-1zM14 4h2v1h-2zM20 4h1v1h-1zM11 5h1v1h-1zM21 5h1v1h-1zM8 6h1v1h-1zM21 6h1v1h-1zM6 7h1v1h-1zM4 8h1v1h-1zM21 9h1v1h-1zM21 10h1v1h-1zM20 11h1v1h-1z"/><path fill="#f58a29" d="M18 2h1v1h-1zM20 2h1v1h-1zM14 3h2v1h-2zM20 3h1v1h-1zM10 4h2v1h-2zM21 4h1v1h-1zM6 5h2v1h-2zM20 5h1v1h-1zM4 6h2v1h-2zM13 6h1v1h-1zM20 6h1v1h-1zM3 7h2v1h-2zM13 7h1v1h-1zM17 7h1v1h-1zM21 7h1v1h-1zM2 8h1v1h-1zM14 8h3v1h-3zM21 8h1v1h-1zM9 9h2v1h-2zM19 9h1v1h-1zM11 10h1v1h-1zM19 10h1v1h-1zM7 11h1v1h-1zM11 11h1v1h-1zM8 12h2v1h-2zM14 12h1v1h-1zM20 12h1v1h-1zM17 13h1v1h-1zM15 14h3v1h-3zM19 14h1v1h-1zM19 15h1v1h-1zM10 16h1v1h-1zM14 16h1v1h-1zM19 16h1v1h-1zM11 17h1v1h-1zM14 17h1v1h-1zM17 17h1v1h-1zM19 17h1v1h-1zM11 18h1v1h-1zM13 18h2v1h-2zM18 18h1v1h-1zM11 19h1v1h-1zM18 19h1v1h-1zM16 20h1v1h-1zM18 20h1v1h-1zM13 21h1v1h-1zM16 21h1v1h-1zM16 23h1v1h-1zM14 24h1v1h-1z"/><path fill="#df3b36" d="M19 2h1v1h-1zM16 3h3v1h-3zM12 4h2v1h-2zM8 5h3v1h-3zM6 6h2v1h-2zM15 6h2v1h-2zM5 7h1v1h-1zM14 7h3v1h-3zM3 8h1v1h-1zM8 10h2v1h-2zM8 11h2v1h-2zM15 12h2v1h-2zM14 13h3v1h-3zM12 16h2v1h-2zM12 17h2v1h-2z"/><path fill="#ffe781" d="M16 4h2v1h-2zM12 5h2v1h-2zM18 5h1v1h-1zM9 6h2v1h-2zM9 7h1v1h-1zM6 8h1v1h-1zM10 8h2v1h-2zM19 8h1v1h-1zM5 9h1v1h-1zM14 9h2v1h-2zM5 10h1v1h-1zM13 10h2v1h-2zM18 10h1v1h-1zM14 11h1v1h-1zM13 12h1v1h-1zM9 13h1v1h-1zM13 13h1v1h-1zM11 14h1v1h-1zM17 15h1v1h-1zM15 16h1v1h-1zM13 19h1v1h-1zM16 19h1v1h-1zM13 20h1v1h-1zM15 21h1v1h-1z"/><path fill="#9c2536" d="M15 5h2v1h-2zM14 6h1v1h-1zM17 6h1v1h-1zM8 9h1v1h-1zM7 10h1v1h-1zM10 10h1v1h-1zM10 11h1v1h-1zM15 11h2v1h-2zM17 12h1v1h-1zM12 15h2v1h-2zM11 16h1v1h-1z"/></g><g id="supportPixels">
+   <path fill="#240e32" d="M7 3h7v2h2V3h7v1h2v2h2v8h-2v2h-2v2h-2v2h-3v2h-2v1h-2v-1h-2v-2H9v-2H7v-2H5v-2H3V6h2V4h2z"/>
+   <path fill="#ac194f" d="M7 4h6v1h2v1h1V5h1V4h6v1h2v2h1v6h-2v2h-2v2h-2v2h-3v2h-2v1h-1v-1h-1v-2h-3v-2H8v-2H6v-2H4V7h1V5h2z"/>
+   <path fill="#f6284f" d="M7 4h6v1h1v1h2V5h2V4h5v1h1v2h1v5h-2v2h-2v2h-3v2h-2v2h-2v-1h-2v-2h-2v-2H8v-2H6v-2H4V7h1V5h2z"/>
+   <path fill="#ff6379" d="M7 4h6v1h1v2h3V5h1V4h5v1h1v2h-4v1h-4v2h-4v2H7v-1H5V7h1V5h1z"/>
+   <path fill="#ffacc3" d="M7 4h6v1H8v1H6v2H5V6h1V5h1zM18 4h5v1h-5zM23 5h1v1h-1zM21 15h1v1h-1zM19 17h1v1h-1z"/>
+   <path fill="#fff5ec" d="M8 5h3v1H9v1H8v2H6V7h1V6h1zM19 4h2v1h-2zM5 10h1v1H5z"/>
+   <path fill="#811640" d="M15 6h5v2h-1v2h2v2h-2v2h-2v2h-2v2h-3v-3h1v-1h-3v-2h1v-2h2V8h2z"/>
+   <path fill="#ffc638" d="M15 6h4v1h-1v2h-1v1h3v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v1h-1v-2h1v-2h-3v-1h1v-2h1V9h1V7h1z"/>
+   <path fill="#fff9ce" d="M15 6h4v1h-2v2h-1v1h3v1h-2v1h-1v1h-1v2h-1v-3h-2v-1h1V9h1V7h1z"/>
+  </g></defs></svg>
+<main>
+<section aria-label="About RyuX Games">
+<div class="brand" role="img" aria-label="RyuX Games">
+<svg viewBox="21 181 782 300" aria-hidden="true">
+<defs>
+<linearGradient id="chrome" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".46" stop-color="#88f8ff"/><stop offset=".49" stop-color="#34acff"/><stop offset="1" stop-color="#8667ff"/></linearGradient>
+<path id="ryux" d="M34 201H93V230L121 196L204 278L145 339L202 401L160 443L102 385L35 446Z M92 270L111 286L92 304Z M229 244L284 194V279L314 307V204L371 259V397L328 442H187L241 387H302L229 306Z M385 259L438 205V321L483 367V205H538V391L489 450L385 349Z M547 252L587 211L661 285L731 213L773 254L702 327L787 414L747 454L660 368L578 452H506L622 326Z" fill-rule="evenodd"/>
+</defs>
+<use href="#ryux" y="13" fill="#403689" stroke="#382c70" stroke-width="15"/>
+<use href="#ryux" fill="url(#chrome)" stroke="#d7faff" stroke-width="7" stroke-linejoin="round"/>
+</svg><span>GAMES</span>
+</div>
+<div class="bio">
+
+<p><strong>Hi, I’m Patrick!</strong>I’ve been part of the retro gaming scene since the ’90s, back when we’d hang out in IRC channels on mIRC. I’m the solo developer behind RyuX Games, and every one of these games is a passion project.</p>
+</div>
+<ul class="projects">
+<li>
+<svg viewBox="0 0 26 22" aria-hidden="true">
+<g fill="none" stroke="#e0e5ff" stroke-width="2"><circle cx="6" cy="15" r="5"/><circle cx="20" cy="15" r="5"/></g>
+<path d="M6 15l4-8h8l-5 8H6m7 0L9 5m11 10L17 4h4v2" fill="none" stroke="#53f7d8" stroke-width="2"/><path d="M6 3h6v2H6zM12 14h3v3h-3z" fill="#ffcb4b"/>
+</svg>
+<div><h2><a href="/">VeloRush – World Tour <span aria-hidden="true"></span></a></h2><p>Tour the world in pixels on your indoor bike.</p></div>
+</li>
+<li>
+<svg viewBox="0 0 26 24" aria-hidden="true">
+<path fill="#9d5137" d="M2 19L14 7l4 4L6 23H2z"/><path fill="#ffb356" d="M2 19L14 7l2 2L4 21H2z"/>
+<path fill="#9c83a5" d="M9 5l5-5h2l9 9v3l-5 5h-3L9 9z"/><path fill="#ffdb6b" d="M9 5l5-5h2l9 9-6 6z"/><path fill="#fff5c3" d="M9 5l5-5h2l-5 6z"/><path stroke="#b86036" stroke-width="2" d="M13 9l6-6m-2 10l6-6"/>
+</svg>
+<div><h2>Forged Hammer</h2><p>A game for Sega Saturn and Genesis.</p></div>
+</li>
+<li>
+<svg viewBox="0 0 26 24" aria-hidden="true">
+<path fill="#ed588a" d="M3 9h2v4h3v-3h2V5h2V1h2v4h2v5h2v3h3V9h2v7h2v5h-5v-2h-4v2h-6v-2H6v2H1v-5h2z"/>
+<path fill="#ffe3ec" d="M5 15h4v-3h2V7h4v5h2v3h4v3h-6v-2h-4v2H5z"/><path fill="#59f7ef" d="M12 9h2v5h-2zM2 4h2v3H2zM22 4h2v3h-2z"/><path fill="#ffc144" d="M11 20h4v2h-1v2h-2v-2h-1z"/>
+</svg>
+<div><h2>Arcade Shooter</h2><p>My take on classic arcade shoot ’em ups.</p></div>
+</li>
+</ul>
+</section>
+<section id="giving" aria-labelledby="givingHead">
+<header><svg viewBox="0 0 30 24" aria-hidden="true"><use href="#supportPixels"/></svg><h1 id="givingHead">SUPPORT RYUX GAMES</h1></header>
+<div id="giftBody">
+<strong>Buy me a coffee or a pizza</strong>
+<p>If you enjoy my games, you can help me keep making them. Thanks for playing!</p>
+<noscript><p><a href="https://paypal.me/ryuxsound/">Support me on PayPal</a></p><style>#giveCards,#giving footer{display:none}</style></noscript>
+<div id="giveCards" role="group" aria-label="Choose a contribution">
+<label><input name="vrGift" type="radio" value="5" checked><svg class="cupVR" viewBox="0 0 24 30" aria-hidden="true"><use href="#mug" y="9"/><g fill="#ffeece"><path d="M7 8v-2h1V4H7V2h2v2h1v3H9v1z"/><path d="M12 7V5h1V3h-1V1h2v2h1v3h-1v1z"/><path d="M17 8V6h-1V4h1V3h1v2h-1v1h2v2z"/></g></svg><b>COFFEE <em>€5</em></b><small>Buy me a coffee</small></label>
+<label><input name="vrGift" type="radio" value="10"><svg viewBox="0 0 24 26" aria-hidden="true"><use href="#slice"/></svg><b>PIZZA <em>€10</em></b><small>Buy me a pizza</small></label>
+<label><input name="vrGift" type="radio" value="custom"><svg class="loveVR" viewBox="0 0 30 24" aria-hidden="true"><use href="#supportPixels"/></svg><b>CUSTOM <em>€</em></b><small>Your amount</small></label>
+</div>
+<label id="customVR" hidden>Amount in EUR <input id="giftAmount" inputmode="decimal" maxlength="10" placeholder="0.00" autocomplete="off" aria-describedby="giftStatus"></label>
+<div id="giftStatus" role="status"></div>
+</div>
+<footer>
+<a id="payVR" target="_blank" rel="noopener noreferrer" href="https://paypal.me/ryuxsound/5EUR">SUPPORT VIA PAYPAL <span id="payValue">· €5</span></a>
+<small>One-time gift in EUR. PayPal opens in a new tab.</small>
+</footer>
+</section>
+</main>
+<footer>© 2026 Patrick Paulmichl · RyuX Games</footer>
+<script>
+const cards = document.getElementById('giveCards');
+const custom = document.getElementById('customVR');
+const amount = document.getElementById('giftAmount');
+const pay = document.getElementById('payVR');
+function updateGift() {
+  const choice = cards.querySelector('input:checked').value;
+  custom.hidden = choice !== 'custom';
+  const raw = amount.value.trim().replace(',', '.');
+  const valid = /^\d{1,7}(?:\.\d{1,2})?$/.test(raw) && Number(raw) > 0;
+  const value = custom.hidden ? choice : valid ? Number(raw).toFixed(2) : '';
+  if (value) pay.href = 'https://paypal.me/ryuxsound/' + value + 'EUR';
+  else pay.removeAttribute('href');
+  pay.setAttribute('aria-disabled', String(!value));
+  document.getElementById('payValue').textContent = value ? '· €' + value : '';
+  document.getElementById('giftStatus').textContent = raw && !value ? 'Enter a positive amount with up to two decimal places.' : '';
+}
+cards.addEventListener('change', updateGift);
+amount.addEventListener('input', updateGift);
+window.addEventListener('pageshow', updateGift);
+</script>
+</body>
+</html>
