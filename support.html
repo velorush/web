@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support RyuX Games · Patrick Paulmichl</title>
 <meta name="theme-color" content="#0c0b22">
-<meta name="description" content="Meet Patrick, the solo developer behind RyuX Games. Explore VeloRush, Forged Hammer and my shooter, or support my passion projects with a coffee or pizza.">
+<meta name="description" content="Meet Patrick, the solo developer behind RyuX Games. Explore VeloRush, Forged Hammer and MANTIDAE, or support my passion projects with a coffee or pizza.">
 <link rel="icon" href="assets/7ee13243f9cc9ae6503eeff6.png">
 <style>
 @font-face{font-family:Jersey;src:url(assets/47405193f6ef4e993e60078d.ttf);font-display:swap}
@@ -77,6 +77,19 @@ h1{font:36px/.95 var(--pixel)}
 #payVR[aria-disabled=true]{background:#2c2d51;border-color:#494971;color:#cecee8;box-shadow:0 3px #101124;cursor:default}
 #giving footer small{display:block;color:#b9b6d7;margin-top:17px;font-size:14px}
 body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;padding:11px}
+
+.shots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:22px}
+.shots a{overflow:hidden;text-decoration:none;background:#0d0c23;border:2px solid #554f83;border-radius:7px;box-shadow:0 3px #09071f;cursor:zoom-in}
+.shots a:hover,.shots a:focus-visible{border-color:var(--mint)}
+.shots img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;image-rendering:pixelated;background:#08091d}
+.shots span{display:flex;align-items:center;justify-content:space-between;padding:5px 8px;font:clamp(16px,2.4vw,20px)/1 var(--pixel);color:#e6e2fc}
+.shots span:after{content:'';flex:none;width:12px;height:12px;background:var(--mint);clip-path:polygon(0 0,40% 0,40% 17%,17% 17%,17% 40%,0 40%,0 0,60% 0,100% 0,100% 40%,83% 40%,83% 17%,60% 17%,60% 0,0 0,0 60%,17% 60%,17% 83%,40% 83%,40% 100%,0 100%,0 60%,0 100%,60% 100%,60% 83%,83% 83%,83% 60%,100% 60%,100% 100%,0 100%)}
+#viewer{padding:0;width:fit-content;max-width:95vw;max-height:94dvh;color:white;border:2px solid #8077b9;background:#10102b;border-radius:9px}
+#viewer::backdrop{background:#060618e6}
+#viewer img{display:block;max-width:94vw;max-height:calc(94dvh - 60px);width:auto;height:auto}
+#viewer form{display:flex;align-items:center;justify-content:space-between;padding:5px 7px 5px 14px;font:24px/1 var(--pixel)}
+#viewer button{background:#242044;color:white;border:1px solid #635e91;cursor:pointer;padding:7px 15px;border-radius:5px;font:21px/1 var(--pixel)}
+#viewer button:hover{color:var(--mint)}
 @media(max-width:1020px){
  main{gap:28px;grid-template-columns:1fr 1.2fr}
  .bio{font-size:16px}.portrait{width:92px}
@@ -150,9 +163,13 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 <path fill="#ed588a" d="M3 9h2v4h3v-3h2V5h2V1h2v4h2v5h2v3h3V9h2v7h2v5h-5v-2h-4v2h-6v-2H6v2H1v-5h2z"/>
 <path fill="#ffe3ec" d="M5 15h4v-3h2V7h4v5h2v3h4v3h-6v-2h-4v2H5z"/><path fill="#59f7ef" d="M12 9h2v5h-2zM2 4h2v3H2zM22 4h2v3h-2z"/><path fill="#ffc144" d="M11 20h4v2h-1v2h-2v-2h-1z"/>
 </svg>
-<div><h2>Arcade Shooter</h2><p>My take on classic arcade shoot ’em ups.</p></div>
+<div><h2>MANTIDAE</h2><p>My take on classic arcade shoot ’em ups.</p></div>
 </li>
 </ul>
+<section class="shots" aria-label="Game screenshots">
+<a href="media/c2e2bc3aeaab5e5a0a69e262.webp" target="_blank" rel="noopener"><img src="media/c2e2bc3aeaab5e5a0a69e262.webp" alt="A cyclist passes a pickup truck on the neon-lit streets of Tokyo." loading="lazy" decoding="async"><span>VeloRush · Tokyo</span></a>
+<a href="media/70c2f798c1e36dc00986f150.webp" target="_blank" rel="noopener"><img src="media/70c2f798c1e36dc00986f150.webp" alt="A cyclist races a small dog in Miami Beach." loading="lazy" decoding="async"><span>VeloRush · Miami</span></a>
+</section>
 </section>
 <section id="giving" aria-labelledby="givingHead">
 <header><svg viewBox="0 0 30 24" aria-hidden="true"><use href="#supportPixels"/></svg><h1 id="givingHead">SUPPORT RYUX GAMES</h1></header>
@@ -179,8 +196,27 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 </footer>
 </section>
 </main>
+<dialog id="viewer" aria-labelledby="shotTitle">
+<img alt="">
+<form method="dialog"><span id="shotTitle"></span><button autofocus>Close</button></form>
+</dialog>
 <footer>© 2026 Patrick Paulmichl · RyuX Games</footer>
 <script>
+const viewer = document.getElementById('viewer');
+if (viewer && viewer.showModal) {
+  for (const tile of document.querySelectorAll('.shots a')) {
+    tile.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+      event.preventDefault();
+      viewer.querySelector('img').src = tile.href;
+      viewer.querySelector('img').alt = tile.querySelector('img').alt;
+      viewer.querySelector('span').textContent = tile.textContent;
+      viewer.showModal();
+    });
+  }
+  viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
+}
+
 const cards = document.getElementById('giveCards');
 const custom = document.getElementById('customVR');
 const amount = document.getElementById('giftAmount');
