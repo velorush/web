@@ -42,6 +42,11 @@ footer{font-size:15px;color:#abb3ce;padding:28px 0}
 #hobbies{display:block}
 .photos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px clamp(12px,2vw,24px);margin-top:28px}
 .photos figure{margin:0}
+.photos .studio{grid-column:1/-1;width:min(100%,851px);justify-self:center}
+.photos .wide{grid-column:span 2}
+.photos .wide img{aspect-ratio:16/10;object-fit:cover}
+.photos .square img{aspect-ratio:1;object-fit:cover}
+.photos .travel img{object-position:center 36%}
 .photos img{display:block;width:100%;height:auto;pointer-events:none;user-select:none;border-bottom:2px solid #67faff}
 .photos figure:nth-child(even) img{border-color:#ff4da6}
 .photos figcaption{margin-top:10px;font:clamp(21px,2.2vw,28px)/1 Jersey,monospace}
@@ -66,14 +71,14 @@ footer{flex-wrap:wrap}
 <div class="banner"><img src="media/ryux-bench.webp" width="1672" height="941" fetchpriority="high" alt="RyuX Games surrounded by CRTs showing the games, with synthesizer boards and a soldering iron on the workbench."></div>
 <section class="intro">
 <div><div class="eyebrow">Solo development studio</div><h1>RyuX Games</h1></div>
-<p><strong>Hi, I’m Patrick Paulmichl.</strong> I’m the solo developer behind RyuX Games. Before I put the RyuX name on a game, I used it for a hobby that took me from making music to building the instruments I played.</p>
+<p><strong>Hi, I’m Patrick Paulmichl.</strong> I’m the solo developer behind RyuX Games. Long before I put the RyuX name on a game, I used it for my electronic music project.</p>
 </section>
 <section id="story">
 <img class="crest" src="media/ryux-crest.webp" width="1254" height="1254" loading="lazy" alt="The blue and gold RyuX Games emblem with a winged disc over a stepped temple.">
 <div>
 <div class="eyebrow">The story behind RyuX</div>
 <h2>From synths to games</h2>
-<p>RyuX started with music production. Building synthesizers became part of the hobby, too. There’s a special kind of satisfaction in turning a knob on a circuit you’ve soldered yourself and hearing it change the sound of a track.</p>
+<p>I started building synths to figure out how my favorite tracks got their sound. In 2012, I took up producing and DJing hitech. I still build custom Eurorack modules and other gadgets to put my own spin on the genre.</p>
 <p>I’d been part of the retro gaming scene since the ’90s, back when we’d meet up on IRC. Over time, those two hobbies came together. I still think about timing and sound, only now I’m also thinking about the instant a hammer lands or a whole swarm breaks apart.</p>
 <p>That’s how RyuX became RyuX Games. Today I’m making Sega homebrew like <a href="support.html#hammer">FORGED HAMMER</a> and <a href="support.html#mantidae">MANTIDAE</a>. I’ve even found a way to bring pixel art to indoor cycling with <a href="support.html#ride">VeloRush</a>.</p>
 <a class="cta" href="support.html#work">Explore the projects →</a>
@@ -81,12 +86,20 @@ footer{flex-wrap:wrap}
 </section>
 <section id="hobbies" aria-labelledby="hobby-title">
 <div class="eyebrow">Personal photo album</div>
-<h2 id="hobby-title">When I’m away from the keyboard</h2>
+<h2 id="hobby-title">Behind RyuX</h2>
+<p>Bangkok, Thailand, is my second home. Here are a few snapshots from my studio, my workbench and my travels.</p>
 <div class="photos">
+<figure class="studio"><img src="media/ryux-hobby-studio.webp" width="851" height="315" loading="lazy" draggable="false" alt="Wearing my robot helmet beside the mixer, keyboard and studio monitors"><figcaption>The original RyuX studio</figcaption></figure>
+<figure class="wide"><img src="media/ryux-hobby-eurorack.webp" width="1120" height="747" loading="lazy" draggable="false" alt="Adjusting a module on my synthesizer among colorful patch cables"><figcaption>Patching my Eurorack</figcaption></figure>
+<figure class="wide"><img src="media/ryux-hobby-booth.webp" width="1120" height="629" loading="lazy" draggable="false" alt="Two of us behind the decks at an outdoor music event"><figcaption>At the DJ booth</figcaption></figure>
 <figure><img src="media/ryux-hobby-music.webp" width="675" height="900" loading="lazy" draggable="false" alt="Electronic music gear with drum pads and headphones"><figcaption>Making beats</figcaption></figure>
 <figure><img src="media/ryux-hobby-retro.webp" width="675" height="900" loading="lazy" draggable="false" alt="Shelves of Japanese video games in a retro game shop"><figcaption>Retro game hunting</figcaption></figure>
 <figure><img src="media/ryux-hobby-food.webp" width="675" height="900" loading="lazy" draggable="false" alt="Stir-fry with rice, a fried egg and sliced cucumber"><figcaption>Thai food</figcaption></figure>
 <figure><img src="media/ryux-hobby-camp.webp" width="675" height="900" loading="lazy" draggable="false" alt="A green tent overlooking a mountain valley"><figcaption>Mountain camping</figcaption></figure>
+<figure class="square"><img src="media/ryux-hobby-mods.webp" width="851" height="851" loading="lazy" draggable="false" alt="New wiring between a handheld console and its display"><figcaption>Handheld mods</figcaption></figure>
+<figure class="square"><img src="media/ryux-hobby-walkman.webp" width="851" height="638" loading="lazy" draggable="false" alt="A Sony Walkman Professional on a mossy log"><figcaption>Analog audio</figcaption></figure>
+<figure class="square"><img src="media/ryux-hobby-city.webp" width="851" height="849" loading="lazy" draggable="false" alt="Taking a break beneath an elevated train in Bangkok"><figcaption>Bangkok</figcaption></figure>
+<figure class="travel square"><img src="media/ryux-hobby-bridge.webp" width="675" height="900" loading="lazy" draggable="false" alt="On a footbridge surrounded by palms"><figcaption>Exploring Thailand</figcaption></figure>
 </div>
 </section>
 </main>
