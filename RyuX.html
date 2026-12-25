@@ -50,7 +50,10 @@ footer{flex-wrap:wrap;font-size:15px;color:#abb3ce;padding:28px 0}
 .photos img{display:block;width:100%;height:auto;pointer-events:none;user-select:none;border-bottom:2px solid #67faff}
 .photos figure:nth-child(even) img{border-color:#ff4da6}
 .photos figcaption{margin-top:10px;font:clamp(21px,2.2vw,28px)/1 Jersey,monospace}
+.photos .road{grid-column:1/-1;display:grid;grid-template-columns:1.5fr .992fr .713fr;gap:inherit}
 @media(max-width:760px){
+.photos .road{grid-template-columns:1fr}
+.photos .road figure{width:100%;max-width:460px;justify-self:center}
 .photos{grid-template-columns:repeat(2,1fr)}
 section{grid-template-columns:1fr;gap:23px}
 .crest{width:min(80%,350px);justify-self:center;order:2}
@@ -87,7 +90,7 @@ footer{flex-wrap:wrap}
 <section id="hobbies" aria-labelledby="hobby-title">
 <div class="eyebrow">Personal photo album</div>
 <h2 id="hobby-title">Behind RyuX</h2>
-<p>Bangkok, Thailand, is my second home. Here are a few snapshots from my studio, my workbench and my travels.</p>
+<p>Bangkok, Thailand, is my second home. When I’m away from the studio and the workbench, I love racing my bike and exploring the world on foot.</p>
 <div class="photos">
 <figure class="studio"><img src="media/ryux-hobby-studio.webp" width="851" height="315" loading="lazy" draggable="false" alt="Wearing my robot helmet beside the mixer, keyboard and studio monitors"><figcaption>The original RyuX studio</figcaption></figure>
 <figure class="wide"><img src="media/ryux-hobby-eurorack.webp" width="1120" height="747" loading="lazy" draggable="false" alt="Adjusting a module on my synthesizer among colorful patch cables"><figcaption>Patching my Eurorack</figcaption></figure>
@@ -100,6 +103,11 @@ footer{flex-wrap:wrap}
 <figure class="square"><img src="media/ryux-hobby-walkman.webp" width="851" height="638" loading="lazy" draggable="false" alt="A Sony Walkman Professional on a mossy log"><figcaption>Analog audio</figcaption></figure>
 <figure class="square"><img src="media/ryux-hobby-city.webp" width="851" height="849" loading="lazy" draggable="false" alt="Taking a break beneath an elevated train in Bangkok"><figcaption>Bangkok</figcaption></figure>
 <figure class="travel square"><img src="media/ryux-hobby-bridge.webp" width="675" height="900" loading="lazy" draggable="false" alt="On a footbridge surrounded by palms"><figcaption>Exploring Thailand</figcaption></figure>
+<div class="road">
+<figure><img src="media/ryux-hobby-imst.webp" width="1920" height="1280" loading="lazy" draggable="false" alt="Holding my trophy on the second step of the podium in Imst"><figcaption>2nd place at the 2026 Imster Radmarathon</figcaption></figure>
+<figure><img src="media/ryux-hobby-attack.webp" width="607" height="612" loading="lazy" draggable="false" alt="Racing low over the handlebars on a mountain road"><figcaption>Launching an attack</figcaption></figure>
+<figure><img src="media/ryux-hobby-nz.webp" width="1284" height="1801" loading="lazy" draggable="false" alt="Hiking with an orange backpack beneath low clouds in New Zealand"><figcaption>Exploring New Zealand</figcaption></figure>
+</div>
 </div>
 </section>
 </main>
