@@ -39,7 +39,14 @@ p a{color:#7eeaff;text-decoration:underline;text-underline-offset:4px}
 .cta{display:inline-block;background:#73f9ff;color:#060e27;font:24px Jersey,monospace;padding:12px 22px;margin-top:27px;box-shadow:4px 4px #6646ff}
 .cta:hover,.cta:focus-visible{background:#ff89cb;color:#100727}
 footer{font-size:15px;color:#abb3ce;padding:28px 0}
+#hobbies{display:block}
+.photos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px clamp(12px,2vw,24px);margin-top:28px}
+.photos figure{margin:0}
+.photos img{display:block;width:100%;height:auto;pointer-events:none;user-select:none;border-bottom:2px solid #67faff}
+.photos figure:nth-child(even) img{border-color:#ff4da6}
+.photos figcaption{margin-top:10px;font:clamp(21px,2.2vw,28px)/1 Jersey,monospace}
 @media(max-width:760px){
+.photos{grid-template-columns:repeat(2,1fr)}
 section{grid-template-columns:1fr;gap:23px}
 .crest{width:min(80%,350px);justify-self:center;order:2}
 nav{font-size:20px}
@@ -70,6 +77,16 @@ footer{flex-wrap:wrap}
 <p>I’d been part of the retro gaming scene since the ’90s, back when we’d meet up on IRC. Over time, those two hobbies came together. I still think about timing and sound, only now I’m also thinking about the instant a hammer lands or a whole swarm breaks apart.</p>
 <p>That’s how RyuX became RyuX Games. Today I’m making Sega homebrew like <a href="support.html#hammer">FORGED HAMMER</a> and <a href="support.html#mantidae">MANTIDAE</a>. I’ve even found a way to bring pixel art to indoor cycling with <a href="support.html#ride">VeloRush</a>.</p>
 <a class="cta" href="support.html#work">Explore the projects →</a>
+</div>
+</section>
+<section id="hobbies" aria-labelledby="hobby-title">
+<div class="eyebrow">Personal photo album</div>
+<h2 id="hobby-title">When I’m away from the keyboard</h2>
+<div class="photos">
+<figure><img src="media/ryux-hobby-music.webp" width="675" height="900" loading="lazy" draggable="false" alt="Electronic music gear with drum pads and headphones"><figcaption>Making beats</figcaption></figure>
+<figure><img src="media/ryux-hobby-retro.webp" width="675" height="900" loading="lazy" draggable="false" alt="Shelves of Japanese video games in a retro game shop"><figcaption>Retro game hunting</figcaption></figure>
+<figure><img src="media/ryux-hobby-food.webp" width="675" height="900" loading="lazy" draggable="false" alt="Stir-fry with rice, a fried egg and sliced cucumber"><figcaption>Thai food</figcaption></figure>
+<figure><img src="media/ryux-hobby-camp.webp" width="675" height="900" loading="lazy" draggable="false" alt="A green tent overlooking a mountain valley"><figcaption>Mountain camping</figcaption></figure>
 </div>
 </section>
 </main>
