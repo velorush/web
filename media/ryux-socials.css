@@ -1,0 +1,23 @@
+footer .ryux-socials {
+  display:flex;
+  flex:0 0 100%;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:center;
+  gap:4px 24px;
+  padding-top:12px;
+  border-top:1px solid #393457;
+  font:600 15px/1.35 system-ui,sans-serif;
+}
+footer .ryux-socials a {
+  display:inline-flex;
+  align-items:center;
+  min-height:44px;
+  color:#73f9ff;
+  text-decoration:none;
+  text-underline-offset:4px;
+}
+footer .ryux-socials a:hover,footer .ryux-socials a:focus-visible {
+  color:#ff93c4;
+  text-decoration:underline;
+}
