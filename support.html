@@ -32,7 +32,7 @@
         "item": {
           "@type": "VideoGame",
           "name": "VeloRush – World Tour",
-          "description": "A multiplayer indoor cycling game with pixel art routes through mountains, cities and deserts.",
+          "description": "A multiplayer indoor cycling game for Android, PC/Web and PC/EXE with pixel art routes through mountains, cities and deserts.",
           "url": "https://velorush.cc/support.html#ride"
         }
       },
@@ -87,8 +87,9 @@ svg{display:block}
 a{color:inherit;text-underline-offset:4px}
 a:focus-visible,input:focus-visible,#giveCards label:has(:focus-visible){outline:3px solid var(--gold);outline-offset:4px}
 .brand{width:205px;text-align:center;filter:drop-shadow(0 4px #070621);margin-bottom:20px}
-.brand span{display:flex;align-items:center;gap:8px;font:26px/.9 var(--pixel);letter-spacing:7px;margin:4px 0 0 6px}
-.brand span:before,.brand span:after{content:"";height:4px;box-shadow:0 2px #8e3f81;background:#fa81b8;flex:1}
+.brand>svg{display:block;width:100%}
+.brand span{color:#ffdcf7;text-shadow:0 2px #c12d85;display:flex;align-items:center;gap:8px;font:26px/.9 var(--pixel);letter-spacing:7px;margin:4px 0 0 6px}
+.brand span:before,.brand span:after{content:"";height:4px;box-shadow:0 2px #8e3f81;background:#ff419d;flex:1}
 .brand span:before{margin-left:-5px}.brand span:after{margin-left:-6px}
 .bio{display:flex;align-items:center;gap:19px;color:#e3def5;text-wrap:pretty}
 .portrait{position:relative;overflow:hidden;width:112px;height:auto;flex:none;border:3px solid #8781c1;border-radius:8px;box-shadow:0 4px #09071e}
@@ -236,11 +237,17 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 <div class="brand" role="img" aria-label="RyuX Games">
 <svg viewBox="21 181 782 300" aria-hidden="true">
 <defs>
-<linearGradient id="chrome" x2="0" y2="1"><stop stop-color="#fff"/><stop offset=".46" stop-color="#88f8ff"/><stop offset=".49" stop-color="#34acff"/><stop offset="1" stop-color="#8667ff"/></linearGradient>
+<linearGradient id="chrome" x2="0" y2="1">
+ <stop stop-color="#c5ffff"/><stop offset=".14" stop-color="#27faff"/>
+ <stop offset=".46" stop-color="#009aff"/><stop offset=".49" stop-color="#68ffff"/>
+ <stop offset=".49" stop-color="#1725a9"/><stop offset=".75" stop-color="#5352ff"/>
+ <stop offset=".94" stop-color="#ad5aff"/><stop offset="1" stop-color="#ff94ee"/>
+</linearGradient>
 <path id="ryux" d="M34 201H93V230L121 196L204 278L145 339L202 401L160 443L102 385L35 446Z M92 270L111 286L92 304Z M229 244L284 194V279L314 307V204L371 259V397L328 442H187L241 387H302L229 306Z M385 259L438 205V321L483 367V205H538V391L489 450L385 349Z M547 252L587 211L661 285L731 213L773 254L702 327L787 414L747 454L660 368L578 452H506L622 326Z" fill-rule="evenodd"/>
 </defs>
-<use href="#ryux" y="13" fill="#403689" stroke="#382c70" stroke-width="15"/>
-<use href="#ryux" fill="url(#chrome)" stroke="#d7faff" stroke-width="7" stroke-linejoin="round"/>
+<use href="#ryux" y="12" fill="#411391" stroke="#10082e" stroke-width="19" stroke-linejoin="round"/>
+<use href="#ryux" y="10" fill="#5019b3" stroke="#853cff" stroke-width="8" stroke-linejoin="round"/>
+<use href="#ryux" fill="url(#chrome)" stroke="#93ffff" stroke-width="4" stroke-linejoin="round"/>
 </svg><span>GAMES</span>
 </div>
 <div class="bio">
@@ -255,13 +262,13 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 <li class="ride"><a href="#ride"><svg viewBox="0 0 26 22" aria-hidden="true">
 <g fill="none" stroke="#e0e5ff" stroke-width="2"><circle cx="6" cy="15" r="5"/><circle cx="20" cy="15" r="5"/></g>
 <path d="M6 15l4-8h8l-5 8H6m7 0L9 5m11 10L17 4h4v2" fill="none" stroke="#53f7d8" stroke-width="2"/><path d="M6 3h6v2H6zM12 14h3v3h-3z" fill="#ffcb4b"/>
-</svg><div>VeloRush – World Tour<p>Indoor cycling</p></div></a></li>
+</svg><div>VeloRush – World Tour<p>Indoor Cycling / Multi Platform / <span style="display:inline-block">Android - PC/Web and PC/EXE</span></p></div></a></li>
 <li class="mantidae"><a href="#mantidae"><svg viewBox="0 0 26 24" aria-hidden="true">
 <path fill="#ed588a" d="M3 9h2v4h3v-3h2V5h2V1h2v4h2v5h2v3h3V9h2v7h2v5h-5v-2h-4v2h-6v-2H6v2H1v-5h2z"/>
 <path fill="#ffe3ec" d="M5 15h4v-3h2V7h4v5h2v3h4v3h-6v-2h-4v2H5z"/><path fill="#59f7ef" d="M12 9h2v5h-2zM2 4h2v3H2zM22 4h2v3h-2z"/><path fill="#ffc144" d="M11 20h4v2h-1v2h-2v-2h-1z"/>
 </svg><div>MANTIDAE<p>Sega Saturn</p></div></a></li>
 <li class="emu"><a href="#emu"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M1 3h22v15H1zM3 5v11h18V5zM6 20h12v2H6zM6 7h12v2H6zM6 11h12v2H6z"/></svg><div>eX-dR1VE<p>Windows x64</p></div></a></li>
-<li class="enki"><a href="#enki"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M11 1h2v4h3v3h4v3h3v2h-3v3h-4v3h-3v4h-2v-4H8v-3H4v-3H1v-2h3V8h4V5h3zM8 9v6h8V9z"/></svg><div>ENKI SENTINEL<p>Sega Saturn · New game</p></div></a></li></ul></section>
+<li class="enki"><a href="#enki"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M11 1h2v4h3v3h4v3h3v2h-3v3h-4v3h-3v4h-2v-4H8v-3H4v-3H1v-2h3V8h4V5h3zM8 9v6h8V9z"/></svg><div>ENKI SENTINEL<p>Sega Saturn</p></div></a></li></ul></section>
 <section id="giving" aria-labelledby="givingHead">
 <header><svg viewBox="0 0 30 24" aria-hidden="true"><use href="#supportPixels"/></svg><h1 id="givingHead">SUPPORT RYUX GAMES</h1></header>
 <div id="giftBody">
@@ -287,7 +294,7 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 <span class="frame hammer"><img src="media/hammer.png" alt="Brann at the forge, Orin facing the Bell Keeper and Lyra fighting in the ruins and jungle." loading="lazy" decoding="async"></span>
 <span class="caption">FORGED HAMMER · Sega Saturn</span></button>
 </div></article>
-<article id="ride" class="ride"><header><small>02 &nbsp; / &nbsp; Indoor cycling</small><h2>VeloRush – World Tour</h2><p>Ride solo or race friends online through neon streets, desert valleys and Alpine villages.</p><a href="/">Play VeloRush ↗</a></header><div class="shots">
+<article id="ride" class="ride"><header><small>02 &nbsp; / &nbsp; Indoor Cycling / Multi Platform / <span style="display:inline-block">Android - PC/Web and PC/EXE</span></small><h2>VeloRush – World Tour</h2><p>Ride solo or race friends online through neon streets, desert valleys and Alpine villages.</p><a href="/">Play VeloRush ↗</a></header><div class="shots">
 <button type="button" data-shot="1" aria-haspopup="dialog" aria-label="Enlarge VeloRush · World Tour gallery">
 <span class="frame ride grid"><img src="media/rc15-pack.png" alt="Multiplayer group ride in the Dolomites with green, pink, yellow and blue jerseys" loading="lazy" decoding="async"><img src="media/rc15-tokyo.png" alt="Tokyo at night" loading="lazy" decoding="async"><img src="media/rc15-banana.png" alt="Death Valley with the Banana wheelie power-up message" loading="lazy" decoding="async"><img src="media/tyrol-hay.png" alt="Tyrol tractor towing a trailer of hay bales" loading="lazy" decoding="async"></span>
 <span class="caption">VeloRush · World Tour</span></button>
@@ -302,7 +309,7 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 <span class="frame emu grid"><img src="media/ex-1.webp" alt="Console menu" loading="lazy" decoding="async"><img src="media/ex-2.webp" alt="PVM display settings" loading="lazy" decoding="async"><img src="media/ex-3.webp" alt="Controller mapping" loading="lazy" decoding="async"><img src="media/ex-6.webp" alt="Hardware diagnostics" loading="lazy" decoding="async"></span>
 <span class="caption">eX-dR1VE · Windows</span></button>
 </div></article>
-<article id="enki" class="enki"><header><small>05 &nbsp; / &nbsp; Sega Saturn · New game</small><h2>ENKI SENTINEL</h2><p>Pilot a starfighter from the cockpit, track enemies on radar and blast your way through the fleet.</p></header><div class="shots">
+<article id="enki" class="enki"><header><small>05 &nbsp; / &nbsp; Sega Saturn</small><h2>ENKI SENTINEL</h2><p>Pilot a starfighter from the cockpit, track enemies on radar and blast your way through the fleet.</p></header><div class="shots">
 <button type="button" data-shot="4" aria-haspopup="dialog" aria-label="Enlarge ENKI SENTINEL · Sega Saturn gallery">
 <span class="frame enki"><img src="media/enki.png" alt="Title menu, enemy formation, laser battle and warp gate." loading="lazy" decoding="async"></span>
 <span class="caption">ENKI SENTINEL · Sega Saturn</span></button>
