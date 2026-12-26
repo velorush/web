@@ -1245,6 +1245,9 @@ flex:none;white-space:nowrap;font-variant-numeric:tabular-nums
 #party.aiSetup #roomServer{margin-top:6px}
 #party #hostChoices,#party .roomBlock p{margin-bottom:0}
 #party #netWhen{min-width:0}
+#party:not(.aiSetup) .raceNowLine{display:flex;align-items:center;gap:10px;min-height:44px;cursor:pointer;color:#41edff;font-weight:800}
+#party #raceNow{width:20px;height:20px;margin:0;accent-color:#00eaff}
+#party #scheduleTime[hidden]{display:none}
 #party #shareHR,#party #battleOn{padding:0}
 @media(max-width:400px){
 #party #riderIdentity{grid-template-columns:1fr;gap:2px}
