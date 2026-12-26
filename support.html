@@ -142,6 +142,12 @@ article small{font:20px var(--pixel);color:var(--soft)}
 article header{font:22px var(--pixel)}
 article p:empty{display:none}article p{font:600 17px/1.45 Barlow,sans-serif;margin:12px 0 18px;color:#dedbf4}
 article a{color:var(--accent)}
+.ride-release{display:block;width:min(100%,224px);margin-bottom:10px;overflow:hidden;border:1px solid #53639a;border-radius:6px;background:#1a193a;text-decoration:none;box-shadow:0 3px #09071f}
+.ride-release img{display:block;width:100%;height:auto}
+.ride-release span{display:flex;align-items:center;gap:7px;padding:5px 8px;font:18px/1 var(--pixel);color:#39f3ff}
+.ride-release strong{font-weight:400;color:#ff65b6}
+.ride-release time{margin-left:auto;color:white;font-size:16px}
+.ride-release:hover,.ride-release:focus-visible{border-color:#39f3ff}
 @media(max-width:855px){article{grid-template-columns:1fr;gap:4px}}
 #giving{background:linear-gradient(125deg,#201e40,#151432 55%);border:2px solid #635e91;box-shadow:inset 0 0 0 3px #0f0d26,0 6px #0a0821,0 18px 56px #05031c70;border-radius:14px;overflow:hidden}
 #giving svg{shape-rendering:crispEdges}
@@ -328,7 +334,11 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 <span class="frame hammer"><img src="media/hammer-desert-dragon.png" alt="Lyra battles skeletons, Orin casts lightning in the jungle and Brann fights by the pyramids and summons a dragon." loading="lazy" decoding="async"></span>
 <span class="caption">FORGED HAMMER · Desert &amp; Dragon</span></button>
 </div></article>
-<article id="ride" class="ride"><header><small>02 &nbsp; / &nbsp; Indoor Cycling / Multi Platform / <span style="display:inline-block">Android - PC/Web and PC/EXE</span></small><h2>VeloRush – World Tour</h2><p>Ride solo or race friends online through neon streets, desert valleys and Alpine villages.</p><a href="https://velorush.cc/">Play VeloRush ↗</a></header><div class="shots">
+<article id="ride" class="ride"><header><small>02 &nbsp; / &nbsp; Indoor Cycling / Multi Platform / <span style="display:inline-block">Android - PC/Web and PC/EXE</span></small><h2>VeloRush – World Tour</h2><p>Ride solo or race friends online through neon streets, desert valleys and Alpine villages.</p>
+<a class="ride-release" href="https://velorush.cc/" aria-label="Play VeloRush – World Tour 1.0.5, out now, 26 December 2026">
+<img src="velorush.webp" width="1320" height="432" alt="VeloRush – World Tour" loading="lazy">
+<span><strong>1.0.5 OUT NOW</strong> <time datetime="2026-12-26">26.12.2026</time> ↗</span>
+</a></header><div class="shots">
 <button type="button" data-shot aria-haspopup="dialog" aria-label="Enlarge VeloRush · World Tour gallery">
 <span class="frame ride grid"><img src="media/rc15-pack.png" alt="Multiplayer group ride in the Dolomites with green, pink, yellow and blue jerseys" loading="lazy" decoding="async"><img src="media/rc15-tokyo.png" alt="Tokyo at night" loading="lazy" decoding="async"><img src="media/rc15-banana.png" alt="Death Valley with the Banana wheelie power-up message" loading="lazy" decoding="async"><img src="media/tyrol-hay.png" alt="Tyrol tractor towing a trailer of hay bales" loading="lazy" decoding="async"></span>
 <span class="caption">VeloRush · World Tour</span></button>
