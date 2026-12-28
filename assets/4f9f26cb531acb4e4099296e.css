@@ -1327,6 +1327,15 @@ i.stageArt.hillPhoto::before{background:var(--hill-sheet) center var(--hill-ligh
 #stages .summitCard:after{content:attr(data-challenge);position:absolute;inset:auto 0 5%;font:19px/.94 Jersey; font-size:min(19cqw,3.8vh);text-align:center;letter-spacing:.025em;transform:skew(-8deg);color:#ffe844;-webkit-text-stroke:3px #1a1031;paint-order:stroke fill;text-shadow:0 2px #be550d,1px 3px #170e30,-1px 3px #170e30;pointer-events:none}
 #lightKeys #flowKey[aria-pressed=true]{color:var(--cyan);background:#113a43;border-color:var(--cyan)}
 #flowKey svg{width:24px;height:24px}
+#flowHint{position:relative;margin:0 auto 0 5px;padding:3px 10px;border:1px solid #467687;
+border-radius:6px;background:#102239;color:#f5fbff;font:18px/1 var(--pixel);pointer-events:none}
+#flowHint::before{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border:6px solid transparent;border-right-color:var(--cyan)}
+#flowHint strong{color:var(--cyan);font-weight:400}
+#flowHint span{display:block;color:#ceddf8}
+@media(max-width:1099px){
+#flowHint{display:none}
+header:has(#flowHint:not([hidden])) #flowKey{border-color:var(--cyan);color:var(--cyan)}
+}
 #world .hud :is(.stats,.time,#zoneName,#zoneSub),#world #points,main footer :is(.course,.trackTop){text-shadow:1px 1px 0 #03041d99}
 #world .hud .stat small{text-shadow:0 1px 0 #03041dc9}
 #world .hud .stat{align-self:stretch}
