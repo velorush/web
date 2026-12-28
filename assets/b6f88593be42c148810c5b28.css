@@ -419,7 +419,7 @@ opacity:var(--crt);
 background:
 radial-gradient(ellipse at center,transparent 58%,rgba(4,1,18,.09) 80%,rgba(2,0,13,.37) 100%),
 linear-gradient(to bottom,#b8e4ff08,transparent 42%,#0602150a 58%,#03001b58 89%,#07001a42) 0 0/100% var(--beam),
-linear-gradient(to right,#ff33220d 0 1px,#34ff650c 1px 2px,#596cff10 2px 3px) 0 0/3px 100%;
+linear-gradient(to right,#ff33220d 0 1px,#34ff650c 1px 2px,#596cff10 2px 3px) 0 0/var(--grille,3px) 100%;
 }
 #title::before{z-index:-2}
 #scene,#titleSky{
@@ -573,7 +573,7 @@ footer:has(#ergGroup){gap:clamp(6px,1.3vw,20px)}
 #finish #exportStatus[data-error]{color:#ffb1b8}
 #uploadInfo p{margin:10px 0 14px}
 #ftpAlert{background:#ffcb54;color:#181327;min-height:44px;width:100%}#ergRead{font-variant-numeric:tabular-nums}#map[data-workout]{min-height:36px}
-#tubeLayer::after,#title:not(.softSky)::before{content:none}#tubeLayer.softCRT::after{content:"";opacity:max(.25,var(--crt,.8))}#scene,#titleSky{filter:none}#gradeFX[hidden]{display:none}
+#tubeLayer::after,#title:not(.softSky)::before{content:none}#tubeLayer.softCRT::after{content:"";opacity:var(--crt,.8)}#scene,#titleSky{filter:none}#gradeFX[hidden]{display:none}
 #fxPick{display:grid;position:relative;place-items:center;width:40px;height:44px;font:20px var(--pixel);cursor:pointer}#liveFX{display:none}#fxPick:focus-within{outline:2px solid cyan}@media(max-width:470px){#rideMusic{width:75px}header .row{gap:3px}}
 #title.softSky::before{z-index:-1;inset:auto auto 37% 50%;opacity:1;background:repeating-linear-gradient(#0000 0 8px,#340c3e 9px 10px),linear-gradient(#70efff,#487dff 55%,#723bf8);box-shadow:0 0 42px #5762dd99}#title.softSky::after{background:radial-gradient(1px 1px at 17px 26px,#fff 60%,transparent) 0 0/113px 81px,radial-gradient(1px 1px at 38px 7px,#7eefff 60%,transparent) 0 0/71px 117px,linear-gradient(#18083c,#5c26bf)}
 #title.softSky{background:repeating-linear-gradient(0deg,#00e5ff61 0 1px,transparent 1px 24px) 0 0/100% 24px,linear-gradient(#301345,#100c24)!important;animation:softRoll 1.6s linear infinite}
@@ -1537,8 +1537,9 @@ header #lightKeys button,header #settings,header #sound,header .tunePick,header 
 #world .rideNotes{top:calc(100% + 4px)}
 #tip{font-size:15px;line-height:.96;padding-block:2px}
 }
-header .row #camera{display:grid;place-items:center;flex:none;padding:0;width:44px;min-width:40px;height:44px}
-header #camera svg{width:28px;height:24px;stroke:none;fill:none;shape-rendering:geometricPrecision}
+header .row #camera{touch-action:manipulation;display:grid;place-items:center;flex:none;padding:0;width:44px;min-width:40px;height:44px}
+header #camera[aria-busy=true]{border-color:var(--cyan)}
+header #camera svg{pointer-events:none;width:28px;height:24px;stroke:none;fill:none;shape-rendering:geometricPrecision}
 @media(max-width:390px){header .row #camera{width:40px}}
 #shotNote{position:fixed;left:50%;bottom:16%;transform:translateX(-50%);background:#0b152efa;border:1px solid var(--cyan);border-radius:6px;box-shadow:0 3px 0 #090e20;padding:8px 16px;font:21px/1.1 var(--pixel);color:var(--cyan);text-align:center;z-index:2000;pointer-events:none}
 #shotNote:empty{display:none}
@@ -1612,7 +1613,7 @@ opacity:var(--crt,.8);
 background:
 radial-gradient(ellipse at center,transparent 58%,#04011217 80%,#02000d5e 100%),
 linear-gradient(to bottom,#b8e4ff12,transparent 42%,#0602151a 56%,#03001bc0 88%,#07001a9c) 0 0/100% var(--beam),
-linear-gradient(to right,#ff33221c 0 1px,#34ff651a 1px 2px,#596cff22 2px 3px) 0 0/3px 100%
+linear-gradient(to right,#ff33221c 0 1px,#34ff651a 1px 2px,#596cff22 2px 3px) 0 0/var(--grille,3px) 100%
 }
 .riderBadge.powered canvas:not(.signal){image-rendering:pixelated}
 #world .hud .rideNotes{width:100%;right:0;gap:6px;flex-wrap:wrap}
