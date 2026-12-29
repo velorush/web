@@ -1108,10 +1108,6 @@ color:#f1edff;border:0;border-radius:3px;background:transparent;box-shadow:none;
 #ergList span{color:#acd8ee}#ergBars{height:clamp(50px,10dvh,85px)}
 @media(max-height:520px) and (min-width:620px){
 #ergPanel{width:min(95vw,850px);display:none}
-#ergPanel[open] #ergScroll{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);column-gap:15px;align-items:center}
-#ergScroll>*{grid-column:1}#ergScroll>.sub,#ergScroll>.ergRules{grid-column:1/-1}#ergScroll>label.spread{grid-column:1;grid-row:2}
-#ergScroll>#ergDiagram{grid-column:2;grid-row:2/6;align-self:start;margin:5px 0}
-#ergScroll>#ergSummary,#ergScroll>label.check{grid-column:1/-1}
 #ergPanel>.spread:first-child h2{margin:0}#ergPanel>.spread.ergActions{padding-block:4px 7px}
 #ergPanel select{width:min(24vw,180px)}#ergPanel .durationRow{margin:0}
 }
@@ -1129,22 +1125,10 @@ color:#f1edff;border:0;border-radius:3px;background:transparent;box-shadow:none;
 #title #riderGrid button{min-width:0;width:8vw;max-width:46px}
 #title #deck #trackDock{width:18vw;max-width:18vw;left:.6%;font-size:clamp(13px,2.4vw,16px)}
 }
-@media(max-height:520px) and (min-width:620px){
-#ergScroll>label.spread{grid-row:2}
-#ergScroll>.durationRow{grid-row:3}
-#ergScroll>#ergQuick{grid-row:4}
-#ergScroll>#ergFixed{grid-row:5}
-#ergPanel #ergMode{max-width:58%}
-}
 #ergPanel[open]{display:flex;flex-direction:column;overflow:hidden}
 #ergPanel>div.spread{flex-shrink:0;position:static}
 #ergScroll{overflow:auto;overscroll-behavior:contain;min-height:0;padding:1px 4px 5px;scroll-padding-block:6px;scrollbar-width:thin}
 #ergScroll>*{min-width:0}
-@media (max-height:520px) and (min-width:620px){
-#ergScroll>label.spread{grid-row:1}#ergScroll>.durationRow{grid-row:2}
-#ergScroll>#ergQuick{grid-row:3}#ergScroll>#ergFixed{grid-row:4}
-#ergScroll>#ergDiagram{grid-row:1/5}#ergScroll #ergLegend{font-size:16px}
-}
 @media (max-height:445px){#ergPanel .spread:first-child{min-height:46px;padding:2px 0}#ergPanel .spread:first-child h2{margin:0}}
 #world .hud{-webkit-text-size-adjust:100%;text-size-adjust:100%;--totals:clamp(262px,21vw,334px)}
 #world .hud .stats{
@@ -1652,49 +1636,19 @@ header #mode,header #liveMode{font-size:11px;overflow-wrap:normal;min-width:0}
 #ftpDoor svg{flex:none;width:26px;height:auto;stroke:none;fill:currentColor;shape-rendering:crispEdges}
 #title #ftpDoor:hover,#title #ftpDoor:focus-visible{background:linear-gradient(#fff4c2,#ffc86e);border-color:#fff}
 #title #ftpDoor:active{transform:translateY(2px);box-shadow:inset 0 2px #f7a94b,0 1px #be5d34,0 3px #130b26}
-dialog#testSetup{width:min(94vw,800px);max-width:94vw;padding:0 20px 18px;background:linear-gradient(130deg,#141735,#0b1026 52%,#141335);border-color:#464b76;box-shadow:0 -2px var(--cyan),0 18px 70px #000b;scrollbar-color:#485070 #10122b}
-#testSetup>.spread{position:sticky;top:0;padding:10px 0;z-index:2;background:#11152d}
 #testSetup h2,.ftpBadge{display:flex;align-items:center;gap:12px;line-height:1;color:white}
-#testSetup h2{font-size:38px;outline:none}
 #testHeading svg,.ftpBadge svg{color:var(--cyan);width:30px;height:30px;filter:drop-shadow(2px 2px #14768b)}
-#testSetup .close{min-width:76px}
-#testSetup #testPlan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));min-width:0;margin:0 0 10px;gap:9px}
-#testPlan legend,.testPairs label{font:18px/1.1 Jersey;color:#c1ccef}
-#testPlan legend{padding:0 0 6px}
-#testPlan label{display:grid;position:relative;grid-template-columns:auto 1fr;align-items:center;column-gap:11px;padding:8px 12px;border:1px solid #494b73;border-radius:6px;cursor:pointer;background:#201f41}
-#testPlan label:hover{border-color:#8f95bc}
-#testPlan input{grid-row:span 2;width:17px;height:17px;margin:0;accent-color:var(--cyan);padding:0}
-#testPlan label:has(input:checked){background:linear-gradient(125deg,#0d394d,#10273e);border-color:var(--cyan);box-shadow:inset 0 -2px var(--cyan);color:var(--cyan)}
-#testPlan span{font:23px/1 Jersey;text-transform:uppercase}
-#testPlan small{font:600 14px/1.25 Barlow,sans-serif;color:#d4def9}
-#testGuide{border:1px solid #343857;background:#090e23;border-radius:6px;overflow:hidden}
-#rampPreview{display:grid;grid-template-columns:1fr 1.35fr 1fr;background:linear-gradient(90deg,#00e5ff09,#ffcf640a,#cc83ff0a)}
-#rampPreview>div{text-transform:uppercase;color:var(--cyan);font:20px/1 Jersey;text-align:center;padding:8px 0}
-#rampPreview>div:nth-child(2){color:#ffda69;border-inline:1px dashed #45496c}
-#rampPreview>div:last-child{color:#c6a9ff}
-#rampPreview svg{display:block;width:100%;height:34px;margin:4px 0;background-image:linear-gradient(#c0c6ff0b 1px,transparent 1px),linear-gradient(90deg,#c0c6ff0b 1px,transparent 1px);background-size:16px 12px}
-#rampPreview span{display:block;color:white;text-transform:none;font-size:17px}
 #rampAdvice,#testSensors,.testSafety,#testSetup .check,#testReplace{font:600 14px/1.32 Barlow,sans-serif}
-#rampAdvice{border-top:1px solid #303556;padding:7px 12px;color:#c9d4f4}
 .testPairs,.rampValues,.rampCharts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
-.testPairs{grid-template-columns:repeat(3,minmax(0,1fr));margin:12px 0 10px;gap:8px 12px}
 .testPairs label{min-width:0}
 #testSetup select{display:flex;width:100%;max-width:100%;margin-top:4px;min-height:44px;font:18px/1 Jersey;padding:5px 10px;text-transform:uppercase;background:#212342;border:1px solid #444d71;border-radius:5px}
-.ftpLink,.ftpChecks{display:flex;align-items:center;gap:12px;justify-content:space-between}
-.ftpLink{border-block:1px solid #373956;padding:5px 0}
 #testSensors{display:flex;gap:9px;align-items:center;color:#abf6ff;white-space:pre-line}
 #testSensors:before{content:"";width:8px;height:8px;flex:none;background:var(--cyan);box-shadow:0 0 9px #00e5ff80}
 #testSensors[data-warning]{color:#ffcd84}
 #testSensors[data-warning]:before{background:#ffbc5f;box-shadow:none}
-#testDevices{color:var(--cyan);border-color:#26738d;background:#10293e}
-.testSafety{color:#ffcbc7;margin:10px 0 4px}
-.testSafety strong{color:#ffad7b}
-#testSetup .check{min-height:44px;margin:0;cursor:pointer}
-#testSetup .check+label{flex-shrink:0}
 #testReplace{color:#ffdb8d;margin:6px 0}
 #testReplace:empty{display:none}
 #beginTest,#acceptFTP{width:100%;min-height:46px;font:24px Jersey}
-#beginTest{margin-top:9px}
 #beginTest:enabled:before{content:"";border-block:8px solid transparent;border-left:12px solid currentColor}
 #testHead,#testFoot{display:none;--sun:#ffda69;--mint:var(--cyan);--rule:#434666}
 body.assess main{min-height:0;grid-template-rows:auto minmax(0,1fr) auto}
@@ -1809,28 +1763,6 @@ white-space:nowrap;border-radius:6px;box-shadow:inset 0 2px #ffffff18,0 2px #040
 #testFeedback{border-left:0;padding-left:0}
 .ftpStops{min-width:clamp(102px,30vw,140px)}
 .testKey{gap:3px}
-}
-@media(max-width:900px){
-.ftpChecks{flex-wrap:wrap;gap:0}
-}
-@media(max-width:700px){
-.testPairs{grid-template-columns:repeat(2,minmax(0,1fr))}
-.testPairs label:first-child{grid-column:1/-1}
-#testSetup #testPlan{gap:5px}
-#testPlan label{padding:8px 4px;gap:3px;grid-template-columns:auto 1fr}
-#testPlan input{grid-row:1;width:13px;height:13px;justify-self:center}
-#testPlan small{grid-column:span 2;text-align:center;font-size:12px}
-#testPlan span{font-size:18px}
-#testSetup select{padding-inline:6px;font-size:16px}
-dialog#testSetup{padding:0 10px 16px}
-}
-@media(max-width:560px){
-#rampPreview>div{font-size:16px}
-#rampPreview span{font-size:14px}
-#testSetup .close{min-width:54px}
-#testHeading svg{width:23px;height:23px}
-#testSetup h2{font-size:32px}
-#testSetup .testPairs{gap:8px}
 }
 @media(max-width:360px){
 #stepTimer span,.ftpElapsed{font-size:12px}
@@ -1978,10 +1910,6 @@ max-width:min(100%,520px);box-sizing:border-box;padding:5px 5px 5px 12px;color:#
 @media(orientation:landscape) and (max-width:560px){
 #title #ftpDoor{font-size:14px;white-space:normal}
 #title #ftpDoor svg{flex:none;width:15px}
-}
-@media(max-width:365px){
-#testSetup .testPairs{grid-template-columns:1fr}
-#testSetup .testPairs label{display:grid;grid-template-columns:31% 1fr;align-items:center;font-size:16px}
 }
 #options #prefs{grid-template-columns:repeat(4,minmax(0,1fr)) 1.3fr}
 #options #stages .summitCard{display:block}
@@ -2722,8 +2650,7 @@ background:linear-gradient(#153856,#0c233e);box-shadow:none;touch-action:manipul
 #testMeters>div:nth-child(3){box-shadow:inset 0 -2px #28e6ff9e}
 #testCount{color:#8ceaff}
 #testStairs{background:linear-gradient(180deg,#121a36,#0b0e24);border-radius:5px}
-#rampPreview,#ergDiagram,#zChart{background-color:#090f26}
-#rampPreview svg{background-size:16.667% 12px}
+#ergDiagram,#zChart{background-color:#090f26}
 main>footer:has(#zRide:not([hidden])){
 --dockGap:clamp(7px,1vw,18px);--dockKey:clamp(36px,4.7vh,46px);
 display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr) auto;
@@ -2877,9 +2804,6 @@ footer:has(#zRide:not([hidden])) #action,footer:has(#zRide:not([hidden])) #stop,
 #ergList div{border-left:3px solid var(--zone);padding-left:7px}
 #ergList div.current{background:#203250;color:#fff4bb}
 #ergBars,#zChart{background-image:linear-gradient(#63769d2b 1px,transparent 1px),linear-gradient(90deg,#63769d20 1px,transparent 1px);background-size:10% 25%}
-#zTools .calmOption,#testSetup .calmOption{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:5px 8px;margin:6px 0;background:#112940;border:1px solid #34718a;border-radius:6px;color:var(--cyan)}
-#zTools .calmOption label,#testSetup .calmOption label{display:flex;align-items:center;gap:8px;font:400 clamp(16px,2vw,20px)/1 var(--pixel);cursor:pointer;margin:0}
-#zTools .calmOption input,#testSetup .calmOption input{width:20px;height:20px;min-height:0;accent-color:var(--cyan);flex:none}
 .calmOption button{font:400 17px var(--pixel);min-height:34px;padding:4px 10px}
 #transfer{margin:12px 0;padding:0 12px 10px;background:#0e1e35;border:1px solid #3a617c;border-radius:8px}
 #transfer p{margin:6px 0 0}
@@ -3003,6 +2927,206 @@ main header #connect .btRune{display:block;width:17px;height:20px}
 #world .hud #zoneSub{font-size:11px}
 }
 @media(min-width:981px) and (min-height:520px){#world .hud #zoneName{font-size:clamp(17px,1.52vw,22px)}}
+:is(#ergPanel:not(.zOpen),dialog#testSetup){
+width:min(96vw,960px);max-width:96vw;max-height:94dvh;padding:0 clamp(8px,1.35vw,18px);
+background:linear-gradient(123deg,#191b39,#10112a 70%);border-color:#464b76;box-shadow:0 -2px var(--cyan),0 18px 70px #000b
+}
+#testSetup[open]{display:flex;flex-direction:column;overflow:hidden}
+:is(#ergPanel,#testSetup)>.spread.trainingTop{
+display:flex;flex:none;align-items:center;justify-content:space-between;gap:12px;
+padding:10px 0;background:transparent;position:static;min-height:0;border-bottom:1px solid #343959
+}
+.trainingTop h2,#testHeading{margin:0;outline:0;font:400 clamp(27px,3.8vw,36px)/1 var(--pixel);white-space:nowrap}
+#testHeading svg{width:.82em;height:.82em}
+.sessionTools,.sessionTools .calmOption,.sessionTools .calmOption label{display:flex;align-items:center;gap:7px}
+.sessionTools{margin-left:auto}
+.sessionTools .calmOption{padding:0 6px 0 15px;border-left:1px solid #40476d;margin-left:6px;gap:12px}
+:is(#ergPanel,#testSetup) .sessionTools button{min-height:38px;min-width:0;padding:4px 10px;font:400 clamp(16px,2.1vw,19px)/1 var(--pixel);color:#bfecff;border:1px solid #405578;background:linear-gradient(#1b3553,#12243c);border-radius:5px}
+:is(#ergPanel,#testSetup) .sessionTools button:hover{color:white;border-color:var(--cyan)}
+:is(#ergPanel,#testSetup) .calmOption label{margin:0;white-space:nowrap;color:var(--cyan);font:400 19px/1 var(--pixel);cursor:pointer}
+.sessionTools .calmOption input{flex:none;width:19px;height:19px;min-height:0;accent-color:var(--cyan);margin:0}
+:is(#ergPanel,#testSetup) .trainingTop .close{min-width:60px;padding:4px 10px;min-height:38px;font:400 18px/1 var(--pixel)}
+#ergPanel:not(.zOpen) #zTools{padding:0}
+#ergPanel:not(.zOpen) #zProblem:not([hidden]){margin:4px 0}
+.trainingBody{
+display:grid;grid-template-columns:minmax(0,.94fr) minmax(0,1.06fr);gap:10px 16px;
+min-height:0;align-items:start;overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#555d85 transparent
+}
+#ergScroll,#setupScroll{padding:14px 3px 7px}
+.trainingBody>*{min-width:0}
+.trainingGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;container-type:inline-size}
+#ergPanel #ergLibrary button,#testPlan label{
+position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+gap:6px;padding:8px 2px 10px;min-width:0;min-height:78px;cursor:pointer;background:linear-gradient(#242a48,#1a1e39);
+color:#e4ebff;border:1px solid #474f74;border-radius:6px;box-shadow:inset 0 -3px #11142a;
+font:400 clamp(16px,4.95cqw,22px)/1 var(--pixel);text-transform:uppercase
+}
+#ergPanel #ergLibrary button:hover,#testPlan label:hover{border-color:var(--tone)}
+#ergPanel #ergLibrary button[aria-pressed=true],#testPlan label:has(input:checked){
+color:var(--tone);border-color:var(--tone);box-shadow:inset 0 -3px var(--tone);
+background:linear-gradient(to top,color-mix(in srgb,var(--tone) 21%,#151935),#161d38)
+}
+.trainingGrid svg{display:block;color:var(--tone);width:68%;max-width:90px;height:26px}
+.trainingGrid span{white-space:nowrap}
+.trainingGrid :is(button:focus-visible,label:has(input:focus-visible)){outline:2px solid white;outline-offset:1px}
+#ergPanel #ergChoose .durationRow{margin-top:9px;flex-wrap:nowrap}
+#ergPanel #ergMinutes{min-height:38px;text-align:center;color:#fff}
+#ergPanel #ergQuick button{padding-inline:0}
+.trainingOverview{background:linear-gradient(160deg,#1d2341,#101429);border:1px solid #474f78;border-radius:8px;padding:14px}
+.profileHead,#ergPanel #ergLegend{display:flex;gap:5px;align-items:center;justify-content:space-between}
+.profileHead strong{color:var(--tone);font:400 33px/1 var(--pixel)}
+.profileHead span{color:#f3f6ff;font:400 21px/1 var(--pixel);white-space:nowrap}
+.profileLine{font:400 20px/1.2 var(--pixel);margin:4px 0;color:white}
+#ergPanel #ergDiagram{border:0;padding:0;background:none;margin-top:8px}
+#ergBars,#rampPreview{display:block;width:100%;margin:0;height:clamp(80px,13dvh,118px);background:repeating-linear-gradient(#0e142b 0 19%,#242b4c 19% 20%);border-radius:4px}
+#ergPanel #ergLegend{color:#abbedd;font:600 13px/1.25 Barlow,sans-serif;margin:3px 0 10px}
+#ergDiagram .ergPair,#rampPhases{background:#12162d;border:1px solid #303759;border-radius:5px;padding:8px 10px}
+#ergDiagram .ergPair>div+div,#rampPhases>div+div{padding-left:12px;border-left:1px solid #343953}
+#ergGuide,#rampAdvice{margin:10px 0 6px;color:#d4def2;font:600 15px/1.2 Barlow,sans-serif}
+#ergPanel #ergSteps summary,#ergSettings summary{font:400 19px/1.2 var(--pixel);cursor:pointer;color:#79e3fc;padding:4px 0;min-height:28px}
+#ergSettings,#testCheck{grid-column:1/-1}
+#ergPanel #ftpAlert{width:100%;color:#ffdc81;font-size:19px}
+#ergPanel #ergSummary{margin:0;color:#a8bedd;font:600 14px/1.25 Barlow,sans-serif;flex:1}
+#ergPanel:has(#ergApply:disabled) #ergSummary{color:#ffd27c}
+#ergPanel>.spread.ergActions,#testSetup>.testActions{display:flex;align-items:center;gap:10px;justify-content:space-between;flex:none;margin:0;padding:10px 0;border-top:1px solid #40476b;background:transparent;flex-wrap:nowrap}
+#ergPanel #ergApply,#testSetup #beginTest{flex:0 0 min(38%,285px);font:400 24px/1 var(--pixel);min-height:44px}
+#testPlan{padding:0;border:none;min-width:0;margin:0}
+#testPlan legend,.testPairs label{font:19px/1.1 var(--pixel);color:#c1ccef}
+#testPlan legend{padding:0 0 6px}
+#testPlan input{position:absolute;width:1px;height:1px;opacity:0}
+#testPlan small{text-transform:none;font:600 clamp(12px,3.4cqw,14px)/1.15 Barlow,sans-serif;color:#c5d5ef}
+#testPlan label{gap:4px}
+#testSetup .testPairs{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);margin:15px 0 0;gap:12px}
+.testPairs label:first-child{grid-column:1/-1}
+#rampPreview{margin:8px 0 10px}
+#rampPhases{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:5px;color:#bfd0ee;font:600 14px/1.15 Barlow,sans-serif}
+#rampPhases small,#rampPhases b{display:block;font:400 18px/1.15 var(--pixel);color:#78c7ff;text-transform:uppercase}
+#rampPhases>div:nth-child(2) small{color:var(--tone)}
+#rampPhases>div:last-child small{color:#aebbff}
+#rampPhases b{font-size:20px;text-transform:none;color:white;margin:1px 0}
+.testSafety{margin:0 0 3px;padding:9px 12px;border-left:3px solid #eb976b;border-radius:3px;color:#ffe1d8;background:#41273788}
+.testSafety strong{color:#ffb579}
+#testSetup .check{display:flex;align-items:center;gap:8px;cursor:pointer;margin:0;min-height:44px;color:white}
+#testSetup .check input{accent-color:var(--cyan);flex:none}
+#ftpPast:empty{margin:0}
+@media(min-width:660px) and (max-width:820px){
+.trainingBody{gap:8px}
+.trainingTop .sessionTools{gap:4px}
+:is(#ergPanel,#testSetup) .sessionTools button{padding-inline:6px}
+.sessionTools .calmOption{padding:0 3px 0 8px;gap:6px}
+.trainingOverview{padding:9px}
+#rampPhases b{font-size:17px}
+}
+@media(max-height:560px){
+:is(#ergPanel:not(.zOpen),dialog#testSetup){max-height:98dvh}
+:is(#ergPanel,#testSetup)>.spread.trainingTop{min-height:38px;padding:4px 0;gap:6px}
+.trainingTop h2,#testHeading{font-size:26px}
+:is(#ergPanel,#testSetup) .trainingTop .close,:is(#ergPanel,#testSetup) .sessionTools button{min-height:33px;font-size:16px}
+:is(#ergPanel,#testSetup) .calmOption label{font-size:16px}
+#ergScroll,#setupScroll{gap:6px 10px;padding-block:6px}
+.trainingGrid{gap:5px}
+#ergPanel #ergLibrary button,#testPlan label{min-height:clamp(46px,14.4dvh,65px);padding:4px 1px 6px;gap:3px;font-size:clamp(15px,5cqw,20px)}
+.trainingGrid svg{height:clamp(16px,5.1dvh,23px)}
+#ergPanel #ergChoose .durationRow{margin:4px 0 0;font-size:17px}
+#ergPanel #ergQuick{margin:3px 0}
+#ergPanel #ergQuick button,#ergPanel #ergMinutes{min-height:34px;padding-block:2px;font-size:19px}
+.trainingOverview{padding:7px 9px}
+.profileHead strong{font-size:25px}
+.profileHead span,.profileLine{font-size:18px}
+.profileLine{margin:2px 0}
+#ergBars,#rampPreview{height:clamp(48px,15dvh,85px)}
+#ergPanel #ergDiagram,#rampPreview{margin-top:4px}
+#rampPreview{margin-bottom:5px}
+#ergDiagram .ergPair,#rampPhases{padding:4px 6px}
+#ergDiagram .ergPair :is(small,b),#rampPhases :is(small,b){font-size:16px}
+#ergPanel #ergLegend{margin:1px 0 3px;font-size:12px}
+#ergGuide,#rampAdvice{font-size:13px;margin:5px 0 2px}
+#rampPhases{font-size:12px}
+#testSetup .testPairs{gap:6px;margin-top:7px}
+#testPlan legend,.testPairs label{font-size:16px}
+#testSetup :is(.trackFace,select){min-height:34px;font-size:16px;margin-top:1px}
+#testPlan legend{padding-bottom:4px}
+#testPlan label{gap:1px}
+#testCheck .testSafety{padding:5px 8px}
+#ergPanel #ergSummary,#testSensors,#testSetup .check,.testSafety{font-size:13px;line-height:1.16}
+#testSetup .check{min-height:34px}
+#ergPanel>.spread.ergActions,#testSetup>.testActions{padding:4px 0}
+#ergPanel #ergApply,#ergPanel #ergCancel,#testSetup #beginTest{font-size:21px;min-height:36px;padding:3px}
+}
+@media(max-width:659px){
+.trainingBody{grid-template-columns:minmax(0,1fr);gap:8px}
+#ergScroll,#setupScroll{padding-block:8px}
+.trainingOverview{padding:8px}
+.profileHead strong{font-size:26px}
+.profileHead span,.profileLine{font-size:17px}
+.trainingGrid{gap:5px}
+#ergPanel #ergLibrary button,#testPlan label{min-height:53px;padding:4px 1px 7px;gap:3px;font-size:clamp(14px,5.3cqw,20px)}
+.trainingGrid svg{height:20px}
+#ergPanel #ergChoose .durationRow{margin-top:4px}
+#ergPanel #ergQuick{margin:3px 0}
+#ergPanel #ergQuick button{min-height:36px}
+#ergPanel #ergSummary,#testSensors{font-size:13px}
+#ergPanel #ergApply,#ergPanel #ergCancel,#testSetup #beginTest{font-size:19px;padding:4px;flex:auto;width:auto}
+#ergPanel #ergSummary,#testSensors{flex-basis:100%}
+#ergPanel>.spread.ergActions,#testSetup>.testActions{flex-wrap:wrap;gap:6px}
+#ergBars,#rampPreview{height:72px}
+#testSetup .testPairs{gap:6px;margin-top:9px}
+#rampPhases b{font-size:16px}
+}
+@media(max-width:659px),(max-width:820px) and (min-height:561px){
+:is(#ergPanel,#testSetup)>.spread.trainingTop{flex-wrap:wrap;gap:6px;padding-block:6px}
+.sessionTools{order:3;justify-content:space-between;width:100%;gap:4px}
+.sessionTools .calmOption{gap:5px;padding:0;margin-left:auto;border:0}
+:is(#ergPanel,#testSetup) .sessionTools :is(label,button){min-height:34px;font-size:16px;padding:3px}
+}
+@media(max-width:380px){
+#ergPanel .sessionTools{display:grid;grid-template-columns:1fr 1fr}
+#ergPanel .sessionTools .calmOption{grid-column:1/-1;justify-content:space-between;width:100%}
+#rampPhases>div+div{padding-left:4px}
+}
+@media(min-width:660px) and (max-height:384px){
+#ergChoose{display:grid;grid-template-columns:minmax(0,1fr) 82px;gap:7px}
+#ergLibrary{grid-column:1/-1}
+#ergPanel #ergChoose .durationRow{grid-area:2/2;gap:4px;margin:0}
+#ergChoose .durationRow span{display:none}
+#ergPanel #ergMinutes{width:53px;padding:2px}
+#ergPanel #ergQuick{grid-area:2/1;gap:3px;margin:0}
+#ergPanel #ergQuick button{font-size:17px}
+}
+@media(max-height:425px),(max-width:659px){
+#testPlan legend,#rampLine{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#testSetup .testPairs{margin-top:5px;gap:4px 8px}
+#testGuide{padding:5px 8px}
+#rampPhases{padding:3px 6px}
+#rampPreview{margin:4px 0}
+#rampAdvice{margin:4px 0 0}
+#setupScroll{gap:4px 10px;padding-block:5px}
+#testSetup #testCheck .testSafety{padding:5px 8px;margin-bottom:1px}
+}
+@media(min-width:660px) and (max-height:425px){
+#testPlan label{padding-block:3px 5px}
+#testSetup .testPairs label{font-size:15px}
+#testSetup .testPairs :is(select,.trackFace){min-height:32px}
+#rampPreview{height:clamp(39px,11dvh,48px)}
+#testGuide .profileHead strong{font-size:23px}
+#testSetup #testReady{margin-block:0}
+#testSetup .check{min-height:32px}
+}
+@media(max-width:659px){
+dialog#testSetup{max-height:98dvh}
+#testSetup .testPairs label:first-child{display:grid;grid-template-columns:24% minmax(0,1fr);align-items:center}
+#testSetup .testPairs :is(select,.trackFace){min-height:38px}
+}
+@media(max-width:659px) and (max-height:780px){
+#rampPreview{height:48px}
+#testSetup .testPairs :is(select,.trackFace){min-height:34px}
+#testPlan label{gap:2px;padding-block:2px 4px}
+#testSetup .check,.testSafety{font-size:13px;line-height:1.18}
+}
+#ergPanel.zOpen .trainingTop{flex-wrap:wrap;gap:6px;padding-block:6px}
+#ergPanel.zOpen .sessionTools{order:3;justify-content:space-between;width:100%;margin-left:0}
+#ergPanel.zOpen .sessionTools button{font-size:16px;padding:4px}
+#ergPanel.zOpen .calmOption{padding:0;border:0;margin:0;gap:5px}
 .track{position:relative}
 #rivalMap{display:none;position:absolute;inset:auto auto -5px -5px;width:calc(100% + 10px);height:auto;pointer-events:none;image-rendering:pixelated}
 :is(.competitive,.groupRide) #map{margin-top:24px}
