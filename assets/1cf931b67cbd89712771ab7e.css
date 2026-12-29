@@ -1927,7 +1927,6 @@ max-width:min(100%,520px);box-sizing:border-box;padding:5px 5px 5px 12px;color:#
 #options .trackRow,#options .pairMix{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px 22px}
 #options .trackRow label{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:14px}
 #options .trackRow select{width:100%;max-width:100%;min-width:0;font-size:19px;padding-inline:8px}
-#options .settingPairs:has(#mass)>:last-child{grid-column:span 2}
 #options #roster{grid-template-columns:repeat(4,minmax(0,1fr))}
 #options #roster button{min-width:0}
 #options #audioLegal{grid-column:1/-1;min-width:0;margin:6px 0 2px;border-top:1px solid #39415c;color:#bccbe1;font:600 13px/1.35 Barlow,system-ui,sans-serif;overflow-wrap:anywhere}
@@ -1952,7 +1951,6 @@ max-width:min(100%,520px);box-sizing:border-box;padding:5px 5px 5px 12px;color:#
 #options #stages .stageArt{height:clamp(34px,10vw,46px)}
 }
 @media(max-width:730px){
-#options .settingPairs:has(#mass)>:last-child{grid-column:1/-1}
 #options .optionVoices{grid-template-columns:1fr}
 #options #roster button{padding-inline:1px}
 }
@@ -1963,6 +1961,29 @@ max-width:min(100%,520px);box-sizing:border-box;padding:5px 5px 5px 12px;color:#
 #options #stages{grid-template-columns:repeat(6,minmax(0,1fr))}
 #options #stages button strong{font-size:16px}
 }
+#renderPanel{background:linear-gradient(112deg,#122642,#0a1229 78%);border:1px solid #335478;border-radius:8px;padding:8px 11px;margin:6px 0 11px}
+.renderHeading,#renderHeading,#renderRate{display:flex;align-items:center}
+.renderHeading{gap:10px;font:400 21px/1 var(--pixel);text-transform:uppercase;min-height:26px}
+#renderHeading{gap:7px;color:#eff8ff}
+#renderHeading svg{color:var(--cyan)}
+#renderTier{margin-left:auto;color:var(--cyan);font:700 13px/1 Barlow,sans-serif;letter-spacing:.5px}
+#renderRate{border-left:1px solid #405475;padding-left:9px;justify-content:end;gap:4px;color:#c6d9fc;font-size:17px}
+#rideFPS{min-width:32px;text-align:right;font:400 26px/.95 var(--pixel);color:#ffdc81}
+#renderChoices{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:5px;margin:6px 0}
+#renderChoices button{width:100%;min-width:0;padding:2px;min-height:44px;font:400 21px/1 var(--pixel);color:#c6d9fc;text-transform:uppercase;background:#0a1228;border:1px solid #394d6e;box-shadow:0 2px #030817}
+#renderChoices button[aria-pressed=true]{color:#091731;background:linear-gradient(#79fff3,#28dfde);border-color:#acfefa;box-shadow:0 2px #147a9b}
+#renderChoices button:focus-visible{outline:2px solid #ffdc81;outline-offset:1px}
+#renderHint{font:500 14px/1.2 Barlow,sans-serif;color:#c6d9fc;margin:8px 0 0}
+@media(max-width:540px){
+#renderPanel{padding:7px}
+#renderChoices{grid-template-columns:.75fr .96fr 1.36fr}
+#renderChoices button{font-size:clamp(15px,4.7vw,20px)}
+.renderHeading{font-size:18px;gap:5px}
+#renderTier{font-size:12px;letter-spacing:0}
+#renderRate{padding-left:4px}
+#renderHeading svg{display:none}
+}
+@media(max-width:359px){#renderHeading{font-size:16px}#renderTier{font-size:11px}#renderRate{font-size:15px}}
 #options[open]{display:flex;flex-direction:column;overflow:hidden;max-height:min(96dvh,100% - 12px);padding-bottom:10px}
 #options .optionsBar,#options .done{flex:none}
 #options .prefPage{min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin}
@@ -1983,11 +2004,11 @@ max-width:min(100%,520px);box-sizing:border-box;padding:5px 5px 5px 12px;color:#
 #stageSwitch strong{font-size:18px}
 #stageSwitch span{font-size:12px}
 }
-#options .conditions,#options .skyChecks{grid-template-columns:repeat(2,minmax(0,1fr));margin:4px 0}
-#options .conditions select{max-width:65%;padding-inline:6px}
+#options .rideConditions,#options .skyChecks{grid-template-columns:repeat(2,minmax(0,1fr));margin:4px 0}
+#options .rideConditions select{max-width:65%;padding-inline:6px}
 #options .skyChecks{grid-template-columns:repeat(3,minmax(0,1fr))}
 #options .skyChecks .check{min-height:40px;margin:0}
-#options .rideSetup .spread,#options .conditions .spread{gap:4px}
+#options .rideSetup .spread,#options .rideConditions .spread{gap:4px}
 #options .rideSetup #paceWatts{width:72px}
 #options #pacePanel label:last-child{white-space:nowrap}
 #options .rideSetup select{padding-inline:6px;max-width:66%}
@@ -2000,8 +2021,8 @@ max-width:min(100%,520px);box-sizing:border-box;padding:5px 5px 5px 12px;color:#
 #options #pacePanel{grid-column:1/-1}
 }
 @media(max-width:600px){
-#options .rideSetup fieldset,#options .conditions fieldset{flex-direction:column;align-items:stretch}
-#options .rideSetup select,#options .conditions select{max-width:100%;width:100%;font-size:16px}
+#options .rideSetup fieldset,#options .rideConditions fieldset{flex-direction:column;align-items:stretch}
+#options .rideSetup select,#options .rideConditions select{max-width:100%;width:100%;font-size:16px}
 #options .skyChecks .check{font-size:13px;gap:4px;padding:3px}
 #options .skyChecks{grid-template-columns:.85fr 1.22fr 1fr;gap:3px}
 }
@@ -3350,6 +3371,235 @@ display:flex;align-items:center;justify-content:center;text-align:center;padding
 #devices details{margin-top:8px}
 #devices .done{margin:0;flex:none;min-height:44px;font-size:22px}
 #devices>div.spread{flex:none}
+#options{
+--rim:#304966;--slab:linear-gradient(115deg,#11233e,#0c172e 78%);
+--soft:#c2d1ed;--space:10px;
+background:linear-gradient(155deg,#111934,#080f22 50%,#092634);
+scrollbar-gutter:auto
+}
+#options .optionsBar{background:none;border:0;padding:9px 0 7px}
+#options .optionsBar h2{margin:0;font-size:clamp(26px,4.4vh,36px);line-height:1}
+#options .optionsBar #prefs{grid-template-columns:repeat(4,1fr) 1.24fr;margin-top:8px;gap:6px}
+#options .optionsBar #prefs button,#options .prefPage :is(button,input,select){letter-spacing:0}
+#options .optionsBar #prefs button{
+display:flex;align-items:center;justify-content:center;gap:7px;min-width:0;
+background:#131e39;color:#c7d6ef;border:1px solid #354466;
+box-shadow:0 2px #030816;border-radius:6px;font:400 20px/1 var(--pixel)
+}
+#options .tabArt{stroke:none;width:24px;height:24px;flex-shrink:0;filter:drop-shadow(0 2px #04091980)}
+#options .optionsBar #prefs button[aria-pressed=true]{
+color:#fff;background:linear-gradient(#1b495f,#10334b);
+border-color:var(--cyan);box-shadow:inset 0 -3px var(--cyan),0 0 10px #24f4ee18
+}
+#options .prefPage{padding:0 3px 4px;scroll-padding:8px;scrollbar-color:#476486 #0b1329;font:600 16px/1.2 Barlow,sans-serif}
+#options .prefPage .section,#options .hillControl strong{
+display:flex;align-items:center;gap:10px;color:var(--cyan);margin:13px 0 7px;
+font:400 21px/1 var(--pixel);letter-spacing:.045em;text-transform:uppercase
+}
+#options .prefPage .section:after,#options .hillControl strong:after{
+content:"";height:1px;background:linear-gradient(90deg,#416284,#233854);flex:1
+}
+#options .prefPage>.section:first-child{margin-top:5px}
+#options .prefBlock,#options .pairMix,#options #renderPanel,#options #transfer,#options .hillControl{
+border-radius:8px;background:var(--slab);border:1px solid var(--rim);padding:var(--space) 13px;margin:0
+}
+#options .prefPage :is(.sub,#renderHint){font:500 15px/1.28 Barlow,sans-serif;color:var(--soft);margin:6px 0 0}
+#options :is(.sub,#progressStatus):empty{display:none}
+#options .prefPage small{display:block;color:var(--soft);font-size:14px;font-weight:500}
+#options .prefPage :is(select,input[type=number],.trackFace){
+background-color:#101b34;border:1px solid #3c5378;box-shadow:inset 0 2px #081026;color:#f5fbff;
+border-radius:5px;min-height:44px;font-size:19px;padding:5px 9px
+}
+#options .prefPage input[type=number]{font:700 17px/1 Barlow,sans-serif;font-variant-numeric:tabular-nums}
+#options .prefPage input::placeholder{font-size:15px;color:#a6bad6;font-weight:500}
+#options :is(button,input,select,summary):focus-visible{outline:2px solid #ffdc81;outline-offset:1px}
+#options .done{min-height:44px;margin:6px 0 2px;font-size:24px}
+#options .prefPage label.check{
+cursor:pointer;display:flex;align-items:center;gap:10px;
+margin:0;padding:5px 10px;min-height:46px;color:#e5edfc;background:#101d35;
+border:1px solid #2b3f5b;border-radius:6px;line-height:1.15
+}
+#options .prefPage label.check:has(input:checked){background:#112b3f;border-color:#275466}
+#options .check input[type=checkbox]{
+cursor:pointer;appearance:none;width:34px;height:20px;flex:none;
+border-radius:5px;background:#1a253e;border:1px solid #617193;
+position:relative;box-shadow:inset 0 2px #061225
+}
+#options .check input[type=checkbox]:before{
+content:"";position:absolute;inset:3px auto auto 3px;width:12px;height:12px;
+border-radius:2px;background:#a0b0cc;box-shadow:inset 0 -2px #0003
+}
+#options .check input[type=checkbox]:checked{border-color:var(--cyan);background:#125664}
+#options .check input[type=checkbox]:checked:before{left:17px;background:#67fff3}
+#options .optionVoices{gap:7px;align-items:stretch}
+#options .optionVoices label:only-of-type,#options .optionVoices label[hidden]+label{grid-column:1/-1}
+#options .prefPage :is(.audioBlock,.fileBlock,#pacePanel) .check{border:0;background:none;padding:0}
+#options .prefPage :is(.fileBlock,.audioBlock) .check{min-height:44px}
+#options .prefPage #stages{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+#options #stages>button.hillTile{grid-area:auto;order:1}
+#options #stages button,#options #roster button{
+border:1px solid #344d6d;border-radius:6px;gap:3px;padding:4px 3px 6px;
+background:#101e36;box-shadow:0 2px #050819;min-width:0
+}
+#options #stages button strong{font-size:17px;line-height:1;letter-spacing:0;white-space:normal}
+#options #stages button>span:last-child{font-size:13px;letter-spacing:0;color:#b1c8e8;line-height:1.02}
+#options #stages .stageArt{height:clamp(32px,5vh,48px)}
+#options :is(#stages,#roster) button[aria-pressed=true]{
+color:#ff81b7;background:linear-gradient(#332544,#361d3c);
+border-color:#ff5299;box-shadow:inset 0 -2px #ff378a
+}
+#options #stages button[data-pending]{border-color:var(--cyan);box-shadow:inset 0 -2px var(--cyan);background:#093644;color:var(--cyan)}
+#options .settingPairs{gap:7px}
+#options .settingPairs.rideSetup{margin:10px 0 0}
+#options .settingPairs.rideConditions{margin-top:7px}
+#options .settingPairs fieldset.spread{background:none;border:0;padding:0;gap:5px;display:flex;align-items:stretch;flex-direction:column}
+#options .settingPairs fieldset label{color:var(--soft);font-size:15px}
+#options .settingPairs fieldset :is(input,select){width:100%;max-width:100%}
+#options .settingPairs #pacePanel{background:#0e1c34;border:1px solid var(--rim);gap:8px;padding:0 9px}
+#options #pacePanel label:last-child{color:var(--soft);font-size:15px}
+#options #pacePanel #paceWatts{width:68px;padding:4px 6px}
+#options .settingPairs.training{grid-template-columns:repeat(6,minmax(0,1fr))}
+#options .training fieldset{grid-column:span 2}
+#options .settingPairs.training fieldset:nth-child(n+4){grid-column:span 3}
+#options #readGuide{margin:8px 0 0}
+#options .hillControl{margin-top:12px}
+#options .hillControl strong,#options #transfer .section{margin-top:0}
+#options .hillControl .steps{gap:6px}
+#options .hillControl .steps button{display:flex;align-items:center;justify-content:center;font-size:21px}
+#options .hillControl output{font-size:15px}
+#options #roster{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px}
+#options #roster button{display:flex;flex-direction:column;font-size:17px;justify-content:center}
+#options #roster canvas{width:100%;max-width:69px;image-rendering:pixelated}
+#options .prefPage :is(.riderHelp,#audioLegal){margin:4px 0 0;border:0}
+#options .prefPage :is(.riderHelp,#audioLegal) summary{color:#d7e5ff;font:600 15px/1.2 Barlow,sans-serif;padding:13px 2px}
+#options summary::marker{color:var(--cyan)}
+#options #renderPanel{margin:5px 0 12px}
+#options #renderHeading{color:var(--cyan);letter-spacing:.04em}
+#options #renderChoices{margin:8px 0}
+#options .shaderPick{display:flex;gap:12px;align-items:center}
+#options .shaderPick .section{margin:0;flex:1}
+#options #presetFXFace{width:calc(50% - 10px);color:#ffdc81}
+#options .trackRow{margin:0;gap:8px 16px}
+#options .trackRow label{gap:10px}
+#options #trackPickFace{color:#ffdc81}
+#options #song{font:600 15px/1.2 Barlow,sans-serif}
+#options .pairMix{gap:9px 22px}
+#options .shaderBlock .pairMix{background:none;border:0;padding:0;margin:11px 0 0}
+#options .pairMix .mix{--accent:#4bf5ef;display:grid;grid-template-columns:minmax(0,1fr) auto;font-size:16px;gap:0 4px}
+#options .volumeGrid>label:first-child{--accent:#ffcf74}
+#options .pairMix .mix output{font:700 15px/1.2 Barlow,sans-serif;color:var(--accent)}
+#options .pairMix .mix input[type=range]{
+appearance:none;width:100%;min-width:0;height:30px;cursor:pointer;grid-column:1/-1;
+background:linear-gradient(to right,var(--accent) var(--fill),#334561 var(--fill)) center/100% 5px no-repeat;
+border:0;padding:0;box-shadow:none
+}
+#options .pairMix input::-webkit-slider-thumb{
+appearance:none;width:15px;height:19px;border-radius:3px;background:var(--accent);border:1px solid #091429;
+box-shadow:inset 0 2px #fff9,inset 0 -3px #0003,0 2px 3px #070d21
+}
+#options .pairMix input::-moz-range-thumb{width:14px;height:18px;border-radius:3px;background:var(--accent);border:1px solid #091429}
+#options .rideActions{display:flex;gap:7px;flex-wrap:wrap}
+#options .rideActions button{flex:1 1 124px;padding-inline:5px}
+#options #transfer{margin-top:14px}
+#options #transfer button{display:flex;gap:7px;align-items:center;justify-content:center;min-height:46px;font-size:20px}
+#options #progressExport{color:#71fff2;border-color:#328094;background:#103546}
+#options #progressImport{color:#ffe19b;border-color:#98703e;background:#36283a}
+#options .fileBlock #rideFolder{margin-top:9px}
+#options .prefPage #saveStatus{color:var(--cyan);margin-top:11px}
+#options .prefPage #savePath{margin-top:2px}
+@media(hover:hover){
+#options .optionsBar #prefs button:hover,#options .prefPage :is(button,.check,select):hover{border-color:#6bf7ff}
+}
+@media(max-width:760px){
+#options{padding-inline:10px;--space:8px}
+#options .optionsBar #prefs button{font-size:18px;gap:4px}
+#options .prefPage #stages{grid-template-columns:repeat(4,minmax(0,1fr))}
+#options #roster{grid-template-columns:repeat(4,minmax(0,1fr))}
+#options .prefPage :is(.prefBlock,#transfer,.hillControl,#renderPanel,.volumeGrid){padding:8px}
+#options .prefPage .skyChecks label.check{font-size:14px;padding-inline:5px;gap:6px}
+}
+@media(max-width:600px){
+#options .optionsBar #prefs{gap:4px;grid-template-columns:repeat(4,1fr) 1.38fr}
+#options .optionsBar #prefs button{flex-direction:column;min-height:54px;height:auto;font-size:clamp(14px,4.35vw,18px);gap:2px;letter-spacing:0;padding:2px 0 4px}
+#options .prefPage #stages{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+#options #stages button strong{font-size:clamp(14px,4.15vw,17px)}
+#options #stages button>span:last-child{font-size:12px}
+#options #stages .stageArt{height:clamp(28px,9vw,42px)}
+#options .prefPage .skyChecks{grid-template-columns:1fr 1.12fr;gap:6px}
+#options .skyChecks .check:last-child{grid-column:1/-1}
+#options .optionVoices{grid-template-columns:1fr}
+#options .prefPage .section,#options .hillControl strong{font-size:19px;margin-bottom:6px}
+#options .prefPage .settingPairs fieldset label{font-size:14px}
+#options .prefPage .settingPairs fieldset :is(select,input){font-size:16px;padding-inline:5px}
+#options .prefPage .settingPairs fieldset input::placeholder{font-size:13px}
+#options .prefPage .hillControl .steps{gap:3px}
+#options .hillControl .steps button{font-size:18px}
+#options .hillControl .steps span{font-size:clamp(10px,3.15vw,14px)}
+#options .trackRow label{grid-template-columns:auto minmax(0,1fr)}
+#options .pairMix{gap:8px 14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+#options .volumeGrid>label:first-child{grid-column:1/-1}
+#options .pairMix .mix{font-size:14px}
+#options .pairMix .mix output{font-size:13px}
+#options .shaderPick .section{margin:0}
+#options #presetFXFace{width:60%;font-size:17px}
+#options #transfer button{font-size:clamp(15px,4vw,18px);gap:4px;padding-inline:3px}
+#options #transfer .tabArt{width:18px;height:18px}
+#options .prefPage :is(.sub,#renderHint){font-size:14px}
+}
+@media(max-width:370px){
+#options{padding-inline:6px}
+#options .optionsBar #prefs button{font-size:13px}
+#options .prefPage .pairMix{column-gap:10px}
+#options .prefPage .training fieldset label{font-size:13px}
+#options #transfer button{font-size:14px}
+#options .prefPage #renderHeading{font-size:16px}
+}
+@media(max-height:540px){
+#options[open]{padding-bottom:5px}
+#options .optionsBar{padding:3px 0 5px}
+#options .optionsBar>.spread{position:absolute;right:0;gap:4px;top:3px}
+#options .optionsBar h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(100%)}
+#options .optionsBar #prefs{margin:0 94px 0 0;gap:4px}
+#options .optionsBar #prefs button{font-size:16px;min-height:42px}
+#options .optionsBar :is(#fullscreen,.square.close){width:42px;min-height:42px}
+#options #prefs .tabArt{width:18px;height:18px}
+#options .done{margin:3px 0 1px;min-height:40px;padding:3px}
+#options .prefPage .section{margin-block:8px 5px}
+#options .prefPage .pairMix .mix{display:grid;gap:0 4px}
+}
+@media(max-height:540px) and (max-width:680px){
+#options .optionsBar #prefs button{font-size:14px;min-height:44px;height:auto}
+#options #prefs .tabArt{display:none}
+}
+#options[open]{margin-block:max(2dvh,50dvh - 380px) auto}
+#options .prefPage .rideConditions{grid-template-columns:repeat(2,minmax(0,1fr))}
+#options .prefPage .rideSetup,#options .prefPage .training{align-items:end}
+#options .settingPairs #pacePanel{align-self:stretch}
+#options .settingPairs #pacePanel .check{min-height:44px}
+#options .prefPage .shaderBlock .pairMix:has(label[hidden]) label:last-child:not([hidden]){grid-column:1/-1}
+@media(min-width:761px){
+#options .prefPage .rideConditions fieldset{flex-direction:row;align-items:center;gap:12px;padding:0 10px;background:#101d35;border:1px solid #2b3f5b}
+#options .prefPage .rideConditions fieldset select{width:60%;margin:4px 0}
+#options .prefPage .rideConditions fieldset label{white-space:nowrap;color:#e5edfc}
+#options .prefPage .rideSetup{grid-template-columns:1fr 1fr 1.15fr}
+#options #pacePanel{grid-column:auto}
+}
+@media(max-height:540px) and (min-width:680px){
+#options .displayPage:not([hidden]){display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;align-content:start}
+#options .displayPage #renderPanel{margin:0;padding:7px;grid-area:1/1}
+#options .displayPage .renderHeading{font-size:17px;gap:6px}
+#options .displayPage #renderChoices{margin:5px 0;grid-template-columns:.75fr .96fr 1.36fr}
+#options .displayPage #renderChoices button{font-size:17px}
+#options .displayPage #renderHint{font-size:14px}
+#options .displayPage .shaderBlock{grid-area:1/2/4/3;padding:8px}
+#options .displayPage .shaderBlock .pairMix{gap:4px 13px}
+#options .displayPage .shaderBlock .mix{font-size:14px}
+#options .displayPage .shaderBlock .section{margin:0}
+#options .displayPage>.section{display:none}
+#options .displayPage .optionVoices{grid-area:2/1;grid-template-columns:1fr;gap:4px}
+#options .displayPage .check{font-size:14px;min-height:43px;padding:4px 8px}
+#options .displayPage .check small{font-size:13px}
+}
 #title #deck>button,#title #deck #menuBLE{justify-content:center;text-align:center;align-items:center;line-height:1;white-space:nowrap;letter-spacing:0}
 #title #quickRide button{justify-items:center;align-content:center;text-align:center}
 #title #quickRide button>*{margin:0}
