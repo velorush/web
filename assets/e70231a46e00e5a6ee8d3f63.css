@@ -534,7 +534,117 @@ footer .course svg,#stop:before{display:none}
 @media(max-height:540px){#title .credit{bottom:0}#titleActions{top:69%}#riderGrid canvas{height:6vh}}
 .softSky:after{content:'';position:absolute;inset:0 0 37%;z-index:-2;background:linear-gradient(#18083c,#5c26bf);animation:skyTint 20s ease-in-out infinite alternate;pointer-events:none}
 @keyframes skyTint{from{opacity:1}to{opacity:.94}}
+#history{max-width:min(94vw,770px)}
+#history .medalHeading{display:flex;align-items:center;justify-content:space-between}
+.medalShelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.medalShelf section,.medalRecap span{display:flex;align-items:center;gap:8px;padding:8px;background:linear-gradient(112deg,#253052,#141932);border:1px solid #3b476b;border-radius:5px}
+.medalShelf section>div{flex:1}
+.medalTitle{display:flex;align-items:baseline;gap:3px;justify-content:space-between;color:#f3f5ff;font:20px/1 Jersey}
+.medalTitle em{font:17px Jersey}
+#history .medalShelf small{display:block;color:#b1bfdf;font:16px/1 Jersey;margin-top:3px}
+.medalShelf [data-rank="0"]{background:#121833}
+.medalShelf [data-rank="0"] .medalTitle{color:#c3cae4}
+.rideMedal{display:block;position:static;flex:none;width:36px;height:auto}
+.medalGuide{display:flex;align-items:center;flex-wrap:wrap;gap:3px 12px;color:#bccce7;font:16px Jersey;margin-top:7px}
+.medalGuide b{font-weight:400}
+.medalGuide b:first-child{margin-left:auto}
+.medalRecap{display:flex;flex-wrap:wrap;justify-content:center;gap:5px;margin:6px 0 9px}
+.medalRecap span{font:17px/1 Jersey;padding:4px 8px;gap:5px}
+.medalRecap .rideMedal{width:24px}
+.medalGuide b:nth-child(1),.medalRecap [data-rank="1"],.medalShelf [data-rank="1"] em{color:#ffaf78}
+.medalGuide b:nth-child(2),.medalRecap [data-rank="2"],.medalShelf [data-rank="2"] em{color:#b4ecff}
+.medalGuide b:nth-child(3),.medalRecap [data-rank="3"],.medalShelf [data-rank="3"] em{color:#ffe27d}
+@media(max-width:700px){.medalShelf{grid-template-columns:repeat(2,minmax(0,1fr))}.medalShelf section{gap:5px;padding:6px}.medalShelf .rideMedal{width:28px}.medalTitle{font-size:18px;flex-wrap:wrap}}
+@media(max-width:380px){.medalShelf{grid-template-columns:1fr}}
 #history{width:min(94vw,770px);font:18px/1.1 Jersey;color:#edfaff}
+#passport .stampGrid{grid-template-columns:repeat(6,minmax(0,1fr))}
+#passport .stampGrid b{font-size:17px}
+#passport .stampGrid .stageArt{min-width:0}
+#history .discoveries{margin:14px 0;border:1px solid #3c537e;border-radius:6px;overflow:hidden;background:linear-gradient(125deg,#101730,#0b1027)}
+#history .discoveries summary{display:flex;gap:12px;align-items:center;margin:0;padding:13px 12px;color:#68fbff;background:linear-gradient(110deg,#133451,#181b45)}
+#history .discoveries summary::-webkit-details-marker{display:none}
+.discoveries summary:before{content:"";border-left:8px solid;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.discoveries[open] summary:before{transform:rotate(90deg)}
+.discoveries summary i{flex:1;background:#060c22;border:1px solid #384469;height:8px;transform:skewX(-12deg)}
+.discoveries summary i b{display:block;height:100%;background:linear-gradient(90deg,#21edee,#428eff,#b55dff)}
+.discoveries summary strong{font:20px/1 Jersey;color:#ffe584}
+.discoveries .rewardHead,.discoveries .findTitle{margin:14px 12px 7px;display:flex;align-items:center;justify-content:space-between;font:19px/1 Jersey;color:#c3d2ee;letter-spacing:.04em}
+#history .rewardHead small{color:#ffe49e;letter-spacing:0}
+#history .discoveries .findTitle{color:white;font-size:23px}
+#history .findTitle small{color:var(--cyan)}
+.kitRack,.findStages,.findGrid{display:grid;gap:6px;margin:0 12px}
+.kitRack{grid-template-columns:repeat(5,minmax(0,1fr))}
+.findStages{grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
+#history .discoveries button{padding:7px 0 6px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;background:#1a213f;color:#fff4eb;border:1px solid #374665;border-radius:4px;box-shadow:none;font:18px/1 Jersey;text-transform:none;min-width:0}
+#history .kitRack button{background:linear-gradient(135deg,#26274d,#13192f);border-bottom:3px solid var(--swatch)}
+#history .discoveries button[aria-pressed=true]{border-color:#59ffec;background:#0a3b50;box-shadow:inset 0 0 0 1px #58f6ff}
+#history .discoveries button[aria-pressed=true] small{color:#6bffe4}
+#history .discoveries button:disabled{opacity:.68;filter:grayscale(.86)}
+#history .discoveries button:enabled:hover{border-color:white}
+#history .discoveries canvas{display:block;position:static;inset:auto;image-rendering:pixelated;max-width:98%;height:auto;flex:none}
+#history .kitRack canvas{width:52px}
+#history .findStages canvas{width:40px}
+#history .findStages span{font:15px/1 Jersey;color:#bcc5e6}
+#history .findStages .allFound span{color:#ffdc79}
+.findGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.findGrid>div{display:flex;gap:7px;align-items:center;background:#171e39;border-radius:3px;padding:7px;border:1px solid #283552;font:18px/1 Jersey}
+#history .findGrid canvas{width:26px}
+#history .findGrid small{display:block;margin-top:3px;font:15px/1 Jersey}
+#history .findGrid .missing{background:#0d1328;color:#a1acca;border-color:#1d2947}
+#history .findGrid .found{background:linear-gradient(120deg,#1c294e,#172344)}
+#history .findGrid .found small{color:#b4c6e8}
+#history .findBody .sub{padding:10px 12px 13px;color:#aebdde}
+@media(max-width:790px){
+#passport .stampGrid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.findStages{grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+@media(max-width:640px){
+.findGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#passport .stampGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+#history .kitRack canvas{width:40px}
+#history .kitRack button{font-size:16px}
+#history .kitRack small{font-size:13px}
+#history .kitRack,#history .findGrid,#history .findStages{gap:4px;margin:0 6px}
+.discoveries .rewardHead,.discoveries .findTitle{font-size:16px;margin:12px 7px 6px}
+#history .findGrid canvas{width:21px}
+.findGrid>div{padding:6px 4px;gap:4px}
+#history .discoveries summary{font-size:19px;padding:12px 7px;gap:6px}
+}
+@media(max-width:440px){
+#passport .stampGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#history .findGrid small{font-size:14px}
+}
+@media(max-width:375px){
+#history .kitRack{grid-template-columns:repeat(3,minmax(0,1fr))}
+.findGrid{grid-template-columns:1fr}
+}
+#history .discoveries .findTitle{background:linear-gradient(100deg,#233e65,#152245 60%,#113c50);margin:14px 12px 8px;gap:12px;border:1px solid #335478;border-radius:4px;overflow:hidden;font-size:25px;letter-spacing:0}
+.findTitle .stageArt{width:128px;flex:none}
+.findTitle div{flex:1;padding:6px 0}
+#history .findTitle small{display:block;color:#c2d5ee;font-size:16px;margin-top:3px}
+#history .findTitle b{font:23px/1 Jersey;color:#63ffed;margin-right:13px;white-space:nowrap}
+#history .findGrid>div{min-height:60px;padding:8px;gap:8px}
+.findGrid>div>div{flex:1;min-width:0}
+.findGrid strong{display:flex;align-items:center;justify-content:space-between;font:18px/1 Jersey}
+.findGrid em{font:16px/1 Jersey;color:var(--find)}
+.findGrid .found em{font:bold 12px/1 sans-serif}
+#history .findGrid .missing{color:#d2dcf6;background:#0d142c;border-color:#263655}
+#history .findGrid .missing small{color:#99add1}
+#history .findGrid .rareFind{border-top:2px solid var(--find)}
+.findGrid .rareFind strong{color:var(--find)}
+#history .flightTip{margin:9px 12px 0;padding:9px 11px;background:#1a2647;color:#e0e9ff;font:17px/1.1 Jersey;border-left:3px solid #58dbff}
+#history .flightTip b{font-weight:400;color:#65efff;margin-right:6px}
+#history .flightTip small{display:block;color:#b9c9e6;font:16px/1.1 Jersey;margin-top:4px}
+@media(max-width:640px){
+#history .discoveries .findTitle{gap:7px;margin:12px 6px 6px;font-size:20px}
+.findTitle .stageArt{width:84px}
+#history .findTitle small{font-size:14px}
+#history .findTitle b{font-size:18px;margin-right:6px}
+#history .findGrid>div{padding:6px 5px;gap:5px}
+#history .findGrid strong{font-size:16px}
+#history .findGrid em{font-size:13px}
+#history .flightTip{margin:7px 6px 0}
+}
 #history h2{font-size:clamp(21px,5vw,32px)}
 #history h3,#history summary{font:22px Jersey;letter-spacing:.03em;color:var(--cyan);margin:16px 0 7px}
 #history summary{cursor:pointer;padding:12px 0}
@@ -1070,13 +1180,12 @@ font:400 17px/1 var(--pixel);text-align:left;text-transform:uppercase;letter-spa
 @media(max-width:560px){#testSetup .trackFace{font-size:15px;padding-inline:3px}}
 .trackFace span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .trackFace:after{content:'';flex:none;width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg)}
-dialog select,dialog select option,dialog select optgroup{font-family:var(--pixel);font-weight:400;text-transform:uppercase}
+dialog select,dialog select option{font-family:var(--pixel);font-weight:400;text-transform:uppercase}
 #trackMenu{
 position:fixed;z-index:10000;inset:auto;margin:0;max-width:calc(100vw - 12px);padding:4px;
 background:#091a34;border:1px solid var(--cyan);border-radius:6px;box-shadow:0 3px #090a20,0 6px 16px #03031e66;
 overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#2b7b9b #091a34
 }
-#trackGrid strong{display:block;color:var(--cyan);font:15px/1 var(--pixel);text-transform:uppercase;letter-spacing:1px;padding:8px 8px 3px;border-top:1px solid #393357}
 #trackMenu #trackGrid button{
 width:100%;min-height:36px;padding:6px 9px;display:flex;gap:8px;align-items:center;justify-content:space-between;
 text-align:left;font:400 17px/1 var(--pixel);letter-spacing:0;text-transform:uppercase;
