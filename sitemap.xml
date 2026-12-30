@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url><loc>https://velorush.cc/</loc></url>
 <url><loc>https://velorush.cc/de/</loc></url>
 <url><loc>https://velorush.cc/about/</loc></url>
@@ -9,7 +9,7 @@
 <url><loc>https://velorush.cc/free-zwift-alternative/</loc></url>
 <url><loc>https://velorush.cc/multiplayer/</loc></url>
 <url><loc>https://velorush.cc/erg-training/</loc></url>
-<url><loc>https://velorush.cc/faq/</loc></url>
+<url><loc>https://velorush.cc/faq/</loc><xhtml:link rel="alternate" hreflang="en" href="https://velorush.cc/faq/"/><xhtml:link rel="alternate" hreflang="de" href="https://velorush.cc/de/faq/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://velorush.cc/faq/"/></url>
 <url><loc>https://velorush.cc/de/about/</loc></url>
 <url><loc>https://velorush.cc/de/features/</loc></url>
 <url><loc>https://velorush.cc/de/getting-started/</loc></url>
@@ -17,6 +17,6 @@
 <url><loc>https://velorush.cc/de/free-zwift-alternative/</loc></url>
 <url><loc>https://velorush.cc/de/multiplayer/</loc></url>
 <url><loc>https://velorush.cc/de/erg-training/</loc></url>
-<url><loc>https://velorush.cc/de/faq/</loc></url>
+<url><loc>https://velorush.cc/de/faq/</loc><xhtml:link rel="alternate" hreflang="en" href="https://velorush.cc/faq/"/><xhtml:link rel="alternate" hreflang="de" href="https://velorush.cc/de/faq/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://velorush.cc/faq/"/></url>
 <url><loc>https://velorush.cc/support.html</loc></url>
 </urlset>
