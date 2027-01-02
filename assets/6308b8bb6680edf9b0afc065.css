@@ -577,8 +577,8 @@ footer .course svg,#stop:before{display:none}
 .findStages{grid-template-columns:repeat(12,minmax(0,1fr));gap:4px}
 #history .discoveries button{padding:7px 0 6px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:3px;background:#1a213f;color:#fff4eb;border:1px solid #374665;border-radius:4px;box-shadow:none;font:18px/1 Jersey;text-transform:none;min-width:0}
 #history .kitRack button{background:linear-gradient(135deg,#26274d,#13192f);border-bottom:3px solid var(--swatch)}
-#history .discoveries button[aria-pressed=true]{border-color:#59fffe;background:#0a3b50;box-shadow:inset 0 0 0 1px #58e3ff}
-#history .discoveries button[aria-pressed=true] small{color:#6bffeb}
+#history .discoveries button[aria-pressed=true]{border-color:#59d6ff;background:#0a3b50;box-shadow:inset 0 0 0 1px #58e3ff}
+#history .discoveries button[aria-pressed=true] small{color:#6bd9ff}
 #history .discoveries button:disabled{opacity:.68;filter:grayscale(.86)}
 #history .discoveries button:enabled:hover{border-color:white}
 #history .discoveries canvas{display:block;position:static;inset:auto;image-rendering:pixelated;max-width:98%;height:auto;flex:none}
@@ -622,7 +622,7 @@ footer .course svg,#stop:before{display:none}
 .findTitle .stageArt{width:128px;flex:none}
 .findTitle div{flex:1;padding:6px 0}
 #history .findTitle small{display:block;color:#c2d5ee;font-size:16px;margin-top:3px}
-#history .findTitle b{font:23px/1 Jersey;color:#63fffe;margin-right:13px;white-space:nowrap}
+#history .findTitle b{font:23px/1 Jersey;color:#63d8ff;margin-right:13px;white-space:nowrap}
 #history .findGrid>div{min-height:60px;padding:8px;gap:8px}
 .findGrid>div>div{flex:1;min-width:0}
 .findGrid strong{display:flex;align-items:center;justify-content:space-between;font:18px/1 Jersey}
@@ -1898,7 +1898,7 @@ white-space:nowrap;border-radius:6px;box-shadow:inset 0 2px #ffffff18,0 2px #040
 #testScore em{font:21px Jersey}
 #testScore strong{color:#ffdc65;text-shadow:1px 2px #190e36;padding:5px 8px;background:#1a103ce6;border-radius:4px;font:18px Jersey}
 #testScore .ftpChange{font:18px Jersey;color:#ff98bd}
-#testScore .ftpUp{color:#58ffe7}
+#testScore .ftpUp{color:#58d6ff}
 #testQuality{margin:8px 0;color:#c9d4f4;font:600 14px/1.25 Barlow,sans-serif}
 #testQuality[data-warn]{color:#ffda80}
 #testReport #acceptFTP:not([hidden]){margin:3px 0 10px}
@@ -2081,7 +2081,7 @@ max-width:min(100%,520px);box-sizing:border-box;padding:5px 5px 5px 12px;color:#
 #rideFPS{min-width:32px;text-align:right;font:400 26px/.95 var(--pixel);color:#ffdc81}
 #renderChoices{display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:5px;margin:6px 0}
 #renderChoices button{width:100%;min-width:0;padding:2px;min-height:44px;font:400 21px/1 var(--pixel);color:#c6d9fc;text-transform:uppercase;background:#0a1228;border:1px solid #394d6e;box-shadow:0 2px #030817}
-#renderChoices button[aria-pressed=true]{color:#091731;background:linear-gradient(#79fbff,#28cbdf);border-color:#acf8fe;box-shadow:0 2px #14789b}
+#renderChoices button[aria-pressed=true]{color:#091731;background:linear-gradient(#79dcff,#28cbdf);border-color:#acf8fe;box-shadow:0 2px #14789b}
 #renderChoices button:focus-visible{outline:2px solid #ffdc81;outline-offset:1px}
 #renderHint{font:500 14px/1.2 Barlow,sans-serif;color:#c6d9fc;margin:8px 0 0}
 @media(max-width:540px){
