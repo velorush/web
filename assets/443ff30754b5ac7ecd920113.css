@@ -3301,8 +3301,6 @@ body.flow #world.withGlide #glideHUD>.rideDial{width:48px;height:55px}
 main>header,main>footer{background:linear-gradient(95deg,#101e32,#0e1a2c 54%,#101e32);border-color:#2b4662}
 main>header :is(button,.tunePick),main>footer :is(#action,#stop,#ergBtn){border-radius:6px}
 main>header button:not(:hover):not([aria-pressed=true]):not(.active){border-color:#304767;background-color:#152840;color:#b8cfe4}
-main>footer #action:not(:hover){background:linear-gradient(#a0c1dc,#8eabc5);border-color:#98bbde;box-shadow:0 3px #385879;color:#0c1c32;text-shadow:none}
-main>footer #stop:not(:hover){background:#192941;border-color:#586580;color:#e0a2b3}
 #title #discoverVR.vrAccess{display:flex;gap:8px;background:#14142a}
 #discoverVR svg{width:25px;flex:none}
 main>header .mark{width:4.278em;height:.8em;transform:none;text-shadow:none;flex-shrink:0}
@@ -3332,7 +3330,7 @@ main>header .group,main>header .row{gap:3px}
 main>header,main>header #lightKeys,main>header .group,main>header .row{gap:1px}
 main>header :is(#mode,#liveMode,#rideMenu){min-width:40px;width:clamp(40px,7.8vw,43px)}
 }
-main>header .group button:not(:hover):not(:disabled):not([aria-pressed=true]):not(.active),main>footer #ergBtn:not(:hover):not(.active):not([aria-pressed=true]){background:linear-gradient(#1b304a,#14243b);border:1px solid #334964;color:#abc4db;text-shadow:none;box-shadow:0 2px 3px #01041670}
+main>header .group button:not(:hover):not(:disabled):not([aria-pressed=true]):not(.active){background:linear-gradient(#1b304a,#14243b);border:1px solid #334964;color:#abc4db;text-shadow:none;box-shadow:0 2px 3px #01041670}
 main>header .group button[aria-pressed=true]:not(:hover){background:#233e5a;border-color:#587897;color:#d4e4f6;box-shadow:inset 0 -2px #8fb5db}
 main>header:after,main>footer:before{opacity:.55}
 #world.withGlide #secondArc{stroke:#65d5fc}
@@ -4244,8 +4242,76 @@ display:flex;align-items:center;justify-content:center;text-align:center;padding
 #resetAsk>div{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:16px}
 #resetAsk button{padding:4px;font-size:21px}
 #confirmReset,#exitReset{border-color:#ff898d;background:#432039;color:#ffb1b8}
-#exitRide .done{margin-top:7px}
-@media(max-height:430px){#exitRide{padding:10px 14px}#exitRide h2{font-size:24px}#exitRide p{margin:5px 0}#exitRide .done{min-height:38px;font-size:19px}}
+main>footer #ergGroup #ergBtn,main>footer #stop,main>footer #action{
+border-radius:6px;gap:6px;font-size:clamp(18px,1.34vw,23px);text-transform:uppercase;
+--lip:#132439;--rim:#38536c;--top:#203956;--bottom:#172a41
+}
+main>footer .rideKeys :is(#ergBtn,#stop,#action){
+background:linear-gradient(#203956,#172a41);border:1px solid #38536c;
+box-shadow:inset 0 1px #53739433;text-shadow:none;color:#dbeafb
+}
+main>footer #ergGroup #ergBtn{color:#94d8ff}
+main>footer .rideKeys #stop{color:#ffadba}
+main>footer #stop::before{content:none}
+main>footer :is(#action,#stop,#ergBtn) svg{width:1.04em;height:1.04em;flex:none;stroke:none}
+main>footer :is(#action,#stop,#ergBtn):hover:enabled{transform:none;filter:brightness(1.16)}
+main>footer :is(#action,#stop,#ergBtn):active:enabled{transform:translateY(1px);filter:brightness(.93)}
+@media(min-width:1001px){
+main>footer>.rideKeys{--keyGap:clamp(7px,.6vw,10px)}
+main>footer:not(:has(#zRide:not([hidden]))) .rideKeys #ergBtn{min-width:clamp(119px,9vw,152px)}
+main>footer:not(:has(#zRide:not([hidden]))) .rideKeys #stop{min-width:clamp(84px,6.6vw,110px)}
+main>footer:not(:has(#zRide:not([hidden]))) .rideKeys #action{min-width:clamp(93px,7.8vw,130px)}
+}
+@media(max-width:760px){
+main>footer .rideKeys :is(#ergBtn,#stop,#action){gap:4px;padding-inline:4px;font-size:17px}
+main>footer .rideKeys :is(#action,#stop,#ergBtn) svg{width:15px;height:15px}
+}
+@media(max-width:400px){
+main>footer .rideKeys:has(#ergOff:not([hidden])) :is(#stop,#ergBtn) svg{display:none}
+}
+#exitRide{
+padding:0;width:442px;max-width:95vw;max-height:94vh;overflow:auto;box-sizing:border-box;
+color:#eef6ff;background:#101f34fa;border:1px solid #577798;border-radius:11px;
+box-shadow:0 10px 24px #040e2177,0 3px 0 #091427,inset 0 1px #8fbbda36;
+text-align:left;font:400 20px/1 var(--pixel)
+}
+#exitRide::backdrop{background:#05122566}
+#exitRide .rideBanner{position:relative;isolation:isolate;overflow:hidden;padding:13px 20px;border-bottom:1px solid #42658a;background:#132b49}
+#exitRide .rideBanner .stageArt{position:absolute;z-index:-2;top:50%;right:0;transform:translateY(-50%);width:80%;height:auto;aspect-ratio:142/62}
+#exitRide .rideBanner::before{position:absolute;content:"";inset:0;z-index:-1;background:linear-gradient(90deg,#0b1c34 20%,#0b1c34e8 34%,#0b1c3426 76%,transparent),repeating-linear-gradient(transparent 0 2px,#09163929 2px 3px)}
+#exitRide h2{color:#eef6ff;letter-spacing:0;font:400 38px/1 var(--pixel);text-transform:none;text-shadow:0 2px #122032;margin:5px 0}
+#exitRide :is(.rideStage,.rideStats,.rideLast,#exitInfo,.rideOptions,button){display:flex;align-items:center;gap:7px}
+#exitRide svg{flex:none;display:block;width:1em;height:1em;stroke:none}
+#exitRide .rideStage{font-size:16px;letter-spacing:.9px;text-transform:uppercase;color:#86cfff}
+#exitRide .rideStage svg{width:19px;height:19px}
+#exitRide .rideStats{font-size:18px;color:#c5d8eb}
+#exitRide .rideStats svg{height:16px;width:16px}
+#exitRide .rideStats span+svg{box-sizing:content-box;border-left:1px solid #48607c;padding-left:12px;margin-left:5px}
+#exitRide .rideOptions{padding:15px 15px 0;gap:9px;flex-wrap:wrap}
+#exitRide button{
+flex:1 1 176px;height:auto;min-height:49px;justify-content:center;gap:10px;padding:5px 6px;
+color:#dbeafb;background:linear-gradient(#233d5b,#1a2e49);border:1px solid #456080;
+border-radius:6px;box-shadow:inset 0 1px #91b9e91c,0 2px #081525;font:400 21px/1 var(--pixel);
+letter-spacing:.1px;text-shadow:none;text-transform:none;white-space:normal;transform:none
+}
+#exitRide #continueRide{background:#224c71;color:#dff4ff;border-color:#488fbc;box-shadow:inset 0 1px #aee4ff38}
+#exitRide #continueRide path{fill:#85d5ff}
+#exitRide button:hover:enabled{filter:brightness(1.16)}
+#exitRide button:active:enabled{transform:translateY(1px)}
+#exitRide button:focus-visible{outline:2px solid #91d6ff;outline-offset:2px}
+#exitRide .rideLast{justify-content:space-between;margin:6px 15px;min-height:44px}
+#exitRide #exitInfo{font-size:16px;letter-spacing:.7px;color:#a6c2dd;padding-left:4px}
+#exitRide #exitInfo svg{width:14px;height:14px}
+#exitRide #exitInfo.fault .pic-pause,#exitRide #exitInfo:not(.fault) .pic-warn{display:none}
+#exitRide #exitInfo.fault{font:600 14px/1.2 Barlow,sans-serif;letter-spacing:0;color:#ffce89}
+#exitRide #exitReset{flex:none;min-height:44px;gap:7px;color:#ffabb7;font-size:18px;background:none;border:0;box-shadow:none;padding:0 4px}
+@media(max-height:430px),(max-width:425px){
+#exitRide .rideBanner{padding:8px 13px}
+#exitRide h2{font-size:29px;margin:3px 0}
+#exitRide .rideOptions{padding:9px 10px 0;gap:7px}
+#exitRide button{font-size:19px;min-height:44px;gap:6px}
+#exitRide .rideLast{margin:3px 10px}
+}
 #rideHelp{width:810px;max-width:96vw;max-height:92dvh;overflow:hidden;padding:12px 14px 15px}
 #rideHelp[open]{display:flex;flex-direction:column;gap:10px}
 #rideHelp h2{font-size:clamp(23px,4vw,30px)}
