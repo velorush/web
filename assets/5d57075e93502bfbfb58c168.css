@@ -665,6 +665,7 @@ footer .course svg,#stop:before{display:none}
 .tourRow{border-bottom:1px solid #444563;padding:8px 0;display:grid;grid-template-columns:1fr auto;gap:5px}
 .tourRow b{font-weight:400}.tourRow :is(span,small:last-child){text-align:right;color:#ffd483}
 #trade{font:18px/1.14 Jersey;color:var(--cyan);padding:8px 0}
+#tubeLayer.softCRT::after{will-change:transform}#world.withGlide #glideHUD{contain:layout style;isolation:isolate}
 .hud #zoneFX{left:8px;width:calc(100% - 8px)}
 .hud #zoneName,.hud #zoneSub{left:calc(25% + 6px)}
 #ergGroup>div{display:flex;gap:4px}#ergGroup button{min-height:44px;font:21px Jersey;padding:4px 10px;color:var(--cyan)}#ergGroup #ergOff{color:#fff;background:#812142}
@@ -3286,8 +3287,33 @@ main>footer #action:not(:hover){background:linear-gradient(#a0c1dc,#8eabc5);bord
 main>footer #stop:not(:hover){background:#192941;border-color:#586580;color:#e0a2b3}
 #title #discoverVR.vrAccess{display:flex;gap:8px;background:#14142a}
 #discoverVR svg{width:25px;flex:none}
-main>header .mark,main>header .mark span{color:#a8bed6;text-shadow:none}
-main>header .mark svg{filter:saturate(.38)}
+main>header .mark{width:4.278em;height:.8em;transform:none;text-shadow:none;flex-shrink:0}
+main>header .mark svg{width:100%;height:100%;margin:0}
+@media(max-width:1360px){
+main>header .mark{display:flex;width:36px;height:28px;overflow:hidden}
+main>header .mark svg{flex:none;width:410%;height:auto;max-width:none}
+main>header .mark svg>g:last-child{display:none}
+}
+@media(max-width:925px){
+main>header .mark{width:clamp(18px,3.5vw,32px)}
+}
+@media(max-width:519px), (max-width:635px) and (min-height:450px), (max-width:700px) and (orientation:portrait){
+main>header{--brand:clamp(18px,5.6vw,32px);grid-template-columns:minmax(0,1.26fr) minmax(0,1fr) repeat(5,44px)}
+main>header .mark{grid-area:1/1;justify-self:start;width:var(--brand)}
+main>header #mode{grid-area:1/1;justify-self:end;width:calc(100% - var(--brand) - 3px);min-width:0}
+main>header #liveMode{grid-area:1/2}
+}
+@media(max-width:390px){
+main>header{grid-template-columns:minmax(0,1.26fr) minmax(0,1fr) repeat(5,40px)}
+}
+@media(min-width:701px) and (max-width:860px){
+main>header :is(#mode,#liveMode,#rideMenu){padding-inline:3px}
+main>header .group,main>header .row{gap:3px}
+}
+@media(min-width:520px) and (max-width:550px) and (max-height:449px){
+main>header,main>header #lightKeys,main>header .group,main>header .row{gap:1px}
+main>header :is(#mode,#liveMode,#rideMenu){min-width:40px;width:clamp(40px,7.8vw,43px)}
+}
 main>header .group button:not(:hover):not(:disabled):not([aria-pressed=true]):not(.active),main>footer #ergBtn:not(:hover):not(.active):not([aria-pressed=true]){background:linear-gradient(#1b304a,#14243b);border:1px solid #334964;color:#abc4db;text-shadow:none;box-shadow:0 2px 3px #01041670}
 main>header .group button[aria-pressed=true]:not(:hover){background:#233e5a;border-color:#587897;color:#d4e4f6;box-shadow:inset 0 -2px #8fb5db}
 main>header:after,main>footer:before{opacity:.55}
@@ -4828,7 +4854,6 @@ body:has(#gentle:checked) #title #sprintHome #deck .sprintPanel button:after{tra
 #options.neonGlass .settingPairs #pacePanel .check{padding:0 3px;background:none;border:0}
 #options.neonGlass .prefPage :is(#stages,#roster) button[aria-pressed=true]{border-radius:var(--edge)}
 @media(min-width:761px){#options.neonGlass .prefPage .rideSetup{grid-template-columns:1fr 1fr minmax(238px,1.3fr)}}
-
 #title #deck>button,#title #deck #menuBLE{justify-content:center;text-align:center;align-items:center;line-height:1;white-space:nowrap;letter-spacing:0}
 #title #quickRide button{justify-items:center;align-content:center;text-align:center}
 #title #quickRide button>*{margin:0}
