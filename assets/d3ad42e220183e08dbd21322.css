@@ -1430,7 +1430,17 @@ box-shadow:0 2px 0 #070b21,0 0 9px #00ccff45;text-shadow:1px 1px #080921}
 #flowHint::before{content:"";position:absolute;right:100%;top:50%;margin-top:-6px;border:6px solid transparent;border-right-color:var(--cyan)}
 #flowHint strong,#tip[data-flow] strong{color:#ffe478;font-weight:400;letter-spacing:.04em}
 #flowHint span,#tip[data-flow] span{display:block;color:#bcecff;font-size:.94em}
-#lightKeys #flowKey[data-hint]{border-color:var(--cyan);background:#0d4059;color:#69edff;box-shadow:inset 0 0 0 1px #28daff,0 0 8px #00ccff52}
+#lightKeys #flowKey[data-hint][aria-pressed=false]{position:relative;color:#72d6ff}
+#lightKeys #flowKey[data-hint][aria-pressed=false]::before{
+content:"";position:absolute;inset:-1px;pointer-events:none;border-radius:inherit;
+border:1px solid #42c7ff;background:#279cff29;box-shadow:0 0 8px #249dff70,inset 0 0 8px #32aaff45;opacity:.38
+}
+@media(prefers-reduced-motion:no-preference){
+#lightKeys #flowKey[data-hint][aria-pressed=false]::before{animation:flowInvite 1.8s ease-in-out infinite}
+#lightKeys #flowKey[data-hint][aria-pressed=false] svg{animation:flowSymbol 1.8s ease-in-out infinite}
+}
+@keyframes flowInvite{0%,100%{opacity:.04}50%{opacity:.9}}
+@keyframes flowSymbol{0%,100%{opacity:.67}50%{opacity:1}}
 #world .hud :is(.stats,.time,#zoneName,#zoneSub),#world #points,main footer :is(.course,.trackTop){text-shadow:1px 1px 0 #03041d99}
 #world .hud .stat small{text-shadow:0 1px 0 #03041dc9}
 #world .hud .stat{align-self:stretch}
