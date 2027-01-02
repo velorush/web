@@ -117,10 +117,13 @@ p,h1,h2,ul{margin:0}
 svg{display:block}
 a{color:inherit;text-underline-offset:4px}
 a:focus-visible,input:focus-visible,#giveCards label:has(:focus-visible){outline:3px solid var(--gold);outline-offset:4px}
-.brand{width:205px;text-align:center;filter:drop-shadow(0 4px #070621);margin-bottom:20px}
-.brand>svg{display:block;width:100%}
-.brand span{color:#ffdcf7;text-shadow:0 2px #c12d85;display:flex;align-items:center;gap:8px;font:23px/.95 var(--pixel);letter-spacing:2px;margin:4px 0 0 6px}
-.brand span:before,.brand span:after{content:"";height:4px;box-shadow:0 2px #8e3f81;background:#ff419d;flex:1}
+.brand{width:205px;text-align:center;position:relative;isolation:isolate;margin-bottom:20px}
+/* Keep the repeating star field clear of the wordmark at every screen size. */
+.brand:before{content:"";position:absolute;inset:-1px;z-index:-1;background:#0a0a21;box-shadow:0 0 16px 8px #0a0a21;pointer-events:none}
+.brand>img,.brand>span{filter:drop-shadow(0 4px #070621)}
+.brand>img{display:block;width:100%;height:auto}
+.brand span{color:#dcfcff;text-shadow:0 2px #035a87;display:flex;align-items:center;gap:8px;font:23px/.95 var(--pixel);letter-spacing:2px;margin:4px 0 0 6px}
+.brand span:before,.brand span:after{content:"";height:4px;box-shadow:0 2px #04527b;background:#34daff;flex:1}
 .brand span:before{margin-left:-5px}.brand span:after{margin-left:-6px}
 .bio{display:flex;align-items:center;gap:19px;color:#e3def5;text-wrap:pretty}
 .portrait{overflow:hidden;width:112px;aspect-ratio:1;flex:none;border:3px solid #8781c1;border-radius:8px;box-shadow:0 4px #09071e}
@@ -270,20 +273,7 @@ body>footer{text-align:center;background:#100d29f2;font-size:14px;color:#d0ccec;
 <main>
 <section aria-label="About RyuX Productions">
 <div class="brand" role="img" aria-label="RyuX Productions">
-<svg viewBox="21 181 782 300" aria-hidden="true">
-<defs>
-<linearGradient id="chrome" x2="0" y2="1">
- <stop stop-color="#c5f8ff"/><stop offset=".14" stop-color="#27e1ff"/>
- <stop offset=".46" stop-color="#009aff"/><stop offset=".49" stop-color="#68edff"/>
- <stop offset=".49" stop-color="#1725a9"/><stop offset=".75" stop-color="#5352ff"/>
- <stop offset=".94" stop-color="#ad5aff"/><stop offset="1" stop-color="#ff94ee"/>
-</linearGradient>
-<path id="ryux" d="M34 201H93V230L121 196L204 278L145 339L202 401L160 443L102 385L35 446Z M92 270L111 286L92 304Z M229 244L284 194V279L314 307V204L371 259V397L328 442H187L241 387H302L229 306Z M385 259L438 205V321L483 367V205H538V391L489 450L385 349Z M547 252L587 211L661 285L731 213L773 254L702 327L787 414L747 454L660 368L578 452H506L622 326Z" fill-rule="evenodd"/>
-</defs>
-<use href="#ryux" y="12" fill="#411391" stroke="#10082e" stroke-width="19" stroke-linejoin="round"/>
-<use href="#ryux" y="10" fill="#5019b3" stroke="#853cff" stroke-width="8" stroke-linejoin="round"/>
-<use href="#ryux" fill="url(#chrome)" stroke="#93f2ff" stroke-width="4" stroke-linejoin="round"/>
-</svg><span>PRODUCTIONS</span>
+<img src="media/ryux-ice.svg" width="442" height="153" alt=""><span>PRODUCTIONS</span>
 </div>
 <div class="bio">
 <span class="portrait"><img src="media/ryux-portrait.webp" width="768" height="1024" alt="Patrick Paulmichl by the waterfront"></span>

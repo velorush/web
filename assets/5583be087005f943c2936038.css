@@ -3115,7 +3115,7 @@ background:linear-gradient(to top,color-mix(in srgb,var(--tone) 21%,#151935),#16
 #ergGuide,#rampAdvice{margin:10px 0 6px;color:#d4def2;font:600 15px/1.2 Barlow,sans-serif}
 #ergPanel #ergSteps summary,#ergSettings summary{font:400 19px/1.2 var(--pixel);cursor:pointer;color:#79ddfc;padding:4px 0;min-height:28px}
 #ergSettings,#testCheck{grid-column:1/-1}
-#ergPanel #ftpAlert{width:100%;color:#ffdc81;font-size:19px}
+#ergPanel #ftpAlert{width:100%;color:#181327;background:#ffcb54;font-size:19px}
 #ergPanel #ergSummary{margin:0;color:#a8bedd;font:600 14px/1.25 Barlow,sans-serif;flex:1}
 #ergPanel:has(#ergApply:disabled) #ergSummary{color:#ffd27c}
 #ergPanel>.spread.ergActions,#testSetup>.testActions{display:flex;align-items:center;gap:10px;justify-content:space-between;flex:none;margin:0;padding:10px 0;border-top:1px solid #40476b;background:transparent;flex-wrap:nowrap}
@@ -3257,6 +3257,49 @@ dialog#testSetup{max-height:98dvh}
 #ergPanel.zOpen .sessionTools{order:3;justify-content:space-between;width:100%;margin-left:0}
 #ergPanel.zOpen .sessionTools button{font-size:16px;padding:4px}
 #ergPanel.zOpen .calmOption{padding:0;border:0;margin:0;gap:5px}
+@keyframes vrTideCurrent{
+0%{transform:translate(-26px,0)}
+25%{transform:translate(-19.5px,1px)}
+50%{transform:translate(-13px,0)}
+75%{transform:translate(-6.5px,-1px)}
+100%{transform:translate(0,0)}
+}
+@keyframes vrTideCrest{0%,100%{stop-color:#93e5ff}50%{stop-color:#439efc}}
+@keyframes vrTideDeep{0%,100%{stop-color:#217bdf}50%{stop-color:#153eaa}}
+@media (prefers-reduced-motion:no-preference){
+body.flow .rideDial .tideWave{animation:vrTideCurrent 6s linear infinite}
+body.flow #vrTideSea stop:first-child{animation:vrTideCrest 8s ease-in-out infinite}
+body.flow #vrTideSea stop:last-child{animation:vrTideDeep 8s ease-in-out infinite}
+body.flow .rideDial:not(.tideRunning) #flowTide :is(.tideWave,stop){animation-play-state:paused}
+}
+#world.withGlide .hud{display:block;top:var(--gy,10px);left:0;right:0;height:var(--gh,100px);width:auto;margin:0;pointer-events:none}
+#world.withGlide .hud .stats{position:absolute;inset:0;visibility:hidden;min-height:0;width:100%;height:100%;padding:0;border:0;overflow:hidden}
+#world.withGlide .hud .stats>*,#world.withGlide .hud .rideTotals{display:none!important}
+#world.withGlide .hud .rideNotes{left:var(--pad);width:calc(100% - 2 * var(--pad));top:calc(100% + 8px)}
+#world.withGlide #glideHUD>.rideDial{display:block;width:62px;height:72px;align-self:center;flex:none;--aqua:#65d5fc}
+body.flow #world.withGlide #glideHUD>.rideDial{width:48px;height:55px}
+#world.withGlide #sim{top:calc(var(--gy) + var(--gh) + 10px);max-height:calc(100% - var(--gy) - var(--gh) - 14px)}
+main>header,main>footer{background:linear-gradient(95deg,#101e32,#0e1a2c 54%,#101e32);border-color:#2b4662}
+main>header :is(button,.tunePick),main>footer :is(#action,#stop,#ergBtn){border-radius:6px}
+main>header button:not(:hover):not([aria-pressed=true]):not(.active){border-color:#304767;background-color:#152840;color:#b8cfe4}
+main>footer #action:not(:hover){background:linear-gradient(#a0c1dc,#8eabc5);border-color:#98bbde;box-shadow:0 3px #385879;color:#0c1c32;text-shadow:none}
+main>footer #stop:not(:hover){background:#192941;border-color:#586580;color:#e0a2b3}
+#title #discoverVR.vrAccess{display:flex;gap:8px;background:#14142a}
+#discoverVR svg{width:25px;flex:none}
+main>header .mark,main>header .mark span{color:#a8bed6;text-shadow:none}
+main>header .mark svg{filter:saturate(.38)}
+main>header .group button:not(:hover):not(:disabled):not([aria-pressed=true]):not(.active),main>footer #ergBtn:not(:hover):not(.active):not([aria-pressed=true]){background:linear-gradient(#1b304a,#14243b);border:1px solid #334964;color:#abc4db;text-shadow:none;box-shadow:0 2px 3px #01041670}
+main>header .group button[aria-pressed=true]:not(:hover){background:#233e5a;border-color:#587897;color:#d4e4f6;box-shadow:inset 0 -2px #8fb5db}
+main>header:after,main>footer:before{opacity:.55}
+#world.withGlide #secondArc{stroke:#65d5fc}
+#title #discoverVR.vrAccess{text-decoration:none;justify-content:center;align-items:center;color:#80d7ff;font:18px/1 Jersey;letter-spacing:.2px;padding:4px 12px;border:1px solid #867cad;border-radius:8px;cursor:pointer}
+#discoverVR small,#discoverVR time{display:block;color:#ede8ff;font-size:.81em;margin-top:3px}
+#discoverVR .vrNews{border-left:1px solid #766a9f;padding-left:9px;color:#ffdd88}
+#stages i.stageArt::before,#stageStart i.stageArt::before,#passport .stampGrid i.stageArt::before{image-rendering:auto}
+#worldRoom #stages .stageArt{height:clamp(54px,8.2vh,78px)}
+#stages .summitCard:after{inset:auto 4px 3px auto;font:18px/.96 Jersey;color:#ffdd83;letter-spacing:.03em;text-shadow:0 1px #301922;-webkit-text-stroke:0;transform:skew(-6deg);border-left:3px solid #ffc968;border-radius:2px;background:#100e26db;padding:1px 5px 2px}
+@media (max-width:730px){#worldRoom #stages .stageArt{height:clamp(42px,12vw,66px)}#stages .summitCard:after{font-size:14px}}
+@media (orientation:landscape) and (max-height:490px){#worldRoom #stages .stageArt{height:clamp(23px,9vh,41px)}#stages .summitCard:after{font-size:13px}}
 #title #tsDoor{
 position:absolute;z-index:6;left:1.75%;top:3%;display:flex;align-items:center;justify-content:center;gap:.45em;
 min-height:44px;height:clamp(44px,9vh,54px);max-width:24%;padding:0 .7em;color:#ffdd91;
@@ -3320,8 +3363,6 @@ background:repeating-linear-gradient(0deg,#24193599 0 1px,transparent 1px 3px),l
 .tsChampion #tsBest{color:#ffda69;box-shadow:0 1px #e59846,inset 0 0 .34em #ed9b272b;text-shadow:0 0 .3em #ffae4499}
 .tsTools{gap:.52em;justify-content:flex-end}
 #tsArena #tsSource{color:#9ec6ff}
-#tsPause:before{content:'';display:inline-block;vertical-align:-.025em;margin-right:.41em;width:.59em;height:.68em;background:linear-gradient(90deg,#ffdf94 35%,transparent 35% 65%,#ffdf94 65%)}
-#tsPause.back:before{clip-path:polygon(55% 0,55% 32%,100% 32%,100% 68%,55% 68%,55% 100%,0 50%);background:var(--warm);width:.7em}
 #tsHeat{--edge:#b76a81;height:2.55em;padding:0 .54em;gap:.38em;color:#ffda91;white-space:nowrap}
 .tsFlame{width:1.1em;height:1.46em}
 #tsHeatLabel{font-size:.98em;letter-spacing:.04em;min-width:5.12em;text-align:center}
@@ -3647,7 +3688,6 @@ color:#e7f3ff;border-color:#81bdff;background:linear-gradient(#214eaa,#192f72)
 #tsDifficulty small{font-size:.84em;color:var(--shade)}
 #tsArena #tsDifficulty button[aria-pressed=true]{border-color:var(--shade);box-shadow:inset 0 -2px var(--shade);background:#333152;color:white}
 #tsArena #tsSky{position:absolute;left:0;top:calc(100% + .52em);display:flex;align-items:center;gap:.4em;padding:0 .57em;min-height:32px;height:2em;font-size:.92em;border:1px solid #8990cd;background:#121433e8;box-shadow:0 2px #090623;color:white}
-#tsSky svg{width:1.15em;height:1.15em;fill:#ffd361;stroke:none}
 #tsSky:after{content:'›';color:#92c9ff}
 #tsArena.tsReady #tsStarts{display:flex}
 #tsArena.tsReady #tsStarts #tsGo{height:1.62em;font-size:1.06em;min-height:29px;padding-inline:.15em}
@@ -3747,9 +3787,14 @@ font:clamp(17px,2.95vmin,30px)/1 var(--pixel)}
 #tsActions button{display:inline-flex;justify-content:center;align-items:center}
 #tsSheet #tsRideKind svg{height:1.15em;width:1.15em;vertical-align:-.21em}
 #tsSheet #tsReason svg{width:1.13em;height:1.13em;vertical-align:-.2em}
-#tsArena .tsTools button{padding-inline:.48em}
+#tsArena .tsTools button{display:inline-flex;flex:none;align-items:center;justify-content:center;gap:.31em;padding-inline:.48em}
+#tsArena .tsTools button[hidden]{display:none}
+#tsArena .tsTools .tsMark{display:block;width:clamp(16px,1.08em,32px);height:clamp(16px,1.08em,32px);margin:0;stroke:none}
+#tsArena #tsSky .tsMark{width:clamp(18px,1.23em,34px);height:clamp(18px,1.23em,34px)}
+#tsArena .tsTools :is(#tsSource,#tsPause) span,#tsSky span{line-height:1}
 @media(max-width:700px),(max-height:420px){
-#tsArena .tsTools .tsMark{width:.82em;height:.82em;margin-right:.22em}
+#tsArena .tsTools button{gap:.22em;padding-inline:.38em}
+#tsArena .tsTools .tsMark{width:15px;height:15px}
 #tsArena #tsPlots .tsRowHead{column-gap:.32em}
 #tsArena #tsPlots svg.tsMark{width:.84em;height:.84em;margin-right:.19em}
 #tsArena #tsActions button{padding-inline:.25em}
@@ -3828,7 +3873,7 @@ font:clamp(17px,2.95vmin,30px)/1 var(--pixel)}
 #title .vrNews time,#title :is(#discoverVR,#guideFallback).vrAccess small{display:block;color:#ffefb6;font:700 clamp(11px,.8vw,14px)/1.1 Barlow;letter-spacing:0}
 #title :is(#discoverVR,#guideFallback).vrAccess small{color:#efecff}
 #title :is(#discoverVR,#guideFallback).vrAccess b{display:inline}
-#title .vrAccess img{width:clamp(17px,1.32vw,26px);height:auto}
+#title .vrAccess img{flex:none;width:clamp(20px,1.36vw,26px);height:auto;image-rendering:pixelated}
 #title #sprintHome #supportVR{left:auto;right:var(--rail);width:min(19.5vw,285px);font:clamp(17px,1.32vw,24px)/1 var(--pixel);color:#ff48a3}
 #title #sprintHome #supportName{font:inherit}
 #title #sprintHome #supportVR>.cupVR{height:79%;width:auto}
@@ -3892,7 +3937,9 @@ font:clamp(17px,2.95vmin,30px)/1 var(--pixel)}
 @media(max-width:1150px),(max-height:570px){
 #title{--rail:2.2vw;--col:24vw;--rimH:clamp(33px,7.6vh,46px);--head:1.65vh}
 #title :is(#discoverVR,#guideFallback).vrAccess{width:22.3vw;gap:4px}
-#title .vrAccess img{display:none}
+#title .vrAccess img{width:18px}
+#title :is(#discoverVR,#guideFallback).vrAccess{padding-inline:3px;font-size:clamp(15px,1.7vw,17px)}
+#title .vrNews time,#title :is(#discoverVR,#guideFallback).vrAccess small{font-size:clamp(10px,1.12vw,11px)}
 #title .vrAccess .vrNews{padding-left:4px}
 #title #sprintHome #supportVR{width:21vw}
 #title #sprintHome #titleActions{width:min(64vw,112vh)}
@@ -3999,6 +4046,17 @@ font:clamp(17px,2.95vmin,30px)/1 var(--pixel)}
 #title #sprintHome #deck .sprintText small{font-size:min(2.6vw,1.8vh)}
 #title #sprintHome #titleActions #enter svg{display:block}
 }
+@media (max-width:760px) and (orientation:landscape),(max-width:360px) {
+#title :is(#discoverVR,#guideFallback).vrAccess{gap:3px;padding-inline:1px}
+#title .vrAccess img{width:16px}
+#title .vrAccess .vrNews{padding-left:3px;letter-spacing:.6px}
+#title :is(#discoverVR,#guideFallback).vrAccess small{font-size:8px}
+#title .vrNews time{font-size:9px}
+}
+@media (max-width:600px) and (orientation:landscape){
+#title :is(#discoverVR,#guideFallback).vrAccess small{display:none}
+#title :is(#discoverVR,#guideFallback).vrAccess{font-size:13px}
+}
 @media (max-width:380px) and (orientation:portrait){
 #title #sprintHome #quickRide small{font-size:9px}
 #title #sprintHome #quickRide span{font-size:12px}
@@ -4028,6 +4086,17 @@ font:clamp(17px,2.95vmin,30px)/1 var(--pixel)}
 #signList button{display:flex;align-items:center;gap:6px;min-height:44px}
 #signList canvas,.signal{width:26px;height:26px;image-rendering:pixelated}
 #sendSigns{width:min(420px,95vw);max-height:90dvh;overflow:auto}
+#sendSigns[open]{display:grid;grid-template-columns:1fr auto;grid-template-rows:auto minmax(0,1fr);align-items:center;gap:8px;overflow:hidden;padding:15px 17px}
+#sendSigns>b{color:var(--cyan);font:24px/1 var(--pixel);letter-spacing:.5px}
+#sendSigns #signExit{grid-row:1;grid-column:2;min-width:80px}
+#sendSigns #signList{grid-column:1/-1;align-self:stretch;overflow-y:auto;overscroll-behavior:contain;padding:5px;scroll-padding:5px}
+@media (max-height:430px){
+#sendSigns[open]{padding:6px 12px;gap:2px;max-height:96dvh}
+#sendSigns #signList{gap:6px}
+}
+@media (max-height:345px){
+#sendSigns :is(#signExit,#signList button){min-height:39px;padding-block:2px}
+}
 .signal{position:absolute;left:0;top:0;background:#11122b;animation:signalHop .55s ease-in-out infinite alternate}
 @keyframes signalHop{to{transform:translateY(-3px)}}
 #quickSigns #moreSigns{width:44px;height:44px;padding:0;justify-content:center}
@@ -4759,6 +4828,7 @@ body:has(#gentle:checked) #title #sprintHome #deck .sprintPanel button:after{tra
 #options.neonGlass .settingPairs #pacePanel .check{padding:0 3px;background:none;border:0}
 #options.neonGlass .prefPage :is(#stages,#roster) button[aria-pressed=true]{border-radius:var(--edge)}
 @media(min-width:761px){#options.neonGlass .prefPage .rideSetup{grid-template-columns:1fr 1fr minmax(238px,1.3fr)}}
+'+":host{display:block;position:relative;width:100%;height:100%;pointer-events:none}\n*{box-sizing:border-box;font-style:normal;font-weight:400}\n#glide{position:absolute;top:0;left:50%;transform-origin:top center;display:grid;grid-template-columns:108px 432px 412px 332px 208px;gap:12px;width:1540px;--muted:#9fb8d0;--dim:#bbcde1;--text:#d5e4f2;--rim:#203650;color:var(--text);font:20px/1 Jersey,monospace;text-shadow:0 1px #0e1a2c;white-space:nowrap;letter-spacing:0;text-align:center;text-transform:none;-webkit-text-size-adjust:100%}\n.tile{border:1px solid #2b4662;height:129px;border-radius:9px;overflow:hidden;background:linear-gradient(112deg,rgba(21,40,64,.92),rgba(16,30,50,.92));box-shadow:0 2px 3px #05091936;position:relative}\n.pair{display:grid;grid-template-columns:1fr 1fr}\n.metric{position:relative;padding-top:10px;display:flex;align-items:center;flex-direction:column;min-width:0}\n.metric+.metric:before{content:'';position:absolute;left:0;top:7px;bottom:6px;width:1px;background:var(--rim)}\nsvg{display:block}\n.label,.main,.sub,.read,.num,.zone>div,.scale,.ftp,.wind,.score,.times>div,.aux{display:flex;align-items:center;justify-content:center}\n.label{height:20px;gap:7px;letter-spacing:.8px;color:var(--muted)}\n.tiny{width:18px;height:18px;color:#90bddd;shape-rendering:crispEdges}\n.main{color:var(--muted);gap:6px;font-size:22px;height:40px;line-height:.83;align-items:baseline;margin-top:8px}\n.main b{font-size:52px;color:var(--text)}\n.hr .label{color:#c3d6e8}\n.hr .main{margin-top:0;align-items:center;gap:6px}\n.hr .main,.speed .main{height:61px}\n.hr .main b{font-size:55px}\n.hr .main,.speed .main,.grade .main,.cad .main{align-items:center}\n.main .value{display:flex;align-items:baseline;gap:6px}\n.dial{width:54px;height:54px;color:#ff516d}\n.absent .dial{color:#8190a7;filter:grayscale(1)}\n.chart{width:calc(100% - 34px);height:16px}\n.speed .main{margin-top:0}\n.speed .main b{font-size:57px}\n.grade .main{margin-top:5px;transform:skew(-7deg)}\n.grade .main b{font-size:54px}\n.led{width:141px;height:16px;margin-top:1px}\n.grade .tiny,.up{color:#80cdb5}\n.up{font:700 15px/1 sans-serif}\n.sub{position:absolute;bottom:0;left:0;right:0;height:29px;font-size:21px;gap:6px;border-top:1px solid var(--rim);background:rgba(6,16,30,.31);color:var(--muted)}\n.sub b,#ratio{color:var(--dim)}\n.sub i{height:11px;width:1px;background:#515e7a;margin:0 4px}\n.power{transform:scale(1.035);z-index:1}\n.read{height:69px;justify-content:space-between;padding:1px 10px 0 12px}\n.zone,.aux{width:103px;flex-shrink:0}\n.zone{transform:skew(-6deg);border-right:1px solid var(--rim);padding-right:7px;line-height:.94}\n.zone>div{font-size:34px;gap:6px}\n.zone>span{display:block;color:var(--text);font-size:18px;letter-spacing:1.2px;margin-top:1px}\n#symbol{width:32px;height:32px;overflow:visible;transform:skew(6deg)}\n@keyframes glideArrow{0%,55%,100%{transform:translateX(0)}21%{transform:translateX(2.6px)}}\n@media(prefers-reduced-motion:no-preference){#glide:not(.flow):not(.rest) .arrows{animation:glideArrow 2.4s ease-in-out infinite}}\n.num{gap:6px;font-size:92px;line-height:.7;align-items:baseline;transform:translateY(-2px) skew(-9deg);text-shadow:0 1px 1px #080f1c44}\n#unit{color:var(--muted);font-size:31px}\n.aux{height:40px;padding-left:6px}\n.ftp{font-size:18px;color:var(--muted);gap:6px;align-items:baseline;background:#13243b;border:1px solid #3a526a;border-radius:6px;padding:5px 8px;line-height:1}\n#pct{font-size:26px;color:var(--text)}\n.scale{padding:0 14px;gap:7px;height:24px;font-size:19px;color:var(--muted)}\n.rail{flex:1;min-width:0;height:23px}\n.power .sub{bottom:1.5px;font-size:20.29px;gap:0}\n.power .sub span{width:33.333%}\n.power .sub span+span{border-left:1px solid var(--rim)}\n.wind{flex-direction:column;gap:4px;font-size:20px;color:var(--muted)}\n.compass{width:49px;height:49px}\n#air{font-size:34px;color:var(--text);line-height:.95}\n.score{gap:7px}\n.times{min-width:108px}\n.times>div{justify-content:space-between;font-size:19px;color:#65d5fc;gap:7px}\n#clock{font-size:32px;color:var(--text)}\n.times .pts{border-top:1px solid var(--rim);padding-top:5px;margin-top:3px;color:#ffda8b}\n#pts{font-size:28px}\n.times.long>div{font-size:0;justify-content:center;gap:0}\n.times.long #clock{font-size:29px}\n#glide.flow{grid-template-columns:108px 432px 412px 384px 156px}\n.flow .tile{height:79px}\n.flow .sub,.flow .scale,.flow .chart,.flow .led,.flow #direction,.flow .pts{display:none}\n.flow .metric{padding:0;justify-content:center;gap:2px}\n.flow .main{height:44px;margin:0}\n.flow .dial{width:43px;height:43px}\n.flow .power{transform:none}\n#flowMeter{display:none}\n.flow #flowMeter{display:block;position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--bar) var(--progress),#2c425d var(--progress))}\n.flow .read{height:72px}\n.flow .num{font-size:85px}\n.flow .compass{width:38px;height:38px}\n.flow .wind{gap:0}\n.flow .times{min-width:0}\n.flow .times>div:first-child{flex-direction:column-reverse;gap:2px}\n.flow .times.long #clock{font-size:23px}\n#glide.stack{width:880px;grid-template-columns:110px 1fr 1fr 206px;gap:10px}\n.stack .wind{grid-area:1/1}\n.stack .power{grid-area:1/2/2/4;transform:none}\n.stack .score{grid-area:1/4}\n.stack .pair{grid-area:2/1/3/3;width:435px}\n.stack .power+.pair{grid-area:2/3/3/5;justify-self:end}\n"+'
 #title #deck>button,#title #deck #menuBLE{justify-content:center;text-align:center;align-items:center;line-height:1;white-space:nowrap;letter-spacing:0}
 #title #quickRide button{justify-items:center;align-content:center;text-align:center}
 #title #quickRide button>*{margin:0}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="38 122 978 338.54" role="img" aria-label="RyuX">
+ <defs>
+  <path id="mark" fill-rule="evenodd" d="M56 145H118V182L160 139L254 233L180 307L253 380L208 425L134 352L56 430Z M118 188V277L162 233Z
+   M298 197L360 135V233L405 278V149H407L469 211V374L416 427H245L303 369L311 365H402L298 263Z
+   M491 210L553 149V284L616 347V149H678V372L614 435L491 313Z
+   M700 198L745 153L836 244L925 155L970 199L881 289L990 397L944 442L836 334L733 438H641L790 288Z"/>
+  <linearGradient id="ice" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="135" y2="442">
+   <stop stop-color="#fff"/><stop offset=".32" stop-color="#fff"/>
+   <stop offset=".48" stop-color="#eaffff"/><stop offset=".65" stop-color="#9df4ff"/>
+   <stop offset=".84" stop-color="#48dff9"/><stop offset="1" stop-color="#13c5ee"/>
+  </linearGradient>
+  <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="135" y2="442">
+   <stop stop-color="#00d9f9"/><stop offset="1" stop-color="#00648c"/>
+  </linearGradient>
+ </defs>
+ <use xlink:href="#mark" fill="url(#ice)" stroke="url(#edge)" stroke-width="5" stroke-linejoin="miter"/>
+</svg>
